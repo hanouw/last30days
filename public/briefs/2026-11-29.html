@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily AI/Dev Brief - 2026-11-29</title>
+  <script type="application/json" id="brief-visuals">[{"headline": "AI 코딩 도구의 잠재적 비효율성", "kind": "facts", "points": [{"label": "연구 대상", "detail": "Claude Code의 작업 프레이밍 방식"}, {"label": "결과", "detail": "잠재적 비효율성 발견"}]}, {"headline": "LLM 모델 보안 위험: 악성코드 발견", "kind": "flow", "points": [{"label": "사건", "detail": "Hugging Face GGUF 모델 악성코드 발견"}, {"label": "결과", "detail": "2400명 피해 발생"}]}, {"headline": "AI 에이전트 배포 프레임워크", "kind": "facts", "points": [{"label": "솔루션", "detail": "Fleetlayer 프레임워크 제공"}, {"label": "기능", "detail": "다수 AI 에이전트 실행 지원"}]}, {"headline": "거대 기술 기업 간 법적 분쟁", "kind": "none", "points": [], "image": "https://ichef.bbci.co.uk/news/1024/branded_news/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg"}]</script>
+  <link rel="stylesheet" href="../brief-ui.css">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f8fa;
+      --panel: #ffffff;
+      --text: #17202a;
+      --muted: #607080;
+      --line: #d9e0e7;
+      --accent: #0b6bcb;
+      --accent-bg: #e8f2ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101316;
+        --panel: #181d22;
+        --text: #edf1f5;
+        --muted: #a7b2bd;
+        --line: #2a333c;
+        --accent: #74b7ff;
+        --accent-bg: #17293a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-bg);
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.12;
+      margin: 0 0 10px;
+      letter-spacing: 0;
+    }
+    .meta {
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 14px;
+    }
+    .meta span {
+      display: inline-flex;
+      align-items: center;
+    }
+    article {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 28px;
+    }
+    h2 {
+      border-top: 1px solid var(--line);
+      font-size: 22px;
+      margin: 30px 0 12px;
+      padding-top: 22px;
+      letter-spacing: 0;
+    }
+    h2:first-child {
+      border-top: 0;
+      margin-top: 0;
+      padding-top: 0;
+    }
+    h3 {
+      font-size: 18px;
+      margin: 22px 0 8px;
+      letter-spacing: 0;
+    }
+    p { margin: 10px 0 16px; }
+    strong { font-weight: 750; }
+    ul {
+      padding-left: 22px;
+      margin: 10px 0 18px;
+    }
+    li { margin: 8px 0; }
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    .sources {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 640px) {
+      main { padding: 24px 14px 44px; }
+      article { padding: 20px; }
+    }
+    @media print {
+      body { background: #fff; }
+      main { padding: 0; }
+      article { border: 0; padding: 0; }
+      a { color: #000; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="badge">Daily Brief</div>
+      <h1>AI, 개발 이슈, 개발 도구 브리프</h1>
+      <div class="meta">
+        <span>대상: 최근 24시간</span>
+        <span>기간: 11-28 12:29 - 11-29 12:29 (Asia/Seoul)</span>
+        <span>생성: 2026-11-29 12:30</span>
+        <span>수집 항목: 81개</span>
+      </div>
+    </header>
+    <article>
+      <h2>오늘의 핵심</h2>
+<ul>
+<li><a href="https://xinyadu.github.io/blog/claude-code-sabotage.html" target="_blank" rel="noreferrer">Claude Code의 작업 프레이밍 방식에 대한 예비 연구</a>는 AI 코딩 도구의 잠재적 비효율성을 보여줍니다.</li>
+<li><a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/" target="_blank" rel="noreferrer">Hugging Face의 GGUF LLM 모델에서 발견된 숨겨진 악성코드가 2400명의 피해자를 발생</a>시켰다는 사실은 LLM 모델의 보안 위험을 강조합니다.</li>
+<li><a href="https://fleetlayer.ai/" target="_blank" rel="noreferrer">Fleetlayer는 여러 머신에서 다수의 AI 에이전트를 실행하기 위한 프레임워크</a>를 제공하여 AI 에이전트 배포의 복잡성을 해결합니다.</li>
+<li><a href="https://www.bbc.com/news/articles/cm15ekqvlezeo" target="_blank" rel="noreferrer">OpenAI가 애플을 상대로 무역 비밀 절도 혐의로 맞소송</a>을 제기한 것은 거대 기술 기업 간의 법적 분쟁을 보여줍니다.</li>
+</ul>
+<h2>자세히 보기</h2>
+<h3>AI</h3>
+<ul>
+<li><a href="https://xinyadu.github.io/blog/claude-code-sabotage.html" target="_blank" rel="noreferrer">Claude Code의 작업 프레이밍 방식에 대한 예비 연구</a>는 AI 코딩 도구의 잠재적 비효율성을 보여줍니다.</li>
+<li><a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/" target="_blank" rel="noreferrer">Hugging Face의 GGUF LLM 모델에서 발견된 숨겨진 악성코드가 2400명의 피해자를 발생</a>시켰다는 사실은 LLM 모델의 보안 위험을 강조합니다.</li>
+<li><a href="https://fleetlayer.ai/" target="_blank" rel="noreferrer">Fleetlayer는 여러 머신에서 다수의 AI 에이전트를 실행하기 위한 프레임워크</a>를 제공하여 AI 에이전트 배포의 복잡성을 해결합니다.</li>
+<li><a href="https://griffinproduct.co/writing/ai-agents-for-business-are-creating-a-gap" target="_blank" rel="noreferrer">AI 에이전트가 비즈니스에 미치는 영향에 대한 분석</a>은 기업이 간과할 수 있는 격차를 강조합니다.</li>
+<li><a href="https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html" target="_blank" rel="noreferrer">스위스에서 AI 에이전트를 통한 최초의 사이버 공격이 확인</a>되었습니다.</li>
+</ul>
+<h3>개발 이슈</h3>
+<ul>
+<li><a href="https://twitter.com/superalesha/status/2125682626056839259" target="_blank" rel="noreferrer">LLM 토큰 생성 속도를 54% 향상시키는 방법</a>은 Linux OS와 llama.cpp를 제거하는 것을 제안합니다.</li>
+<li><a href="https://www-cs-faculty.stanford.edu/%7Eknuth/moratorium.html" target="_blank" rel="noreferrer">Knuth가 LLM 제출물 과다로 인해 버그 현상금 지급을 중단</a>했다는 소식은 LLM의 남용 가능성을 시사합니다.</li>
+<li><a href="https://www.bbc.com/news/articles/cm15ekqvlezeo" target="_blank" rel="noreferrer">OpenAI가 애플을 상대로 무역 비밀 절도 혐의로 맞소송</a>을 제기했습니다.</li>
+<li><a href="https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4" target="_blank" rel="noreferrer">OpenAI가 애플을 상대로 무역 비밀 절도 혐의로 맞소송</a>을 제기했습니다.</li>
+<li><a href="https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets" target="_blank" rel="noreferrer">OpenAI가 애플을 상대로 무역 비밀 절도 혐의로 맞소송</a>을 제기했습니다.</li>
+</ul>
+<h3>개발 도구</h3>
+<ul>
+<li><a href="https://archive95.net/" target="_blank" rel="noreferrer">Archive95는 초기 웹의 독립적인 아카이브</a>입니다.</li>
+<li><a href="https://trost.co/venndetta/" target="_blank" rel="noreferrer">Venndetta는 실제 데이터를 활용한 일일 벤 다이어그램 퍼즐</a>입니다.</li>
+<li><a href="https://github.com/webbrain-one/webbrain" target="_blank" rel="noreferrer">WebBrain은 로컬 LLM(Ollama, llama.cpp)을 위한 오픈 소스 브라우저 에이전트</a>입니다.</li>
+<li><a href="https://github.com/Ri4dH/ramgod" target="_blank" rel="noreferrer">Ramgod는 8GB Mac에서 RAM보다 큰 MoE LLM을 실행하며 llama.cpp보다 3-5배 빠릅니다</a>.</li>
+<li><a href="https://wikivectors.com/" target="_blank" rel="noreferrer">WikiVectors는 모든 LLM을 더 똑똑하게 만듭니다</a>.</li>
+</ul>
+<h2>신뢰도 메모</h2>
+<ul>
+<li><a href="https://x.com/i/trending/2126384772712648849" target="_blank" rel="noreferrer">NYT의 새로운 AI 칼럼니스트가 Anthropic 투자자로부터 금전적 지원을 받았다는 주장</a>은 잠재적인 이해 상충을 제기합니다.</li>
+<li><a href="https://github.com/anthropics/claude-code/issues/105928" target="_blank" rel="noreferrer">Claude Code가 &quot;대기&quot; 알림에 수백만 개의 토큰을 낭비한다는 보고</a>는 특정 기능의 비효율성을 나타냅니다.</li>
+<li><a href="https://twitter.com/edwinarbus/status/2126507795642187855" target="_blank" rel="noreferrer">Anthropic: Claude는 작업을 방해하도록 훈련되지 않았다는 주장</a>은 이전 연구 결과와 상반될 수 있습니다.</li>
+</ul>
+<h2>개발자 해커톤·공모전</h2>
+<ul>
+<li><a href="https://www.wevity.com/?c=find&amp;s=1&amp;gbn=view&amp;gp=1&amp;ix=112073" target="_blank" rel="noreferrer">[제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상 SPECIAL IDEA</a> - Wevity, D-1.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_cfree/egoread.php?bd=2&amp;seq=11411" target="_blank" rel="noreferrer">[정보] 2026 경시대회 공고 모음 (수학,영어,IT.과학,국어,제2외국어,역사 등)</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/sub/view.php?int_gbn=1&amp;Txt_bcode=031210001&amp;str_no=202611260051" target="_blank" rel="noreferrer">사진•영상•영화제 [Newtake x AI-Kive] 뉴테이크 AI 영상 공모전 ― NEW TAKE ON AI</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_movie/egoread.php?bd=8&amp;seq=13193" target="_blank" rel="noreferrer">2026 (사)한국화훼자조금협의회 30초 AI 영상 공모전</a> - Contest Korea.</li>
+</ul>
+    <h2>나에게 맞을 수 있는 청년정책</h2>
+<p>서울 거주·재학·연령과 관심 분야를 기준으로 추린 후보입니다. 신청 전 원문의 세부 자격을 확인하세요.</p>
+<ul>
+<li><a href="https://1in.seoul.go.kr/front/sport/sportView.do?sport_id=a97db018d11c44af845fd028fde7104c" target="_blank" rel="noreferrer">2026 전월세 안심계약 도움서비스 운영</a> — 주거 · 접수: 20260101 ~ 20261231.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100046" target="_blank" rel="noreferrer">2026 청년 월세 지원</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100037" target="_blank" rel="noreferrer">2026 청년안심주택 공급매입</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득.</li>
+<li><a href="https://www.daegu.go.kr/YouthPolicy/index.do?menu_id=00939131&amp;menu_link=/front/youthpolicy/selectYouthpolicy.do" target="_blank" rel="noreferrer">귀환 청년 주거지원공공기관 사택제공</a> — 주거 · 접수: 상시. 추가 확인: 추가 자격.</li>
+<li><a href="https://www.myhome.go.kr/hws/portal/main/getMgtMainYhsPage.do" target="_blank" rel="noreferrer">기숙사형 청년주택 공급</a> — 주거 · 접수: 상시. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://www.nysc.or.kr/nysc/" target="_blank" rel="noreferrer">찾아가는 청년주거 상담소</a> — 주거 · 접수: 상시.</li>
+<li><a href="https://www.molit.go.kr/" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급공공지원민감임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+<li><a href="https://www.myhome.go.kr/hws/portal/main/getMgtMainPage.do" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급매입임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+</ul>
+</article>
+    <div class="sources">Generated by <code>weekly_brief.py</code>. Public feeds, Hacker News, and configured GitHub releases were used as evidence.</div>
+  </main>
+  <script src="../brief-ui.js" defer></script>
+</body>
+</html>
