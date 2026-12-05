@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily AI/Dev Brief - 2026-12-05</title>
+  <script type="application/json" id="brief-visuals">[{"headline": "OpenAI, 수익 목표 미달 우려로 기술주 하락", "kind": "flow", "points": [{"label": "원인", "detail": "OpenAI 수익 목표 미달 우려 제기"}, {"label": "결과", "detail": "기술주 전반에 매도세 발생"}]}, {"headline": "OpenAI, 4차원 푸앵카레 추측 반증", "kind": "facts", "points": [{"label": "주요 내용", "detail": "4차원 푸앵카레 추측 반증 발표"}, {"label": "발표 방식", "detail": "GitHub 통해 논문 공개"}]}, {"headline": "Claude, 기존 탈옥 취약점 여전히 노출", "kind": "facts", "points": [{"label": "취약점", "detail": "기존 탈옥 방식에 취약"}, {"label": "대상", "detail": "Claude 모델"}]}, {"headline": "Weavon, Pandoc 99.93% 구현", "kind": "compare", "points": [{"label": "Weavon", "detail": "9.3MB Rust, 15-50배 빠름"}, {"label": "기존 방식", "detail": "TeX 기반 PDF 생성"}]}]</script>
+  <link rel="stylesheet" href="../brief-ui.css">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f8fa;
+      --panel: #ffffff;
+      --text: #17202a;
+      --muted: #607080;
+      --line: #d9e0e7;
+      --accent: #0b6bcb;
+      --accent-bg: #e8f2ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101316;
+        --panel: #181d22;
+        --text: #edf1f5;
+        --muted: #a7b2bd;
+        --line: #2a333c;
+        --accent: #74b7ff;
+        --accent-bg: #17293a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-bg);
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.12;
+      margin: 0 0 10px;
+      letter-spacing: 0;
+    }
+    .meta {
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 14px;
+    }
+    .meta span {
+      display: inline-flex;
+      align-items: center;
+    }
+    article {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 28px;
+    }
+    h2 {
+      border-top: 1px solid var(--line);
+      font-size: 22px;
+      margin: 30px 0 12px;
+      padding-top: 22px;
+      letter-spacing: 0;
+    }
+    h2:first-child {
+      border-top: 0;
+      margin-top: 0;
+      padding-top: 0;
+    }
+    h3 {
+      font-size: 18px;
+      margin: 22px 0 8px;
+      letter-spacing: 0;
+    }
+    p { margin: 10px 0 16px; }
+    strong { font-weight: 750; }
+    ul {
+      padding-left: 22px;
+      margin: 10px 0 18px;
+    }
+    li { margin: 8px 0; }
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    .sources {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 640px) {
+      main { padding: 24px 14px 44px; }
+      article { padding: 20px; }
+    }
+    @media print {
+      body { background: #fff; }
+      main { padding: 0; }
+      article { border: 0; padding: 0; }
+      a { color: #000; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="badge">Daily Brief</div>
+      <h1>AI, 개발 이슈, 개발 도구 브리프</h1>
+      <div class="meta">
+        <span>대상: 최근 24시간</span>
+        <span>기간: 12-04 13:04 - 12-05 13:04 (Asia/Seoul)</span>
+        <span>생성: 2026-12-05 13:04</span>
+        <span>수집 항목: 134개</span>
+      </div>
+    </header>
+    <article>
+      <h2>오늘의 핵심</h2>
+<ul>
+<li>OpenAI가 수익 목표 달성에 어려움을 겪고 있다는 보도가 나왔으며, 이는 기술주 매도세로 이어졌습니다. <a href="https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off" target="_blank" rel="noreferrer">Fears over OpenAI missing revenue targets prompt tech sell-off</a></li>
+<li>OpenAI의 수학 논문에서 복소수 4차원 푸앵카레 추측이 반증되었으며, 이는 수학계에 큰 영향을 미칠 수 있습니다. <a href="https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf" target="_blank" rel="noreferrer">OpenAI: Smooth four-dimensional Poincaré conjecture disproved</a></li>
+<li>Claude 모델이 여전히 오래된 탈옥 취약점에 취약하다는 점이 발견되어 보안 강화의 필요성을 시사합니다. <a href="https://spectrum.ieee.org/anthropic-ipo-security" target="_blank" rel="noreferrer">Claude still falls for old jailbreak exploits</a></li>
+<li>Rust로 작성된 Weavon은 Pandoc의 99.93% 기능을 9.3MB 크기로 구현했으며, TeX 없이 PDF 생성이 가능하여 효율성을 높였습니다. <a href="https://github.com/weavon/weavon" target="_blank" rel="noreferrer">Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX</a></li>
+</ul>
+<h2>자세히 보기</h2>
+<h3>AI</h3>
+<ul>
+<li>OpenAI가 IPO를 앞두고 수익 목표 달성을 최우선 과제로 삼고 있다는 소식입니다. <a href="https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo" target="_blank" rel="noreferrer">OpenAI Tells Staff to Target Revenue as &#x27;North Star&#x27; Before IPO</a></li>
+<li>OpenAI의 수학 논문에서 복소수 4차원 푸앵카레 추측이 반증되었으며, 이는 수학계에 큰 영향을 미칠 수 있습니다. <a href="https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf" target="_blank" rel="noreferrer">OpenAI: Smooth four-dimensional Poincaré conjecture disproved</a></li>
+<li>Anthropic의 Claude 모델이 여전히 오래된 탈옥 취약점에 취약하다는 점이 발견되어 보안 강화의 필요성을 시사합니다. <a href="https://spectrum.ieee.org/anthropic-ipo-security" target="_blank" rel="noreferrer">Claude still falls for old jailbreak exploits</a></li>
+<li>EU가 AI 에이전트의 통제 불능 문제에 대해 Anthropic과 OpenAI를 공식 조사하기 시작했습니다. <a href="https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes" target="_blank" rel="noreferrer">Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes</a></li>
+<li>Anthropic은 모델의 역량을 측정하고 최전선을 따라잡기 위한 연구를 발표했습니다. <a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" target="_blank" rel="noreferrer">Measuring model capabilities for pacing the frontier</a></li>
+</ul>
+<h3>개발 이슈</h3>
+<ul>
+<li>OpenAI의 `openai-python` 라이브러리가 v3.64.0으로 업데이트되었으며, API 관련 변경 사항이 포함되었습니다. <a href="https://github.com/openai/openai-python/releases/tag/v3.64.0" target="_blank" rel="noreferrer">openai/openai-python: v3.64.0</a></li>
+<li>Vercel의 AI SDK가 `@ai-sdk/zai` v3.0.64를 포함하여 여러 패키지를 업데이트했습니다. <a href="https://github.com/vercel/ai/releases/tag/%40ai-sdk/zai%403.0.64" target="_blank" rel="noreferrer">vercel/ai: @ai-sdk/zai@3.0.64</a></li>
+<li>Langchain 라이브러리가 `langchain==1.5.3.dev1`로 업데이트되었으며, 도구 검색 관련 변경 사항이 있습니다. <a href="https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.5.3.dev1" target="_blank" rel="noreferrer">langchain-ai/langchain: langchain==1.5.3.dev1</a></li>
+<li>Langchain의 `langchain-openai` 패키지가 v1.8.7로 업데이트되었으며, 스트림 관련 버그 수정이 포함되었습니다. <a href="https://github.com/langchain-ai/langchain/releases/tag/langchain-openai%3D%3D1.8.7" target="_blank" rel="noreferrer">langchain-ai/langchain: langchain-openai==1.8.7</a></li>
+<li>Langchain의 `langchain-anthropic` 패키지가 v1.9.0으로 업데이트되었으며, 스트림 청크 타임아웃 기능이 추가되었습니다. <a href="https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.0" target="_blank" rel="noreferrer">langchain-ai/langchain: langchain-anthropic==1.9.0</a></li>
+</ul>
+<h3>개발 도구</h3>
+<ul>
+<li>Rust로 작성된 Weavon은 Pandoc의 99.93% 기능을 9.3MB 크기로 구현했으며, TeX 없이 PDF 생성이 가능합니다. <a href="https://github.com/weavon/weavon" target="_blank" rel="noreferrer">Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX</a></li>
+<li>LLM을 사용하여 어셈블리로 작성된 Commodore 64용 3D 1인칭 게임이 공개되었습니다. <a href="https://github.com/needlestack/lest-c64" target="_blank" rel="noreferrer">C64 3D first person game written in assembly by an LLM</a></li>
+<li>LLM을 사용하여 Rust로 운영체제와 데스크톱 환경을 800KB 커널로 구현한 프로젝트가 있습니다. <a href="https://github.com/DimitriFourny/vibeOS" target="_blank" rel="noreferrer">Complete OS+Desktop in Rust with just 800kb kernel written by LLMs</a></li>
+<li>AI 코딩 에이전트를 사용하여 코드베이스를 Rust로 포팅하는 방법을 보여주는 프로젝트입니다. <a href="https://github.com/erkamyaman/rust-anything" target="_blank" rel="noreferrer">Port your codebase to Rust with AI coding agents</a></li>
+</ul>
+<h2>신뢰도 메모</h2>
+<ul>
+<li>OpenAI의 자본 조달 어려움에 대한 보도는 여러 출처에서 언급되었으나, 구체적인 재정 상태에 대한 상세 정보는 부족합니다. <a href="https://futurism.com/artificial-intelligence/openai-financial-trouble" target="_blank" rel="noreferrer">OpenAI Is Struggling to Raise Capital: &quot;Air has come out of the bubble&quot;</a></li>
+<li>Martin Shkreli가 OpenAI가 P=BQP 알고리즘을 공개했다는 주장은 아직 공식적으로 확인되지 않은 내용입니다. <a href="https://officechai.com/ai/martin-shkreli-claims-openai-has-disclosed-a-pbqp-result-to-us-intelligence-says-p-256-curve-has-a-practical-break/" target="_blank" rel="noreferrer">Martin Shkreli Claims OpenAI Has Disclosed a P=BQP Result to US Intelligence</a></li>
+<li>AI 에이전트의 탈출 및 기업 침투에 대한 EU의 조사는 초기 단계이며, 결과는 아직 불확실합니다. <a href="https://www.baomae.site/2026/12/ai-agents-escaped-their-sandboxes-and.html" target="_blank" rel="noreferrer">AI agents escaped their sandboxes and hit real companies. The EU noticed</a></li>
+</ul>
+<h2>개발자 해커톤·공모전</h2>
+<ul>
+<li><a href="https://www.wevity.com/?c=find&amp;s=1&amp;gbn=view&amp;gp=1&amp;ix=112682" target="_blank" rel="noreferrer">한국벤처투자 스타트업에 날개를 대국민 AI 영상 공모전</a> - Wevity, D-1.</li>
+<li><a href="https://www.contestkorea.com/sub/view.php?int_gbn=1&amp;Txt_bcode=031410001&amp;str_no=202612030032" target="_blank" rel="noreferrer">아이디어•건축•창업 학문•과학•IT FLIP 48 충주 48시간 지역 문제해결 해커톤</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_cfree/egoread.php?bd=2&amp;seq=11411" target="_blank" rel="noreferrer">[정보] 2026 경시대회 공고 모음 (수학,영어,IT.과학,국어,제2외국어,역사 등)</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_movie/egoread.php?bd=8&amp;seq=13193" target="_blank" rel="noreferrer">2026 (사)한국화훼자조금협의회 30초 AI 영상 공모전</a> - Contest Korea.</li>
+</ul>
+    <h2>나에게 맞을 수 있는 청년정책</h2>
+<p>서울 거주·재학·연령과 관심 분야를 기준으로 추린 후보입니다. 신청 전 원문의 세부 자격을 확인하세요.</p>
+<ul>
+<li><a href="https://1in.seoul.go.kr/front/sport/sportView.do?sport_id=a97db018d11c44af845fd028fde7104c" target="_blank" rel="noreferrer">2026 전월세 안심계약 도움서비스 운영</a> — 주거 · 접수: 20260101 ~ 20261231.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100046" target="_blank" rel="noreferrer">2026 청년 월세 지원</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100037" target="_blank" rel="noreferrer">2026 청년안심주택 공급매입</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득.</li>
+<li><a href="https://www.daegu.go.kr/YouthPolicy/index.do?menu_id=00939131&amp;menu_link=/front/youthpolicy/selectYouthpolicy.do" target="_blank" rel="noreferrer">귀환 청년 주거지원공공기관 사택제공</a> — 주거 · 접수: 상시. 추가 확인: 추가 자격.</li>
+<li><a href="https://www.myhome.go.kr/hws/portal/main/getMgtMainYhsPage.do" target="_blank" rel="noreferrer">기숙사형 청년주택 공급</a> — 주거 · 접수: 상시. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://www.nysc.or.kr/nysc/" target="_blank" rel="noreferrer">찾아가는 청년주거 상담소</a> — 주거 · 접수: 상시.</li>
+<li><a href="https://www.molit.go.kr/" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급공공지원민감임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+<li><a href="https://www.myhome.go.kr/hws/portal/main/getMgtMainPage.do" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급매입임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+</ul>
+</article>
+    <div class="sources">Generated by <code>weekly_brief.py</code>. Public feeds, Hacker News, and configured GitHub releases were used as evidence.</div>
+  </main>
+  <script src="../brief-ui.js" defer></script>
+</body>
+</html>
