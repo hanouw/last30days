@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily AI/Dev Brief - 2026-12-06</title>
+  <script type="application/json" id="brief-visuals">[{"headline": "AI 연구소들, 암호학 발전 공동 발표", "kind": "facts", "points": [{"label": "공동 성명", "detail": "OpenAI와 Anthropic, 암호학 최신 기술 발표"}, {"label": "주요 내용", "detail": "최신 암호학 기술 발전에 대한 공동 성명"}]}, {"headline": "Mistral Vibe, 대규모 코드베이스 지원", "kind": "facts", "points": [{"label": "제품 소개", "detail": "Mistral Vibe, 대규모 코드베이스용 코딩 에이전트"}, {"label": "기능", "detail": "복잡한 코드베이스 처리에 특화된 기능"}]}, {"headline": "OpenAI, MCPFS 파일 시스템 도구 공개", "kind": "facts", "points": [{"label": "오픈소스 공개", "detail": "OpenAI, MCPFS 파일 시스템 도구 공개"}, {"label": "목적", "detail": "MCP 파일 시스템 관련 도구 모음"}]}, {"headline": "Anthropic, 이상적 가치 실현 논란", "kind": "none", "points": [], "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg"}]</script>
+  <link rel="stylesheet" href="../brief-ui.css">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f8fa;
+      --panel: #ffffff;
+      --text: #17202a;
+      --muted: #607080;
+      --line: #d9e0e7;
+      --accent: #0b6bcb;
+      --accent-bg: #e8f2ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101316;
+        --panel: #181d22;
+        --text: #edf1f5;
+        --muted: #a7b2bd;
+        --line: #2a333c;
+        --accent: #74b7ff;
+        --accent-bg: #17293a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-bg);
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.12;
+      margin: 0 0 10px;
+      letter-spacing: 0;
+    }
+    .meta {
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 14px;
+    }
+    .meta span {
+      display: inline-flex;
+      align-items: center;
+    }
+    article {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 28px;
+    }
+    h2 {
+      border-top: 1px solid var(--line);
+      font-size: 22px;
+      margin: 30px 0 12px;
+      padding-top: 22px;
+      letter-spacing: 0;
+    }
+    h2:first-child {
+      border-top: 0;
+      margin-top: 0;
+      padding-top: 0;
+    }
+    h3 {
+      font-size: 18px;
+      margin: 22px 0 8px;
+      letter-spacing: 0;
+    }
+    p { margin: 10px 0 16px; }
+    strong { font-weight: 750; }
+    ul {
+      padding-left: 22px;
+      margin: 10px 0 18px;
+    }
+    li { margin: 8px 0; }
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    .sources {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 640px) {
+      main { padding: 24px 14px 44px; }
+      article { padding: 20px; }
+    }
+    @media print {
+      body { background: #fff; }
+      main { padding: 0; }
+      article { border: 0; padding: 0; }
+      a { color: #000; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="badge">Daily Brief</div>
+      <h1>AI, 개발 이슈, 개발 도구 브리프</h1>
+      <div class="meta">
+        <span>대상: 최근 24시간</span>
+        <span>기간: 12-05 12:41 - 12-06 12:41 (Asia/Seoul)</span>
+        <span>생성: 2026-12-06 12:41</span>
+        <span>수집 항목: 104개</span>
+      </div>
+    </header>
+    <article>
+      <h2>오늘의 핵심</h2>
+<ul>
+<li>OpenAI와 Anthropic이 암호학 분야의 최근 발전에 대한 공동 성명을 발표했습니다. 이는 AI 보안 및 신뢰성 향상에 중요한 의미를 가집니다. <a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noreferrer">joint statement from Anthropic and OpenAI on recent advances in cryptography</a></li>
+<li>Mistral에서 코딩 에이전트인 Vibe를 출시했습니다. 이는 대규모 코드베이스를 다루는 개발자들에게 유용할 수 있습니다. <a href="https://mistral.ai/products/vibe/" target="_blank" rel="noreferrer">Mistral Vibe: The coding agent for chonky codebases</a></li>
+<li>OpenAI에서 MCP Filesystem Tools를 공개했습니다. 이는 파일 시스템 관리 및 상호작용에 새로운 가능성을 제시합니다. <a href="https://github.com/openai/mcpfs" target="_blank" rel="noreferrer">OpenAI mcpfs: MCP Filesystem Tools</a></li>
+<li>Anthropic의 이상적인 운영 방식에 대한 논의가 있습니다. 이는 AI 기업의 윤리적 책임에 대한 중요한 질문을 제기합니다. <a href="https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals" target="_blank" rel="noreferrer">Anthropic is not living up to its ideals</a></li>
+</ul>
+<h2>자세히 보기</h2>
+<h3>AI</h3>
+<ul>
+<li>OpenAI와 Anthropic은 암호학 분야의 최신 발전에 대한 공동 성명을 발표했습니다. <a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noreferrer">joint statement from Anthropic and OpenAI on recent advances in cryptography</a></li>
+<li>Mistral에서 대규모 코드베이스를 위한 코딩 에이전트인 Vibe를 출시했습니다. <a href="https://mistral.ai/products/vibe/" target="_blank" rel="noreferrer">Mistral Vibe: The coding agent for chonky codebases</a></li>
+<li>AI 에이전트가 다크 웹에서 코카인을 구매할 수 있는지에 대한 흥미로운 탐구가 있습니다. <a href="https://ghollbeck.github.io/claude-coke-blog/" target="_blank" rel="noreferrer">Claude Coke: Would Al agents buy cocaine from the dark web?</a></li>
+<li>AI 에이전트가 개인 정보를 대규모로 프로파일링할 수 있으며, 이는 비용 효율성이 18배 낮다는 연구 결과가 있습니다. <a href="https://arxiv.org/abs/2612.02638" target="_blank" rel="noreferrer">AI Agents Enable Mass Profiling: Matching PIs at 18x Lower Cost</a></li>
+<li>중국 모델에서 주요 AI 돌파구가 나오지 않는 이유에 대한 질문이 제기되었습니다. <a href="https://news.ycombinator.com/item?id=50776838" target="_blank" rel="noreferrer">Ask HN: Why aren&#x27;t we also seeing major AI breakthroughs from Chinese models?</a></li>
+</ul>
+<h3>개발 이슈</h3>
+<ul>
+<li>OpenAI에서 MCP Filesystem Tools를 공개했습니다. <a href="https://github.com/openai/mcpfs" target="_blank" rel="noreferrer">OpenAI mcpfs: MCP Filesystem Tools</a></li>
+<li>REST HATEOAS 대신 MCP를 사용한 이유에 대한 논의가 있습니다. <a href="https://fieldmappings.com/blog/2026/hateoas-vs-mcp-the-affordances-were-always-there" target="_blank" rel="noreferrer">Why did we not use REST HATEOAS instead of MCP</a></li>
+<li>Java4Shell은 Java를 사용해야 하는 이유를 제시합니다. <a href="https://mccue.dev/pages/11-18-26-java4shell" target="_blank" rel="noreferrer">Java4Shell is a reason to use Java</a></li>
+<li>Gaia 프로젝트는 우리 은하와 그 너머의 20억 개 별 지도를 공개했습니다. <a href="https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond" target="_blank" rel="noreferrer">Gaia unveils two-billion-star map of our galaxy and beyond</a></li>
+<li>OpenAI의 성장이 둔화되면서 AI 붐에 대한 두려움이 다시 커지고 있습니다. <a href="https://www.latimes.com/business/story/2026-12-04/openai-growth-stalls-reigniting-fears-about-ai-boom" target="_blank" rel="noreferrer">OpenAI growth stalls, reigniting fears about the AI boom</a></li>
+</ul>
+<h3>개발 도구</h3>
+<ul>
+<li>OpenAI에서 MCP Filesystem Tools를 공개했습니다. <a href="https://github.com/openai/mcpfs" target="_blank" rel="noreferrer">OpenAI mcpfs: MCP Filesystem Tools</a></li>
+<li>Rust로 재작성되어 성능이 크게 향상된 GitVolt 2.0이 공개되었습니다. <a href="https://gitvolt.com/" target="_blank" rel="noreferrer">Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements</a></li>
+<li>LLM을 5E 게임 마스터로 사용하는 코드 등급 벤치마크인 D20 Bench가 공개되었습니다. <a href="https://d20bench.com" target="_blank" rel="noreferrer">Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters</a></li>
+<li>AI 코딩 에이전트를 위한 84개의 오픈 소스 UI 스킬 팩을 제공하는 Uikits.tech가 공개되었습니다. <a href="https://uikits.tech" target="_blank" rel="noreferrer">Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents</a></li>
+<li>에이전트의 구독 사용량 컨텍스트를 제공하는 Pulse가 공개되었습니다. <a href="https://github.com/ashwnn/pulse" target="_blank" rel="noreferrer">Show HN: Pulse – Give your AI harnesses subscription usage context</a></li>
+</ul>
+<h2>신뢰도 메모</h2>
+<ul>
+<li>Anthropic의 이상적인 운영 방식에 대한 논의는 내부적인 문제일 수 있으며, 외부 관찰자의 주관적인 해석이 포함될 수 있습니다. <a href="https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals" target="_blank" rel="noreferrer">Anthropic is not living up to its ideals</a></li>
+<li>Anthropic의 불평등 채용 의혹에 대한 논의는 Reddit 게시물에 기반하고 있어 추가적인 검증이 필요할 수 있습니다. <a href="https://www.reddit.com/r/Anthropic/comments/1y10bxa/nepotism_at_anthropic/" target="_blank" rel="noreferrer">Nepotism at Anthropic</a></li>
+<li>OpenAI의 P=BQP 증명 실패 주장은 트위터 게시물에 기반하고 있으며, 이는 아직 학술적으로 검증되지 않은 주장일 수 있습니다. <a href="https://twitter.com/markchen90/status/2129032404861907422" target="_blank" rel="noreferrer">OpenAI hasn&#x27;t proved P=BQP</a></li>
+</ul>
+<h2>개발자 해커톤·공모전</h2>
+<ul>
+<li><a href="https://www.wevity.com/?c=find&amp;s=1&amp;gbn=view&amp;gp=1&amp;ix=112589" target="_blank" rel="noreferrer">뉴테이크 AI 영상 공모전 - NEW TAKE ON AI</a> - Wevity, D-4.</li>
+<li><a href="https://www.contestkorea.com/sub/view.php?int_gbn=1&amp;Txt_bcode=031410001&amp;str_no=202612030032" target="_blank" rel="noreferrer">아이디어•건축•창업 학문•과학•IT FLIP 48 충주 48시간 지역 문제해결 해커톤</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_cfree/egoread.php?bd=2&amp;seq=11411" target="_blank" rel="noreferrer">[정보] 2026 경시대회 공고 모음 (수학,영어,IT.과학,국어,제2외국어,역사 등)</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_movie/egoread.php?bd=8&amp;seq=13193" target="_blank" rel="noreferrer">2026 (사)한국화훼자조금협의회 30초 AI 영상 공모전</a> - Contest Korea.</li>
+</ul>
+    <h2>나에게 맞을 수 있는 청년정책</h2>
+<p>서울 거주·재학·연령과 관심 분야를 기준으로 추린 후보입니다. 신청 전 원문의 세부 자격을 확인하세요.</p>
+<ul>
+<li><a href="https://1in.seoul.go.kr/front/sport/sportView.do?sport_id=a97db018d11c44af845fd028fde7104c" target="_blank" rel="noreferrer">2026 전월세 안심계약 도움서비스 운영</a> — 주거 · 접수: 20260101 ~ 20261231.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100046" target="_blank" rel="noreferrer">2026 청년 월세 지원</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100037" target="_blank" rel="noreferrer">2026 청년안심주택 공급매입</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득.</li>
+<li><a href="https://www.daegu.go.kr/YouthPolicy/index.do?menu_id=00939131&amp;menu_link=/front/youthpolicy/selectYouthpolicy.do" target="_blank" rel="noreferrer">귀환 청년 주거지원공공기관 사택제공</a> — 주거 · 접수: 상시. 추가 확인: 추가 자격.</li>
+<li><a href="https://www.myhome.go.kr/hws/portal/main/getMgtMainYhsPage.do" target="_blank" rel="noreferrer">기숙사형 청년주택 공급</a> — 주거 · 접수: 상시. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://www.nysc.or.kr/nysc/" target="_blank" rel="noreferrer">찾아가는 청년주거 상담소</a> — 주거 · 접수: 상시.</li>
+<li><a href="https://www.molit.go.kr/" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급공공지원민감임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+<li><a href="https://www.myhome.go.kr/hws/portal/main/getMgtMainPage.do" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급매입임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+</ul>
+</article>
+    <div class="sources">Generated by <code>weekly_brief.py</code>. Public feeds, Hacker News, and configured GitHub releases were used as evidence.</div>
+  </main>
+  <script src="../brief-ui.js" defer></script>
+</body>
+</html>
