@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily AI/Dev Brief - 2026-12-07</title>
+  <script type="application/json" id="brief-visuals">[{"headline": "OpenAI, 광고 수익 '연간 환산' 방식 공개", "kind": "facts", "points": [{"label": "광고 수익", "detail": "하루 매출 기반 연간 환산 방식"}, {"label": "금액", "detail": "30억 달러"}]}, {"headline": "Claude, 버그 보고서 작성 시 토큰 소모", "kind": "flow", "points": [{"label": "원인", "detail": "버그 보고서 준비 과정"}, {"label": "결과", "detail": "사용자 토큰 소모 발생"}]}, {"headline": "Gemini API, 대화 중 시스템 지침 변경 가능", "kind": "facts", "points": [{"label": "기능", "detail": "대화 중 시스템 지침 업데이트"}, {"label": "대상", "detail": "Gemini API"}]}, {"headline": "LLM 허니팟 네트워크 운영 학습 내용", "kind": "none", "points": [], "image": "https://cdn.sanity.io/images/s4bbaney/production/d1d71bff82891b61a48d5b61fa62a2acbe4ce7a3-2000x800.png?w=1200&h=630&fit=crop&auto=format"}]</script>
+  <link rel="stylesheet" href="../brief-ui.css">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f8fa;
+      --panel: #ffffff;
+      --text: #17202a;
+      --muted: #607080;
+      --line: #d9e0e7;
+      --accent: #0b6bcb;
+      --accent-bg: #e8f2ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101316;
+        --panel: #181d22;
+        --text: #edf1f5;
+        --muted: #a7b2bd;
+        --line: #2a333c;
+        --accent: #74b7ff;
+        --accent-bg: #17293a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-bg);
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.12;
+      margin: 0 0 10px;
+      letter-spacing: 0;
+    }
+    .meta {
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 14px;
+    }
+    .meta span {
+      display: inline-flex;
+      align-items: center;
+    }
+    article {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 28px;
+    }
+    h2 {
+      border-top: 1px solid var(--line);
+      font-size: 22px;
+      margin: 30px 0 12px;
+      padding-top: 22px;
+      letter-spacing: 0;
+    }
+    h2:first-child {
+      border-top: 0;
+      margin-top: 0;
+      padding-top: 0;
+    }
+    h3 {
+      font-size: 18px;
+      margin: 22px 0 8px;
+      letter-spacing: 0;
+    }
+    p { margin: 10px 0 16px; }
+    strong { font-weight: 750; }
+    ul {
+      padding-left: 22px;
+      margin: 10px 0 18px;
+    }
+    li { margin: 8px 0; }
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    .sources {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 640px) {
+      main { padding: 24px 14px 44px; }
+      article { padding: 20px; }
+    }
+    @media print {
+      body { background: #fff; }
+      main { padding: 0; }
+      article { border: 0; padding: 0; }
+      a { color: #000; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="badge">Daily Brief</div>
+      <h1>AI, 개발 이슈, 개발 도구 브리프</h1>
+      <div class="meta">
+        <span>대상: 최근 24시간</span>
+        <span>기간: 12-06 13:00 - 12-07 13:00 (Asia/Seoul)</span>
+        <span>생성: 2026-12-07 13:01</span>
+        <span>수집 항목: 100개</span>
+      </div>
+    </header>
+    <article>
+      <h2>오늘의 핵심</h2>
+<ul>
+<li>OpenAI의 CFO는 &quot;$3B 광고 실행률&quot;이 하루 기준 연간화된 수치라고 밝혔습니다. 이는 OpenAI의 성장 둔화와 함께 주목할 만한 재무 발표입니다. <a href="https://twitter.com/ns123abc/status/2128911006709457268" target="_blank" rel="noreferrer">OpenAI&#x27;s CFO reveals &quot;$3B ad run rate&quot; was annualized off one day</a></li>
+<li>Claude는 이제 버그 보고서 작성을 위해 사용자의 토큰을 소모합니다. 이는 사용자에게 예상치 못한 비용을 발생시킬 수 있습니다. <a href="https://twitter.com/game00dev/status/2129709935953076495" target="_blank" rel="noreferrer">Claude now burns your own tokens preparing bug reports for Anthropic</a></li>
+<li>Gemini API에 대화 중 시스템 지침을 변경할 수 있는 기능이 추가되었습니다. 이는 AI 모델과의 상호작용을 더욱 동적으로 만들 수 있습니다. <a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" target="_blank" rel="noreferrer">Mid-conversation system instructions in the Gemini API</a></li>
+<li>LLM 허니팟 네트워크 운영에서 얻은 교훈은 LLM 보안 및 악용 방지에 대한 중요한 통찰력을 제공합니다. <a href="https://vectoral.com/blog/llm-honeypot-network" target="_blank" rel="noreferrer">Learnings from running an LLM honeypot network</a></li>
+</ul>
+<h2>자세히 보기</h2>
+<h3>AI</h3>
+<ul>
+<li>OpenAI의 CFO는 &quot;$3B 광고 실행률&quot;이 하루 기준 연간화된 수치라고 밝혔습니다. 이는 OpenAI의 성장 둔화와 함께 주목할 만한 재무 발표입니다. <a href="https://twitter.com/ns123abc/status/2128911006709457268" target="_blank" rel="noreferrer">OpenAI&#x27;s CFO reveals &quot;$3B ad run rate&quot; was annualized off one day</a></li>
+<li>Claude는 이제 버그 보고서 작성을 위해 사용자의 토큰을 소모합니다. 이는 사용자에게 예상치 못한 비용을 발생시킬 수 있습니다. <a href="https://twitter.com/game00dev/status/2129709935953076495" target="_blank" rel="noreferrer">Claude now burns your own tokens preparing bug reports for Anthropic</a></li>
+<li>Gemini API에 대화 중 시스템 지침을 변경할 수 있는 기능이 추가되었습니다. 이는 AI 모델과의 상호작용을 더욱 동적으로 만들 수 있습니다. <a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" target="_blank" rel="noreferrer">Mid-conversation system instructions in the Gemini API</a></li>
+<li>LLM 허니팟 네트워크 운영에서 얻은 교훈은 LLM 보안 및 악용 방지에 대한 중요한 통찰력을 제공합니다. <a href="https://vectoral.com/blog/llm-honeypot-network" target="_blank" rel="noreferrer">Learnings from running an LLM honeypot network</a></li>
+<li>Apple은 AI를 위해 iOS를 재창조해야 하며 아이폰을 대체하는 것이 아니라 AI 에이전트의 잠재력을 활용해야 합니다. <a href="https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement" target="_blank" rel="noreferrer">Apple Needs to Reinvent iOS for AI, Not Replace the iPhone</a></li>
+</ul>
+<h3>개발 이슈</h3>
+<ul>
+<li>Langchain-core 1.9.2 버전이 릴리스되었습니다. 주요 변경 사항으로는 `ainvoke` 취소 시 채팅 모델 실행 종료 및 배치 실행 완료 대기 등이 포함됩니다. <a href="https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.2" target="_blank" rel="noreferrer">langchain-core==1.9.2</a></li>
+<li>Nov 아웃티지가 암호화폐 업데이트와 관련이 있는지에 대한 논의가 있습니다. <a href="https://news.ycombinator.com/item?id=50782906" target="_blank" rel="noreferrer">Were Nov outages insider companies updating cryptography?</a></li>
+<li>Rust로 구현된 A2A v1.0 및 MCP 2.0 게이트웨이가 공개되었습니다. 이는 973 RPS와 13.5 MB RAM을 사용합니다. <a href="https://github.com/csa7mdm/a2a-gateway" target="_blank" rel="noreferrer">Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)</a></li>
+</ul>
+<h3>개발 도구</h3>
+<ul>
+<li>LLM UI의 문제점과 이를 피하는 방법에 대한 논의가 있습니다. <a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb" target="_blank" rel="noreferrer">LLM UI smells and how to avoid them</a></li>
+<li>프롬프트 캐싱을 통해 AI 에이전트 비용을 3배 절감했지만 테스트에서 문제가 발생했습니다. <a href="https://limascloud.com/2026/12/06/mergecrew-claudedvan-round-two-part-1/" target="_blank" rel="noreferrer">Prompt caching made my AI agents 3x cheaper, then the tests started biting</a></li>
+<li>Mac 및 Linux용 HDR을 지원하는 비디오 플레이어인 Plays가 공개되었습니다. <a href="https://github.com/velocityzen/Plays" target="_blank" rel="noreferrer">Show HN: Plays – a video player for macOS and Linux that gets HDR right</a></li>
+<li>Llmrun은 사용자의 하드웨어에서 실행 가능한 LLM을 확인할 수 있는 도구입니다. <a href="https://llmrun.dev" target="_blank" rel="noreferrer">Show HN: Llmrun – Which LLMs can your hardware run?</a></li>
+<li>Antler는 Jira, PR, CI를 위한 역할 기반 CLI 및 쓰기 권한이 있는 Claude Code 플러그인입니다. <a href="https://github.com/bppdddqqqq/antler" target="_blank" rel="noreferrer">Antler: Role-based CLI and write-gated Claude Code plugin for Jira, PRs, and CI</a></li>
+</ul>
+<h2>신뢰도 메모</h2>
+<ul>
+<li>OpenAI의 CFO 발언은 단일 날짜의 데이터를 기반으로 연간화된 수치이므로 전체적인 재무 상태를 나타내지 않을 수 있습니다. <a href="https://twitter.com/ns123abc/status/2128911006709457268" target="_blank" rel="noreferrer">OpenAI&#x27;s CFO reveals &quot;$3B ad run rate&quot; was annualized off one day</a></li>
+<li>AI 에이전트가 사용자를 보호하는 방식에 대한 기사는 개인적인 경험을 바탕으로 하므로 일반화하기 어려울 수 있습니다. <a href="https://www.bbc.com/news/articles/cxvg21mzypyyo" target="_blank" rel="noreferrer">I let an AI agent organise my life and it became weirdly protective of me</a></li>
+<li>Nov 아웃티지에 대한 질문은 추측에 기반한 것으로, 명확한 증거가 제시되지 않았습니다. <a href="https://news.ycombinator.com/item?id=50782906" target="_blank" rel="noreferrer">Were Nov outages insider companies updating cryptography?</a></li>
+</ul>
+<h2>개발자 해커톤·공모전</h2>
+<ul>
+<li><a href="https://www.wevity.com/?c=find&amp;s=1&amp;gbn=view&amp;gp=1&amp;ix=112589" target="_blank" rel="noreferrer">뉴테이크 AI 영상 공모전 - NEW TAKE ON AI</a> - Wevity, D-0.</li>
+<li><a href="https://www.contestkorea.com/sub/view.php?int_gbn=1&amp;Txt_bcode=031410001&amp;str_no=202612030032" target="_blank" rel="noreferrer">아이디어•건축•창업 학문•과학•IT FLIP 48 충주 48시간 지역 문제해결 해커톤</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_cfree/egoread.php?bd=2&amp;seq=11411" target="_blank" rel="noreferrer">[정보] 2026 경시대회 공고 모음 (수학,영어,IT.과학,국어,제2외국어,역사 등)</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_movie/egoread.php?bd=8&amp;seq=13193" target="_blank" rel="noreferrer">2026 (사)한국화훼자조금협의회 30초 AI 영상 공모전</a> - Contest Korea.</li>
+</ul>
+    <h2>나에게 맞을 수 있는 청년정책</h2>
+<p>서울 거주·재학·연령과 관심 분야를 기준으로 추린 후보입니다. 신청 전 원문의 세부 자격을 확인하세요.</p>
+<ul>
+<li><a href="https://1in.seoul.go.kr/front/sport/sportView.do?sport_id=a97db018d11c44af845fd028fde7104c" target="_blank" rel="noreferrer">2026 전월세 안심계약 도움서비스 운영</a> — 주거 · 접수: 20260101 ~ 20261231.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100046" target="_blank" rel="noreferrer">2026 청년 월세 지원</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100037" target="_blank" rel="noreferrer">2026 청년안심주택 공급매입</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득.</li>
+<li><a href="https://www.daegu.go.kr/YouthPolicy/index.do?menu_id=00939131&amp;menu_link=/front/youthpolicy/selectYouthpolicy.do" target="_blank" rel="noreferrer">귀환 청년 주거지원공공기관 사택제공</a> — 주거 · 접수: 상시. 추가 확인: 추가 자격.</li>
+<li><a href="https://www.myhome.go.kr/hws/portal/main/getMgtMainYhsPage.do" target="_blank" rel="noreferrer">기숙사형 청년주택 공급</a> — 주거 · 접수: 상시. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://www.nysc.or.kr/nysc/" target="_blank" rel="noreferrer">찾아가는 청년주거 상담소</a> — 주거 · 접수: 상시.</li>
+<li><a href="https://www.molit.go.kr/" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급공공지원민감임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+<li><a href="https://www.myhome.go.kr/hws/portal/main/getMgtMainPage.do" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급매입임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+</ul>
+</article>
+    <div class="sources">Generated by <code>weekly_brief.py</code>. Public feeds, Hacker News, and configured GitHub releases were used as evidence.</div>
+  </main>
+  <script src="../brief-ui.js" defer></script>
+</body>
+</html>
