@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily AI/Dev Brief - 2026-12-11</title>
+  <script type="application/json" id="brief-visuals">[{"headline": "Claude Code 세션 복구 도구 출시", "kind": "flow", "points": [{"label": "출시", "detail": "Claude Code 세션 및 데이터 복구 도구"}, {"label": "목적", "detail": "개발자 세션 안전하게 보존"}]}, {"headline": "AlphaFold, 세포 연결망 매핑", "kind": "facts", "points": [{"label": "도구", "detail": "AlphaFold Kinome"}, {"label": "기능", "detail": "세포 내부 연결망 매핑"}, {"label": "영향", "detail": "생명 과학 연구 통찰력 제공"}]}, {"headline": "다리오 아모데이, 타임지 '올해의 인물'", "kind": "facts", "points": [{"label": "인물", "detail": "다리오 아모데이"}, {"label": "선정", "detail": "타임지 '올해의 인물'"}, {"label": "의미", "detail": "AI 업계 영향력 보여줌"}]}, {"headline": "AI 모델 사전 훈련 데이터 영향", "kind": "flow", "points": [{"label": "주제", "detail": "AI 모델 사전 훈련 데이터"}, {"label": "결과", "detail": "모델 정렬에 큰 영향 가능성"}]}]</script>
+  <link rel="stylesheet" href="../brief-ui.css">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f8fa;
+      --panel: #ffffff;
+      --text: #17202a;
+      --muted: #607080;
+      --line: #d9e0e7;
+      --accent: #0b6bcb;
+      --accent-bg: #e8f2ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101316;
+        --panel: #181d22;
+        --text: #edf1f5;
+        --muted: #a7b2bd;
+        --line: #2a333c;
+        --accent: #74b7ff;
+        --accent-bg: #17293a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-bg);
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.12;
+      margin: 0 0 10px;
+      letter-spacing: 0;
+    }
+    .meta {
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 14px;
+    }
+    .meta span {
+      display: inline-flex;
+      align-items: center;
+    }
+    article {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 28px;
+    }
+    h2 {
+      border-top: 1px solid var(--line);
+      font-size: 22px;
+      margin: 30px 0 12px;
+      padding-top: 22px;
+      letter-spacing: 0;
+    }
+    h2:first-child {
+      border-top: 0;
+      margin-top: 0;
+      padding-top: 0;
+    }
+    h3 {
+      font-size: 18px;
+      margin: 22px 0 8px;
+      letter-spacing: 0;
+    }
+    p { margin: 10px 0 16px; }
+    strong { font-weight: 750; }
+    ul {
+      padding-left: 22px;
+      margin: 10px 0 18px;
+    }
+    li { margin: 8px 0; }
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    .sources {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 640px) {
+      main { padding: 24px 14px 44px; }
+      article { padding: 20px; }
+    }
+    @media print {
+      body { background: #fff; }
+      main { padding: 0; }
+      article { border: 0; padding: 0; }
+      a { color: #000; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="badge">Daily Brief</div>
+      <h1>AI, 개발 이슈, 개발 도구 브리프</h1>
+      <div class="meta">
+        <span>대상: 최근 24시간</span>
+        <span>기간: 12-10 20:55 - 12-11 20:55 (Asia/Seoul)</span>
+        <span>생성: 2026-12-11 20:56</span>
+        <span>수집 항목: 133개</span>
+      </div>
+    </header>
+    <article>
+      <h2>오늘의 핵심</h2>
+<ul>
+<li><a href="https://github.com/0xSero/claude-exit" target="_blank" rel="noreferrer">Claude Code 세션 및 데이터 복구 도구</a>가 출시되어 개발자가 Claude Code 세션을 안전하게 보존할 수 있습니다.</li>
+<li><a href="https://deepmind.google.blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/" target="_blank" rel="noreferrer">AlphaFold Kinome</a>은 세포 내부의 복잡한 연결망을 매핑하여 생명 과학 연구에 중요한 통찰력을 제공합니다.</li>
+<li><a href="https://www.upi.com/Top_News/US/2026/12/10/time-anthropic-ceo-dario-amodei/5941796925171/" target="_blank" rel="noreferrer">Anthropic CEO 다리오 아모데이</a>가 타임지 &#x27;올해의 인물&#x27;로 선정되어 AI 업계의 영향력을 보여줍니다.</li>
+<li><a href="https://alignment.anthropic.com/2026/pretraining-misalignment/" target="_blank" rel="noreferrer">AI 모델의 사전 훈련 데이터</a>가 모델의 정렬에 큰 영향을 미칠 수 있다는 연구 결과가 발표되었습니다.</li>
+</ul>
+<h2>자세히 보기</h2>
+<h3>AI</h3>
+<ul>
+<li><a href="https://github.com/0xSero/claude-exit" target="_blank" rel="noreferrer">Claude Code 세션 및 데이터 복구 도구</a>가 출시되어 개발자가 Claude Code 세션을 안전하게 보존할 수 있습니다.</li>
+<li><a href="https://deepmind.google.blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/" target="_blank" rel="noreferrer">AlphaFold Kinome</a>은 세포 내부의 복잡한 연결망을 매핑하여 생명 과학 연구에 중요한 통찰력을 제공합니다.</li>
+<li><a href="https://www.upi.com/Top_News/US/2026/12/10/time-anthropic-ceo-dario-amodei/5941796925171/" target="_blank" rel="noreferrer">Anthropic CEO 다리오 아모데이</a>가 타임지 &#x27;올해의 인물&#x27;로 선정되어 AI 업계의 영향력을 보여줍니다.</li>
+<li><a href="https://alignment.anthropic.com/2026/pretraining-misalignment/" target="_blank" rel="noreferrer">AI 모델의 사전 훈련 데이터</a>가 모델의 정렬에 큰 영향을 미칠 수 있다는 연구 결과가 발표되었습니다.</li>
+<li><a href="https://merrai.co/" target="_blank" rel="noreferrer">Merrai</a>는 상호 운용 가능한 컨텍스트를 갖춘 AI를 위한 범용 인터페이스를 제공합니다.</li>
+</ul>
+<h3>개발 이슈</h3>
+<ul>
+<li><a href="https://github.com/vercel/ai/releases/tag/%40ai-sdk/vue%403.0.346" target="_blank" rel="noreferrer">Vercel AI SDK</a>의 Vue, Svelte, RSC, React, Langchain, LlamaIndex 등 다양한 라이브러리에 대한 패치 업데이트가 있었습니다.</li>
+<li><a href="https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.6.0" target="_blank" rel="noreferrer">Langchain</a>이 1.6.0 버전으로 업데이트되어 네이티브 도구 검색 모드 및 관련 기능이 추가되었습니다.</li>
+<li><a href="https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.20.0" target="_blank" rel="noreferrer">Anthropic Python SDK</a>가 v2.20.0으로 업데이트되어 Claude.ai 프로젝트 필터링 및 그룹화 기능이 추가되었습니다.</li>
+<li><a href="https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp" target="_blank" rel="noreferrer">Meta</a>가 WhatsApp에서 경쟁 AI 에이전트 사용을 방해하는지에 대한 영국 경쟁 당국의 조사가 시작되었습니다.</li>
+</ul>
+<h3>개발 도구</h3>
+<ul>
+<li><a href="https://github.com/Dicklesworthstone/pi_agent_rust" target="_blank" rel="noreferrer">pi_agent_rust</a>는 Rust로 작성된 네이티브 AI 코딩 에이전트 CLI입니다.</li>
+<li><a href="https://merrai.co/" target="_blank" rel="noreferrer">Merrai</a>는 상호 운용 가능한 컨텍스트를 갖춘 AI를 위한 범용 인터페이스를 제공합니다.</li>
+<li><a href="https://huggingface.co/Ricuicui/pioupiou-jepa-1.8" target="_blank" rel="noreferrer">Pioupiou</a>는 트랜스포머 없이 7B LLM보다 94배 빠른 JEPA 모델입니다.</li>
+</ul>
+<h2>신뢰도 메모</h2>
+<ul>
+<li>Nscale의 Anthropic 데이터 센터 건설 중단 소식은 여러 출처에서 반복적으로 보도되었습니다.</li>
+<li>Claude Code의 오류 발생 및 복구 도구 출시에 대한 정보는 Hacker News에서 주로 확인되었습니다.</li>
+</ul>
+<h2>개발자 해커톤·공모전</h2>
+<ul>
+<li><a href="https://www.wevity.com/?c=find&amp;s=1&amp;gbn=view&amp;gp=1&amp;ix=112343" target="_blank" rel="noreferrer">VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전 SPECIAL IDEA</a> - Wevity, D-2.</li>
+<li><a href="https://www.contestkorea.com/sub/view.php?int_gbn=1&amp;Txt_bcode=031410001&amp;str_no=202612090022" target="_blank" rel="noreferrer">아이디어•건축•창업 2026 천안시 AI 기본사회를 위한 아이디어 경진대회</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_cfree/egoread.php?bd=2&amp;seq=11411" target="_blank" rel="noreferrer">[정보] 2026 경시대회 공고 모음 (수학,영어,IT.과학,국어,제2외국어,역사 등)</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_movie/egoread.php?bd=8&amp;seq=13193" target="_blank" rel="noreferrer">2026 (사)한국화훼자조금협의회 30초 AI 영상 공모전</a> - Contest Korea.</li>
+</ul>
+    <h2>나에게 맞을 수 있는 청년정책</h2>
+<p>서울 거주·재학·연령과 관심 분야를 기준으로 추린 후보입니다. 신청 전 원문의 세부 자격을 확인하세요.</p>
+<ul>
+<li><a href="https://1in.seoul.go.kr/front/sport/sportView.do?sport_id=a97db018d11c44af845fd028fde7104c" target="_blank" rel="noreferrer">2026 전월세 안심계약 도움서비스 운영</a> — 주거 · 접수: 20260101 ~ 20261231.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100046" target="_blank" rel="noreferrer">2026 청년 월세 지원</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100037" target="_blank" rel="noreferrer">2026 청년안심주택 공급매입</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득.</li>
+<li><a href="https://www.daegu.go.kr/YouthPolicy/index.do?menu_id=00939131&amp;menu_link=/front/youthpolicy/selectYouthpolicy.do" target="_blank" rel="noreferrer">귀환 청년 주거지원공공기관 사택제공</a> — 주거 · 접수: 상시. 추가 확인: 추가 자격.</li>
+<li><a href="https://www.myhome.go.kr/hws/portal/main/getMgtMainYhsPage.do" target="_blank" rel="noreferrer">기숙사형 청년주택 공급</a> — 주거 · 접수: 상시. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://www.nysc.or.kr/nysc/" target="_blank" rel="noreferrer">찾아가는 청년주거 상담소</a> — 주거 · 접수: 상시.</li>
+<li><a href="https://www.molit.go.kr/" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급공공지원민감임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+<li><a href="https://www.myhome.go.kr/hws/portal/main/getMgtMainPage.do" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급매입임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+</ul>
+</article>
+    <div class="sources">Generated by <code>weekly_brief.py</code>. Public feeds, Hacker News, and configured GitHub releases were used as evidence.</div>
+  </main>
+  <script src="../brief-ui.js" defer></script>
+</body>
+</html>
