@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily AI/Dev Brief - 2026-12-16</title>
+  <script type="application/json" id="brief-visuals">[{"headline": "베일 추측, 3차원 소수 관련 증명 완료", "kind": "facts", "points": [{"label": "증명 완료", "detail": "베일 추측이 3차원 소수와 관련하여 증명되었습니다."}, {"label": "논문 공개", "detail": "관련 논문이 2026년 12월 14일에 공개되었습니다."}]}, {"headline": "누뱅크, AI 에이전트 위한 MCP 서버 제공", "kind": "facts", "points": [{"label": "서비스 발표", "detail": "누뱅크가 AI 에이전트용 MCP 서버를 제공합니다."}, {"label": "지원 언어", "detail": "서비스는 영어 등 다국어 지원을 제공합니다."}]}, {"headline": "개발자 위한 오픈소스 AI 학습 스택 공개", "kind": "facts", "points": [{"label": "새로운 도구", "detail": "개발자를 위한 Grad라는 오픈소스 스택이 공개되었습니다."}, {"label": "기능", "detail": "AI 모델 학습 후 관리 기능을 제공합니다."}]}, {"headline": "영국, 메타에 경쟁 AI 왓츠앱 허용 명령", "kind": "flow", "points": [{"label": "규제 기관", "detail": "영국 경쟁 규제 당국이 명령을 내렸습니다."}, {"label": "명령 내용", "detail": "메타는 왓츠앱에서 경쟁 AI 에이전트 허용해야 합니다."}, {"label": "발표 시점", "detail": "2026년 12월 14일에 발표되었습니다."}]}]</script>
+  <link rel="stylesheet" href="../brief-ui.css">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f8fa;
+      --panel: #ffffff;
+      --text: #17202a;
+      --muted: #607080;
+      --line: #d9e0e7;
+      --accent: #0b6bcb;
+      --accent-bg: #e8f2ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101316;
+        --panel: #181d22;
+        --text: #edf1f5;
+        --muted: #a7b2bd;
+        --line: #2a333c;
+        --accent: #74b7ff;
+        --accent-bg: #17293a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-bg);
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.12;
+      margin: 0 0 10px;
+      letter-spacing: 0;
+    }
+    .meta {
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 14px;
+    }
+    .meta span {
+      display: inline-flex;
+      align-items: center;
+    }
+    article {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 28px;
+    }
+    h2 {
+      border-top: 1px solid var(--line);
+      font-size: 22px;
+      margin: 30px 0 12px;
+      padding-top: 22px;
+      letter-spacing: 0;
+    }
+    h2:first-child {
+      border-top: 0;
+      margin-top: 0;
+      padding-top: 0;
+    }
+    h3 {
+      font-size: 18px;
+      margin: 22px 0 8px;
+      letter-spacing: 0;
+    }
+    p { margin: 10px 0 16px; }
+    strong { font-weight: 750; }
+    ul {
+      padding-left: 22px;
+      margin: 10px 0 18px;
+    }
+    li { margin: 8px 0; }
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    .sources {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 640px) {
+      main { padding: 24px 14px 44px; }
+      article { padding: 20px; }
+    }
+    @media print {
+      body { background: #fff; }
+      main { padding: 0; }
+      article { border: 0; padding: 0; }
+      a { color: #000; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="badge">Daily Brief</div>
+      <h1>AI, 개발 이슈, 개발 도구 브리프</h1>
+      <div class="meta">
+        <span>대상: 최근 24시간</span>
+        <span>기간: 12-15 01:24 - 12-16 01:24 (Asia/Seoul)</span>
+        <span>생성: 2026-12-16 01:25</span>
+        <span>수집 항목: 118개</span>
+      </div>
+    </header>
+    <article>
+      <h2>오늘의 핵심</h2>
+<ul>
+<li>OpenAI가 베일 추측을 해결하며 수학 분야에 큰 진전을 이루었습니다. <a href="https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf" target="_blank" rel="noreferrer">Beal&#x27;s Conjecture Solved</a></li>
+<li>브라질의 Nubank가 AI 에이전트를 위한 MCP 서버를 제공하여 금융 및 AI 통합의 새로운 가능성을 열었습니다. <a href="https://nu-mcp.nubank.com.br/?lang=en" target="_blank" rel="noreferrer">Nubank will provide an MCP server for AI agents</a></li>
+<li>Grad는 개발자를 위한 오픈 소스 후처리 스택으로, LLM 개발 및 배포를 간소화할 것으로 기대됩니다. <a href="https://github.com/gradiated/grad" target="_blank" rel="noreferrer">Show HN: Grad – open-source post-training stack for developers</a></li>
+<li>영국 경쟁 규제 당국이 Meta에게 WhatsApp에서 경쟁 AI 에이전트의 운영을 허용하도록 명령하여 AI 생태계 개방에 대한 중요한 판례를 만들었습니다. <a href="https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/" target="_blank" rel="noreferrer">UK competition regulator orders Meta to allow rival AI agents on WhatsApp</a></li>
+</ul>
+<h2>자세히 보기</h2>
+<h3>AI</h3>
+<ul>
+<li>OpenAI는 새로운 AI 모델인 Skydive를 공개했습니다. <a href="https://openai.com/index/meet-skydive/" target="_blank" rel="noreferrer">Meet Skydive</a></li>
+<li>Anthropic은 주장된 명제에 대한 의도적으로 난독화된 Lean 증명을 공개했습니다. <a href="https://math.mit.edu/~drew/alpoge-anon-claude/" target="_blank" rel="noreferrer">Anthropic releases intentionally obfuscated Lean proofs for claimed statements</a></li>
+<li>TIME의 CEO가 Amodei가 &quot;올해의 인물&quot;로 선정되기 전에 Anthropic에 투자했다는 보도가 나왔습니다. <a href="https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant" target="_blank" rel="noreferrer">TIME&#x27;s CEO Invested in Anthropic Before Amodei Named &quot;Person of the Year&quot;</a></li>
+<li>한국이 전국적으로 무료 AI 에이전트를 출시했습니다. <a href="https://www.koreajoongangdaily.com/business/korea-launches-free-ai-agents-nationwide/13023255" target="_blank" rel="noreferrer">Korea launches free AI agents nationwide</a></li>
+</ul>
+<h3>개발 이슈</h3>
+<ul>
+<li>VS Code 1.151 버전이 출시되었습니다. <a href="https://github.com/microsoft/vscode/releases/tag/1.151.0" target="_blank" rel="noreferrer">microsoft/vscode: 1.151</a></li>
+<li>Langchain 1.7.0 버전이 릴리스되었습니다. <a href="https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0" target="_blank" rel="noreferrer">langchain==1.7.0</a></li>
+<li>OpenAI Python 라이브러리가 v3.69.1로 업데이트되었습니다. <a href="https://github.com/openai/openai-python/releases/tag/v3.69.1" target="_blank" rel="noreferrer">openai-python: v3.69.1</a></li>
+<li>Langchain-core 1.9.5 버전이 릴리스되었습니다. <a href="https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5" target="_blank" rel="noreferrer">langchain-core==1.9.5</a></li>
+<li>Anthropic SDK Python이 v2.21.0으로 업데이트되었습니다. <a href="https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0" target="_blank" rel="noreferrer">anthropic-sdk-python: v2.21.0</a></li>
+</ul>
+<h3>개발 도구</h3>
+<ul>
+<li>Grad는 개발자를 위한 오픈 소스 후처리 스택입니다. <a href="https://github.com/gradiated/grad" target="_blank" rel="noreferrer">Show HN: Grad – open-source post-training stack for developers</a></li>
+<li>IPv4 Explorer는 모든 IPv4 주소를 하나의 줌 가능한 지도에 표시합니다. <a href="https://ipv4.dev.sarl/" target="_blank" rel="noreferrer">Show HN: IPv4 Explorer, every IPv4 address on one zoomable map</a></li>
+<li>Unc는 코딩 에이전트를 웹 앱으로 이동시키는 도구입니다. <a href="https://github.com/uncooks/unc" target="_blank" rel="noreferrer">Show HN: Unc – Moving coding agents to a web app works surprisingly well</a></li>
+<li>Orquesta-mesh는 Claude Code, Codex 및 자체 에이전트를 위한 메시 코드를 제공합니다. <a href="https://github.com/Getorquesta/orquesta-mesh" target="_blank" rel="noreferrer">Show HN: Orquesta-mesh – mesh as code for Claude Code, Codex and your own agents</a></li>
+</ul>
+<h2>신뢰도 메모</h2>
+<ul>
+<li>일부 기사는 Anthropic과 관련된 투자 및 재정적 측면에 초점을 맞추고 있으며, 이는 기술적 내용보다는 비즈니스 측면에 대한 정보를 제공합니다.</li>
+<li>OpenAI의 베일 추측 해결에 대한 두 개의 링크가 제공되었으며, 하나는 GitHub의 PDF이고 다른 하나는 GitHub의 PDF를 가리키는 링크입니다.</li>
+</ul>
+<h2>개발자 해커톤·공모전</h2>
+<ul>
+<li><a href="https://www.wevity.com/?c=find&amp;s=1&amp;gbn=view&amp;gp=1&amp;ix=112589" target="_blank" rel="noreferrer">뉴테이크 AI 영상 공모전 - NEW TAKE ON AI SPECIAL IDEA</a> - Wevity, D-21.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_cfree/egoread.php?bd=2&amp;seq=11411" target="_blank" rel="noreferrer">[정보] 2026 경시대회 공고 모음 (수학,영어,IT.과학,국어,제2외국어,역사 등)</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/sub/view.php?int_gbn=1&amp;Txt_bcode=030610001&amp;str_no=202612110018" target="_blank" rel="noreferrer">4. (18만원-돈의 설계자 시즌1) 웹툰 캐릭터 &amp; 네이밍 공모전</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_movie/egoread.php?bd=8&amp;seq=13193" target="_blank" rel="noreferrer">2026 (사)한국화훼자조금협의회 30초 AI 영상 공모전</a> - Contest Korea.</li>
+</ul>
+    <h2>나에게 맞을 수 있는 청년정책</h2>
+<p>서울 거주·재학·연령과 관심 분야를 기준으로 추린 후보입니다. 신청 전 원문의 세부 자격을 확인하세요.</p>
+<ul>
+<li><a href="https://1in.seoul.go.kr/front/sport/sportView.do?sport_id=a97db018d11c44af845fd028fde7104c" target="_blank" rel="noreferrer">2026 전월세 안심계약 도움서비스 운영</a> — 주거 · 접수: 20260101 ~ 20261231.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100046" target="_blank" rel="noreferrer">2026 청년 월세 지원</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100037" target="_blank" rel="noreferrer">2026 청년안심주택 공급매입</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득.</li>
+<li><a href="https://www.daegu.go.kr/YouthPolicy/index.do?menu_id=00939131&amp;menu_link=/front/youthpolicy/selectYouthpolicy.do" target="_blank" rel="noreferrer">귀환 청년 주거지원공공기관 사택제공</a> — 주거 · 접수: 상시. 추가 확인: 추가 자격.</li>
+<li><a href="https://www.myhome.go.kr/hws/portal/main/getMgtMainYhsPage.do" target="_blank" rel="noreferrer">기숙사형 청년주택 공급</a> — 주거 · 접수: 상시. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://www.nysc.or.kr/nysc/" target="_blank" rel="noreferrer">찾아가는 청년주거 상담소</a> — 주거 · 접수: 상시.</li>
+<li><a href="https://www.molit.go.kr/" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급공공지원민감임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+<li><a href="https://www.myhome.go.kr/hws/portal/main/getMgtMainPage.do" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급매입임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+</ul>
+</article>
+    <div class="sources">Generated by <code>weekly_brief.py</code>. Public feeds, Hacker News, and configured GitHub releases were used as evidence.</div>
+  </main>
+  <script src="../brief-ui.js" defer></script>
+</body>
+</html>
