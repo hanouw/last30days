@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Daily AI/Dev Brief - 2026-12-16</title>
-  <script type="application/json" id="brief-visuals">[{"headline": "베일 추측, 3차원 소수 관련 증명 완료", "kind": "facts", "points": [{"label": "증명 완료", "detail": "베일 추측이 3차원 소수와 관련하여 증명되었습니다."}, {"label": "논문 공개", "detail": "관련 논문이 2026년 12월 14일에 공개되었습니다."}]}, {"headline": "누뱅크, AI 에이전트 위한 MCP 서버 제공", "kind": "facts", "points": [{"label": "서비스 발표", "detail": "누뱅크가 AI 에이전트용 MCP 서버를 제공합니다."}, {"label": "지원 언어", "detail": "서비스는 영어 등 다국어 지원을 제공합니다."}]}, {"headline": "개발자 위한 오픈소스 AI 학습 스택 공개", "kind": "facts", "points": [{"label": "새로운 도구", "detail": "개발자를 위한 Grad라는 오픈소스 스택이 공개되었습니다."}, {"label": "기능", "detail": "AI 모델 학습 후 관리 기능을 제공합니다."}]}, {"headline": "영국, 메타에 경쟁 AI 왓츠앱 허용 명령", "kind": "flow", "points": [{"label": "규제 기관", "detail": "영국 경쟁 규제 당국이 명령을 내렸습니다."}, {"label": "명령 내용", "detail": "메타는 왓츠앱에서 경쟁 AI 에이전트 허용해야 합니다."}, {"label": "발표 시점", "detail": "2026년 12월 14일에 발표되었습니다."}]}]</script>
+  <script type="application/json" id="brief-visuals">[{"headline": "LLM 시대, Go 언어의 역할 변화", "kind": "none", "points": [], "image": "https://go.dev/doc/gopher/runningsquare.jpg"}, {"headline": "LLM SDK, Go 바이너리 크기 75MB 증가", "kind": "facts", "points": [{"label": "SDK 종류", "detail": "Anthropic, OpenAI"}, {"label": "크기 증가", "detail": "75MB"}]}, {"headline": "ChatGPT, Codex 사용량 제한 통합", "kind": "facts", "points": [{"label": "통합 기능", "detail": "Chat, Work, Codex"}, {"label": "적용 내용", "detail": "사용량 제한"}]}, {"headline": "LLM 활용, 무손실 압축 속도 향상", "kind": "flow", "points": [{"label": "기술", "detail": "LLM 활용"}, {"label": "효과", "detail": "압축 속도 향상"}, {"label": "특징", "detail": "무손실 압축"}]}]</script>
   <link rel="stylesheet" href="../brief-ui.css">
   <style>
     :root {
@@ -132,52 +132,56 @@
       <h1>AI, 개발 이슈, 개발 도구 브리프</h1>
       <div class="meta">
         <span>대상: 최근 24시간</span>
-        <span>기간: 12-15 01:24 - 12-16 01:24 (Asia/Seoul)</span>
-        <span>생성: 2026-12-16 01:25</span>
-        <span>수집 항목: 118개</span>
+        <span>기간: 12-15 19:04 - 12-16 19:04 (Asia/Seoul)</span>
+        <span>생성: 2026-12-16 19:05</span>
+        <span>수집 항목: 141개</span>
       </div>
     </header>
     <article>
       <h2>오늘의 핵심</h2>
 <ul>
-<li>OpenAI가 베일 추측을 해결하며 수학 분야에 큰 진전을 이루었습니다. <a href="https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf" target="_blank" rel="noreferrer">Beal&#x27;s Conjecture Solved</a></li>
-<li>브라질의 Nubank가 AI 에이전트를 위한 MCP 서버를 제공하여 금융 및 AI 통합의 새로운 가능성을 열었습니다. <a href="https://nu-mcp.nubank.com.br/?lang=en" target="_blank" rel="noreferrer">Nubank will provide an MCP server for AI agents</a></li>
-<li>Grad는 개발자를 위한 오픈 소스 후처리 스택으로, LLM 개발 및 배포를 간소화할 것으로 기대됩니다. <a href="https://github.com/gradiated/grad" target="_blank" rel="noreferrer">Show HN: Grad – open-source post-training stack for developers</a></li>
-<li>영국 경쟁 규제 당국이 Meta에게 WhatsApp에서 경쟁 AI 에이전트의 운영을 허용하도록 명령하여 AI 생태계 개방에 대한 중요한 판례를 만들었습니다. <a href="https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/" target="_blank" rel="noreferrer">UK competition regulator orders Meta to allow rival AI agents on WhatsApp</a></li>
+<li>LLM 시대에 Go 언어의 기여 방안을 모색하는 글이 올라왔습니다. <a href="https://go.dev/blog/llm-era" target="_blank" rel="noreferrer">Go Contributions in the LLM Era</a></li>
+<li>Anthropic 및 OpenAI SDK 사용 시 Go 바이너리 크기가 75MB 증가하는 문제가 보고되었습니다. <a href="https://jo3-l.dev/posts/chonky-sdk/" target="_blank" rel="noreferrer">The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB</a></li>
+<li>ChatGPT, Chat, Work, Codex의 사용량 제한이 통합되었습니다. <a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" target="_blank" rel="noreferrer">ChatGPT: Chat, Work and Codex now share usage limits</a></li>
+<li>LLM을 활용한 무손실 압축 속도가 크게 향상되었습니다. <a href="https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/" target="_blank" rel="noreferrer">Way faster lossless compression with LLMs</a></li>
 </ul>
 <h2>자세히 보기</h2>
 <h3>AI</h3>
 <ul>
-<li>OpenAI는 새로운 AI 모델인 Skydive를 공개했습니다. <a href="https://openai.com/index/meet-skydive/" target="_blank" rel="noreferrer">Meet Skydive</a></li>
-<li>Anthropic은 주장된 명제에 대한 의도적으로 난독화된 Lean 증명을 공개했습니다. <a href="https://math.mit.edu/~drew/alpoge-anon-claude/" target="_blank" rel="noreferrer">Anthropic releases intentionally obfuscated Lean proofs for claimed statements</a></li>
-<li>TIME의 CEO가 Amodei가 &quot;올해의 인물&quot;로 선정되기 전에 Anthropic에 투자했다는 보도가 나왔습니다. <a href="https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant" target="_blank" rel="noreferrer">TIME&#x27;s CEO Invested in Anthropic Before Amodei Named &quot;Person of the Year&quot;</a></li>
-<li>한국이 전국적으로 무료 AI 에이전트를 출시했습니다. <a href="https://www.koreajoongangdaily.com/business/korea-launches-free-ai-agents-nationwide/13023255" target="_blank" rel="noreferrer">Korea launches free AI agents nationwide</a></li>
+<li>OpenAI가 수학 난제인 베일 추측(Beal&#x27;s Conjecture)을 해결했다고 발표했습니다. <a href="https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf" target="_blank" rel="noreferrer">Beal&#x27;s Conjecture has been solved by OpenAI</a></li>
+<li>Anthropic은 러시아 전쟁을 위한 기만적인 모집 작전에 Claude가 악용된 사례를 공개했습니다. <a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia" target="_blank" rel="noreferrer">Disrupting Claude&#x27;s use in a deceptive recruitment operation for Russia&#x27;s war</a></li>
+<li>LLM의 컨텍스트 엔지니어링을 위한 하이퍼그래프 메모리 발전 연구인 HarnessKG가 공개되었습니다. <a href="https://arxiv.org/abs/2612.19018" target="_blank" rel="noreferrer">HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering</a></li>
+<li>AI 시대에 새로운 소프트웨어 개발자 후보자를 어떻게 면접해야 할지에 대한 논의가 있습니다. <a href="https://news.ycombinator.com/item?id=50903238" target="_blank" rel="noreferrer">Ask HN: How to interview a new Software Developer candidate in the AI age?</a></li>
+<li>Anthropic 공동 창립자인 Jack Clark는 특이점이 시작되었다고 주장했습니다. <a href="https://www.bbc.com/news/articles/cq1436k00yvlo" target="_blank" rel="noreferrer">Anthropic co-founder Jack Clark says the singularity has begun</a></li>
 </ul>
 <h3>개발 이슈</h3>
 <ul>
-<li>VS Code 1.151 버전이 출시되었습니다. <a href="https://github.com/microsoft/vscode/releases/tag/1.151.0" target="_blank" rel="noreferrer">microsoft/vscode: 1.151</a></li>
-<li>Langchain 1.7.0 버전이 릴리스되었습니다. <a href="https://github.com/langchain-ai/langchain/releases/tag/langchain%3D%3D1.7.0" target="_blank" rel="noreferrer">langchain==1.7.0</a></li>
-<li>OpenAI Python 라이브러리가 v3.69.1로 업데이트되었습니다. <a href="https://github.com/openai/openai-python/releases/tag/v3.69.1" target="_blank" rel="noreferrer">openai-python: v3.69.1</a></li>
-<li>Langchain-core 1.9.5 버전이 릴리스되었습니다. <a href="https://github.com/langchain-ai/langchain/releases/tag/langchain-core%3D%3D1.9.5" target="_blank" rel="noreferrer">langchain-core==1.9.5</a></li>
-<li>Anthropic SDK Python이 v2.21.0으로 업데이트되었습니다. <a href="https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0" target="_blank" rel="noreferrer">anthropic-sdk-python: v2.21.0</a></li>
+<li>OpenAI Python SDK가 v3.71.0으로 업데이트되어 조직 웹훅 엔드포인트 관리가 추가되었습니다. <a href="https://github.com/openai/openai-python/releases/tag/v3.71.0" target="_blank" rel="noreferrer">openai/openai-python: v3.71.0</a></li>
+<li>Vercel의 AI SDK에서 grok 모델 ID가 제거되고 grok-imagine-video-1.5-lite가 추가되었습니다. <a href="https://github.com/vercel/ai/releases/tag/%40ai-sdk/xai%405.0.64" target="_blank" rel="noreferrer">@ai-sdk/xai@5.0.64</a></li>
+<li>Vercel의 AI SDK workflow 모듈이 업데이트되어 `wrapLanguageModel()`로 래핑된 모델이 `WorkflowAgent`와 함께 작동하도록 개선되었습니다. <a href="https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow%402.0.129" target="_blank" rel="noreferrer">@ai-sdk/workflow@2.0.129</a></li>
+<li>VS Code 1.151 버전이 릴리스되었습니다. <a href="https://github.com/microsoft/vscode/releases/tag/1.151.0" target="_blank" rel="noreferrer">microsoft/vscode: 1.151</a></li>
+<li>OpenAI Prism이 예정보다 일찍 종료되었습니다. <a href="https://help.openai.com/en/articles/20001615-prism-to-codex-migration-guide" target="_blank" rel="noreferrer">OpenAI Prism has been shut down ahead of the originally planned Jan 1, 2027 date</a></li>
 </ul>
 <h3>개발 도구</h3>
 <ul>
-<li>Grad는 개발자를 위한 오픈 소스 후처리 스택입니다. <a href="https://github.com/gradiated/grad" target="_blank" rel="noreferrer">Show HN: Grad – open-source post-training stack for developers</a></li>
-<li>IPv4 Explorer는 모든 IPv4 주소를 하나의 줌 가능한 지도에 표시합니다. <a href="https://ipv4.dev.sarl/" target="_blank" rel="noreferrer">Show HN: IPv4 Explorer, every IPv4 address on one zoomable map</a></li>
-<li>Unc는 코딩 에이전트를 웹 앱으로 이동시키는 도구입니다. <a href="https://github.com/uncooks/unc" target="_blank" rel="noreferrer">Show HN: Unc – Moving coding agents to a web app works surprisingly well</a></li>
-<li>Orquesta-mesh는 Claude Code, Codex 및 자체 에이전트를 위한 메시 코드를 제공합니다. <a href="https://github.com/Getorquesta/orquesta-mesh" target="_blank" rel="noreferrer">Show HN: Orquesta-mesh – mesh as code for Claude Code, Codex and your own agents</a></li>
+<li>DeskDive는 OpenAI Skydive의 16MB Rust 오픈소스 대안입니다. <a href="https://github.com/lymvista/DeskDive" target="_blank" rel="noreferrer">Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive</a></li>
+<li>LocalGPT는 자체 LLM 서버를 위한 ChatGPT 스타일의 iOS/Android 앱입니다. <a href="https://github.com/yazinsai/localgpt" target="_blank" rel="noreferrer">Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server</a></li>
+<li>Authentic은 브라우저에서 작동하는 로컬 AI 텍스트 감지 도구입니다. <a href="https://github.com/mrgeorge/authentic" target="_blank" rel="noreferrer">Show HN: Authentic – Ambient, local, open AI text detection in the browser</a></li>
+<li>AI 코딩 에이전트의 CI를 재구축하여 실행 시간을 분에서 초 단위로 단축하는 방법에 대한 글이 있습니다. <a href="https://servletcloud.github.io/blog/2026/12/15/rebuilding-ci-for-ai-coding-agents.html" target="_blank" rel="noreferrer">Minutes to 15 Seconds for 1 Cent a Run: Rebuilding CI for AI Coding Agents</a></li>
+<li>Terno는 Mac, Windows, Linux용 로컬 이메일 클라이언트입니다. <a href="https://terno.app/" target="_blank" rel="noreferrer">Show HN: Terno – a local email client for Mac, Windows and Linux</a></li>
 </ul>
 <h2>신뢰도 메모</h2>
 <ul>
-<li>일부 기사는 Anthropic과 관련된 투자 및 재정적 측면에 초점을 맞추고 있으며, 이는 기술적 내용보다는 비즈니스 측면에 대한 정보를 제공합니다.</li>
-<li>OpenAI의 베일 추측 해결에 대한 두 개의 링크가 제공되었으며, 하나는 GitHub의 PDF이고 다른 하나는 GitHub의 PDF를 가리키는 링크입니다.</li>
+<li>OpenAI의 Jalapeño 칩이 성능 대비 전력 효율성 면에서 Nvidia의 Vera Rubin 칩을 능가한다는 트윗이 있습니다. <a href="https://twitter.com/semianalysis_/status/2132922319513239687" target="_blank" rel="noreferrer">SemiAnalysis: OpenAI&#x27;s Jalapeño chip beats Nvidia&#x27;s Vera Rubin on perf per watt</a></li>
+<li>Docker 이미지에서 226개의 OpenAI 자격 증명이 노출되었으며, 4주 후 177개가 유효했다는 보고가 있습니다. <a href="https://trufflesecurity.com/blog/one-docker-image-exposed-226-openai-credentials" target="_blank" rel="noreferrer">Docker Image Exposed 226 OpenAI Credentials. 177 Worked 4 Weeks Later</a></li>
+<li>Nscale의 Anthropic 데이터 센터 구축이 Nvidia의 긴축 정책으로 인해 보류되었다는 보도가 있습니다. <a href="https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/" target="_blank" rel="noreferrer">Nscale&#x27;s Anthropic data center on hold as Nvidia&#x27;s austerity bites</a></li>
 </ul>
 <h2>개발자 해커톤·공모전</h2>
 <ul>
-<li><a href="https://www.wevity.com/?c=find&amp;s=1&amp;gbn=view&amp;gp=1&amp;ix=112589" target="_blank" rel="noreferrer">뉴테이크 AI 영상 공모전 - NEW TAKE ON AI SPECIAL IDEA</a> - Wevity, D-21.</li>
+<li><a href="https://www.wevity.com/?c=find&amp;s=1&amp;gbn=view&amp;gp=1&amp;ix=112589" target="_blank" rel="noreferrer">뉴테이크 AI 영상 공모전 - NEW TAKE ON AI SPECIAL IDEA</a> - Wevity, D-20.</li>
+<li><a href="https://www.contestkorea.com/sub/view.php?int_gbn=1&amp;Txt_bcode=030310001&amp;str_no=202612160001" target="_blank" rel="noreferrer">학문•과학•IT AI Co-Scientist Challenge Korea 2027 (AI 연구동료 경진대회)</a> - Contest Korea.</li>
 <li><a href="https://www.contestkorea.com/boad/bd_cfree/egoread.php?bd=2&amp;seq=11411" target="_blank" rel="noreferrer">[정보] 2026 경시대회 공고 모음 (수학,영어,IT.과학,국어,제2외국어,역사 등)</a> - Contest Korea.</li>
-<li><a href="https://www.contestkorea.com/sub/view.php?int_gbn=1&amp;Txt_bcode=030610001&amp;str_no=202612110018" target="_blank" rel="noreferrer">4. (18만원-돈의 설계자 시즌1) 웹툰 캐릭터 &amp; 네이밍 공모전</a> - Contest Korea.</li>
+<li><a href="https://linkareer.com/activity/371712" target="_blank" rel="noreferrer">AI 영상 공모전 - 도보고 드라마 어워즈 2027 (총상금 3만 달러)</a> - Linkareer, 12.30.</li>
 <li><a href="https://www.contestkorea.com/boad/bd_movie/egoread.php?bd=8&amp;seq=13193" target="_blank" rel="noreferrer">2026 (사)한국화훼자조금협의회 30초 AI 영상 공모전</a> - Contest Korea.</li>
 </ul>
     <h2>나에게 맞을 수 있는 청년정책</h2>
