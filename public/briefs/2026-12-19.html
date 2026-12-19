@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily AI/Dev Brief - 2026-12-19</title>
+  <script type="application/json" id="brief-visuals">[{"headline": "GPT-Live-1.2 출시, 실시간 양방향 비디오 통신 가능", "kind": "flow", "points": [{"label": "신기술 출시", "detail": "GPT-Live-1.2가 출시되었습니다."}, {"label": "주요 기능", "detail": "실시간 양방향 비디오 통신이 가능해졌습니다."}]}, {"headline": "Anthropic Rattle 공개, 버그 발견", "kind": "compare", "points": [{"label": "Rattle 공개", "detail": "Anthropic에서 Rattle 언어를 공개했습니다."}, {"label": "버그 발견", "detail": "검증된 파서에서 몇 가지 버그가 발견되었습니다."}]}, {"headline": "경량화된 Go 기반 LLM 대안 공개", "kind": "facts", "points": [{"label": "새로운 LLM", "detail": "오픈소스 Go 기반 LLM이 공개되었습니다."}, {"label": "크기", "detail": "약 30MB로 경량화되었습니다."}, {"label": "목적", "detail": "OpenAI Skydive의 대안을 제공합니다."}]}, {"headline": "LLM의 자기 개선 연구", "kind": "none", "points": [], "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"}]</script>
+  <link rel="stylesheet" href="../brief-ui.css">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f8fa;
+      --panel: #ffffff;
+      --text: #17202a;
+      --muted: #607080;
+      --line: #d9e0e7;
+      --accent: #0b6bcb;
+      --accent-bg: #e8f2ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101316;
+        --panel: #181d22;
+        --text: #edf1f5;
+        --muted: #a7b2bd;
+        --line: #2a333c;
+        --accent: #74b7ff;
+        --accent-bg: #17293a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-bg);
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.12;
+      margin: 0 0 10px;
+      letter-spacing: 0;
+    }
+    .meta {
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 14px;
+    }
+    .meta span {
+      display: inline-flex;
+      align-items: center;
+    }
+    article {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 28px;
+    }
+    h2 {
+      border-top: 1px solid var(--line);
+      font-size: 22px;
+      margin: 30px 0 12px;
+      padding-top: 22px;
+      letter-spacing: 0;
+    }
+    h2:first-child {
+      border-top: 0;
+      margin-top: 0;
+      padding-top: 0;
+    }
+    h3 {
+      font-size: 18px;
+      margin: 22px 0 8px;
+      letter-spacing: 0;
+    }
+    p { margin: 10px 0 16px; }
+    strong { font-weight: 750; }
+    ul {
+      padding-left: 22px;
+      margin: 10px 0 18px;
+    }
+    li { margin: 8px 0; }
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    .sources {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 640px) {
+      main { padding: 24px 14px 44px; }
+      article { padding: 20px; }
+    }
+    @media print {
+      body { background: #fff; }
+      main { padding: 0; }
+      article { border: 0; padding: 0; }
+      a { color: #000; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="badge">Daily Brief</div>
+      <h1>AI, 개발 이슈, 개발 도구 브리프</h1>
+      <div class="meta">
+        <span>대상: 최근 24시간</span>
+        <span>기간: 12-18 10:54 - 12-19 10:54 (Asia/Seoul)</span>
+        <span>생성: 2026-12-19 10:55</span>
+        <span>수집 항목: 145개</span>
+      </div>
+    </header>
+    <article>
+      <h2>오늘의 핵심</h2>
+<ul>
+<li><a href="https://openai.com/index/introducing-gpt-live-1-2/" target="_blank" rel="noreferrer">GPT‑Live‑1.2 with full-duplex video</a>가 출시되어 실시간 양방향 비디오 통신이 가능해졌습니다.</li>
+<li><a href="https://github.com/anthropics/rattle" target="_blank" rel="noreferrer">Anthropic&#x27;s Rattle Language</a>가 공개되었으나, <a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/" target="_blank" rel="noreferrer">Three bugs in Anthropic&#x27;s verified Rattle parser</a>에서 몇 가지 버그가 발견되었습니다.</li>
+<li><a href="https://github.com/web-casa/divemakeup" target="_blank" rel="noreferrer">Open-source ~30 MB Go alternative to OpenAI Skydive</a>가 공개되어 경량화된 대안을 제공합니다.</li>
+<li><a href="https://arxiv.org/abs/2611.29513" target="_blank" rel="noreferrer">Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement</a> 연구는 LLM이 스스로를 개선하는 방법을 탐구합니다.</li>
+</ul>
+<h2>자세히 보기</h2>
+<h3>AI</h3>
+<ul>
+<li><a href="https://openai.com/index/introducing-gpt-live-1-2/" target="_blank" rel="noreferrer">GPT‑Live‑1.2 with full-duplex video</a>가 출시되어 실시간 양방향 비디오 통신 기능을 제공합니다.</li>
+<li><a href="https://github.com/anthropics/rattle" target="_blank" rel="noreferrer">Anthropic&#x27;s Rattle Language</a>가 공개되었으나, <a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/" target="_blank" rel="noreferrer">Three bugs in Anthropic&#x27;s verified Rattle parser</a>에서 몇 가지 버그가 발견되었습니다.</li>
+<li><a href="https://arxiv.org/abs/2611.29513" target="_blank" rel="noreferrer">Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement</a> 연구는 LLM이 스스로의 가중치를 수정하여 성능을 향상시키는 방법을 제시합니다.</li>
+<li><a href="https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/" target="_blank" rel="noreferrer">OpenAI faces resistance from banks in bid for additional credit, sources say</a> 기사는 OpenAI가 추가 신용 확보에 어려움을 겪고 있다고 보도합니다.</li>
+<li><a href="https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/" target="_blank" rel="noreferrer">Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal</a>는 OpenAI 경쟁사 구축과 관련된 Mira Murati의 인터뷰를 다룹니다.</li>
+</ul>
+<h3>개발 이슈</h3>
+<ul>
+<li><a href="https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0" target="_blank" rel="noreferrer">modelcontextprotocol/python-sdk: v2.4.0</a>은 새로운 OAuth 클라이언트, 스킬 지원, 확장 API 개선을 포함한 네 가지 주요 기능을 추가했습니다.</li>
+<li><a href="https://github.com/openai/openai-python/releases/tag/v3.74.1" target="_blank" rel="noreferrer">openai-python: v3.74.1</a>은 스트림 응답을 처리할 때 복사 작업을 줄여 성능을 개선했습니다.</li>
+<li><a href="https://github.com/vercel/ai/releases/tag/ai%406.0.351" target="_blank" rel="noreferrer">vercel/ai: ai@6.0.351</a> 및 관련 패키지들이 업데이트되었습니다.</li>
+<li><a href="https://github.com/vercel/ai/releases/tag/ai%407.1.15" target="_blank" rel="noreferrer">vercel/ai: ai@7.1.15</a>는 클라이언트 측 UI 유틸리티 및 전송을 위한 `ai/ui` 서브 경로 내보내기를 추가했습니다.</li>
+<li><a href="https://github.com/openai/openai-python/releases/tag/v3.73.0" target="_blank" rel="noreferrer">openai-python: v3.73.0</a>은 응답 도구 결과에 오디오를 지원하며, 업로드 재시도 전 유효성을 검사하는 버그 수정이 포함되었습니다.</li>
+</ul>
+<h3>개발 도구</h3>
+<ul>
+<li><a href="https://github.com/web-casa/divemakeup" target="_blank" rel="noreferrer">Open-source ~30 MB Go alternative to OpenAI Skydive</a>는 OpenAI Skydive의 가볍고 오픈 소스인 Go 대체재입니다.</li>
+<li><a href="https://chaty2k.com" target="_blank" rel="noreferrer">ChatY2K: 20B vintage LLM with 31 Dec 1999 knowledge cutoff</a>는 1999년 12월 31일 지식 마감일을 가진 200억 개의 매개변수를 가진 빈티지 LLM입니다.</li>
+<li><a href="https://dentro.de/ai/visualizations/next-word-prediction/" target="_blank" rel="noreferrer">How an LLM Works: Interactive Next-Word Prediction Visualization – Dentro.de/AI</a>는 LLM이 작동하는 방식을 보여주는 대화형 다음 단어 예측 시각화 도구입니다.</li>
+<li><a href="https://github.com/anthropocentric-innovation/schema" target="_blank" rel="noreferrer">LLM Grammar Constrained Generation is simple now</a>는 LLM의 문법 제약 생성을 단순화하는 도구입니다.</li>
+<li><a href="https://store.steampowered.com/app/4181990/The_Industrial_Council/" target="_blank" rel="noreferrer">Show HN: The Industrial Council, a game that utilizes a local LLM</a>은 로컬 LLM을 활용하는 게임입니다.</li>
+</ul>
+<h2>신뢰도 메모</h2>
+<ul>
+<li><a href="https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/" target="_blank" rel="noreferrer">OpenAI faces resistance from banks in bid for additional credit, sources say</a> 기사는 &quot;sources say&quot;라는 표현을 사용하여 정보의 출처가 불분명함을 나타냅니다.</li>
+<li><a href="https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/" target="_blank" rel="noreferrer">OpenAI reportedly delays smart speaker as it mulls potential business use</a> 기사 역시 &quot;reportedly&quot;라는 표현을 사용하여 정보의 확실성이 낮음을 시사합니다.</li>
+<li><a href="https://gizmodo.com/why-is-anthropic-hiding-this-werner-herzog-interview-from-us-2000853870" target="_blank" rel="noreferrer">Why Is Anthropic Hiding This Werner Herzog Interview from Us?</a>는 질문 형식의 제목으로, 사실 확인보다는 추측이나 의혹 제기에 가깝습니다.</li>
+</ul>
+<h2>개발자 해커톤·공모전</h2>
+<ul>
+<li><a href="https://www.wevity.com/?c=find&amp;s=1&amp;gbn=view&amp;gp=1&amp;ix=112589" target="_blank" rel="noreferrer">뉴테이크 AI 영상 공모전 - NEW TAKE ON AI</a> - Wevity, D-10.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_cfree/egoread.php?bd=2&amp;seq=11411" target="_blank" rel="noreferrer">[정보] 2026 경시대회 공고 모음 (수학,영어,IT.과학,국어,제2외국어,역사 등)</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/sub/view.php?int_gbn=1&amp;Txt_bcode=030610001&amp;str_no=202612110018" target="_blank" rel="noreferrer">6. (18만원-돈의 설계자 시즌1) 웹툰 캐릭터 &amp; 네이밍 공모전</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_movie/egoread.php?bd=8&amp;seq=13193" target="_blank" rel="noreferrer">2026 (사)한국화훼자조금협의회 30초 AI 영상 공모전</a> - Contest Korea.</li>
+</ul>
+    <h2>나에게 맞을 수 있는 청년정책</h2>
+<p>서울 거주·재학·연령과 관심 분야를 기준으로 추린 후보입니다. 신청 전 원문의 세부 자격을 확인하세요.</p>
+<ul>
+<li><a href="https://1in.seoul.go.kr/front/sport/sportView.do?sport_id=a97db018d11c44af845fd028fde7104c" target="_blank" rel="noreferrer">2026 전월세 안심계약 도움서비스 운영</a> — 주거 · 접수: 20260101 ~ 20261231.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100046" target="_blank" rel="noreferrer">2026 청년 월세 지원</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100037" target="_blank" rel="noreferrer">2026 청년안심주택 공급매입</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득.</li>
+<li><a href="https://www.daegu.go.kr/YouthPolicy/index.do?menu_id=00939131&amp;menu_link=/front/youthpolicy/selectYouthpolicy.do" target="_blank" rel="noreferrer">귀환 청년 주거지원공공기관 사택제공</a> — 주거 · 접수: 상시. 추가 확인: 추가 자격.</li>
+<li><a href="https://www.myhome.go.kr/hws/portal/main/getMgtMainYhsPage.do" target="_blank" rel="noreferrer">기숙사형 청년주택 공급</a> — 주거 · 접수: 상시. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://www.nysc.or.kr/nysc/" target="_blank" rel="noreferrer">찾아가는 청년주거 상담소</a> — 주거 · 접수: 상시.</li>
+<li><a href="https://www.molit.go.kr/" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급공공지원민감임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+<li><a href="https://www.myhome.go.kr/hws/portal/main/getMgtMainPage.do" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급매입임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+</ul>
+</article>
+    <div class="sources">Generated by <code>weekly_brief.py</code>. Public feeds, Hacker News, and configured GitHub releases were used as evidence.</div>
+  </main>
+  <script src="../brief-ui.js" defer></script>
+</body>
+</html>
