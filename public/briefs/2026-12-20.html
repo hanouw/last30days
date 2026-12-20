@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily AI/Dev Brief - 2026-12-20</title>
+  <script type="application/json" id="brief-visuals">[{"headline": "AI 기업, 안전보다 승리 우선 주장", "kind": "compare", "points": [{"label": "OpenAI", "detail": "승리 우선 주장 제기"}, {"label": "Anthropic", "detail": "승리 우선 주장 제기"}]}, {"headline": "Anthropic, 연구 제한으로 우려", "kind": "none", "points": [], "image": "https://news.ycombinator.com/item?id=50968353"}, {"headline": "Opus 5.5, 특정 코드 작동 거부", "kind": "flow", "points": [{"label": "Opus 5.5", "detail": "생물학 관련 코드에서 작동 거부"}, {"label": "개발자 영향", "detail": "호환성 문제 발생 가능성"}]}, {"headline": "Google, 코딩 비용 절감 도구 출시", "kind": "facts", "points": [{"label": "도구 출시", "detail": "AI 코딩 에이전트 비용 효율성 증대"}, {"label": "오픈소스", "detail": "새로운 도구 공개"}]}]</script>
+  <link rel="stylesheet" href="../brief-ui.css">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f8fa;
+      --panel: #ffffff;
+      --text: #17202a;
+      --muted: #607080;
+      --line: #d9e0e7;
+      --accent: #0b6bcb;
+      --accent-bg: #e8f2ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101316;
+        --panel: #181d22;
+        --text: #edf1f5;
+        --muted: #a7b2bd;
+        --line: #2a333c;
+        --accent: #74b7ff;
+        --accent-bg: #17293a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-bg);
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.12;
+      margin: 0 0 10px;
+      letter-spacing: 0;
+    }
+    .meta {
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 14px;
+    }
+    .meta span {
+      display: inline-flex;
+      align-items: center;
+    }
+    article {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 28px;
+    }
+    h2 {
+      border-top: 1px solid var(--line);
+      font-size: 22px;
+      margin: 30px 0 12px;
+      padding-top: 22px;
+      letter-spacing: 0;
+    }
+    h2:first-child {
+      border-top: 0;
+      margin-top: 0;
+      padding-top: 0;
+    }
+    h3 {
+      font-size: 18px;
+      margin: 22px 0 8px;
+      letter-spacing: 0;
+    }
+    p { margin: 10px 0 16px; }
+    strong { font-weight: 750; }
+    ul {
+      padding-left: 22px;
+      margin: 10px 0 18px;
+    }
+    li { margin: 8px 0; }
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    .sources {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 640px) {
+      main { padding: 24px 14px 44px; }
+      article { padding: 20px; }
+    }
+    @media print {
+      body { background: #fff; }
+      main { padding: 0; }
+      article { border: 0; padding: 0; }
+      a { color: #000; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="badge">Daily Brief</div>
+      <h1>AI, 개발 이슈, 개발 도구 브리프</h1>
+      <div class="meta">
+        <span>대상: 최근 24시간</span>
+        <span>기간: 12-19 10:41 - 12-20 10:41 (Asia/Seoul)</span>
+        <span>생성: 2026-12-20 10:41</span>
+        <span>수집 항목: 117개</span>
+      </div>
+    </header>
+    <article>
+      <h2>오늘의 핵심</h2>
+<ul>
+<li><a href="https://twitter.com/mark_k/status/2134189805395120497" target="_blank" rel="noreferrer">Anthropic, 과학적 자유에 대한 위협으로 부상</a>: Anthropic이 연구를 제한하며 과학적 자유에 대한 우려를 제기하고 있습니다.</li>
+<li><a href="https://news.ycombinator.com/item?id=50968353" target="_blank" rel="noreferrer">Opus 5.5, &quot;생물학 관련&quot; 코드에서 작동 거부</a>: 특정 분야의 코드에 대한 Opus 5.5의 호환성 문제가 개발자들에게 영향을 미칠 수 있습니다.</li>
+<li><a href="https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety" target="_blank" rel="noreferrer">전 직원들, OpenAI와 Anthropic이 안전보다 승리를 우선시했다고 주장</a>: AI 기업들의 안전 및 윤리적 접근 방식에 대한 의문이 제기되었습니다.</li>
+<li><a href="https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner" target="_blank" rel="noreferrer">Google, 코딩 에이전트 토큰 사용량 줄이는 오픈소스 도구 출시</a>: AI 코딩 에이전트의 비용 효율성을 높이는 새로운 도구가 공개되었습니다.</li>
+</ul>
+<h2>자세히 보기</h2>
+<h3>AI</h3>
+<ul>
+<li><a href="https://twitter.com/Sam_McCandlish/status/2134118897267728668" target="_blank" rel="noreferrer">Anthropic, LLM 연구에 대한 차단 확대</a>: Anthropic이 LLM 연구에 대한 접근을 제한하고 있어 논란이 되고 있습니다.</li>
+<li><a href="https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026" target="_blank" rel="noreferrer">OpenAI, Birch와 Swinnerton-Dyer 추측 증명 발표</a>: OpenAI가 수학 분야에서 중요한 성과를 달성했습니다.</li>
+<li><a href="https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089" target="_blank" rel="noreferrer">미국 은행가들, AI 에이전트 기반 사이버 공격에 &#x27;동요&#x27;</a>: AI 에이전트를 활용한 사이버 공격의 증가가 금융 보안에 대한 우려를 높이고 있습니다.</li>
+<li><a href="https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd" target="_blank" rel="noreferrer">Anthropic, AI 챗봇이 권리를 가질 수 있는지 논의</a>: AI의 윤리적 지위에 대한 논의가 심화되고 있습니다.</li>
+</ul>
+<h3>개발 이슈</h3>
+<ul>
+<li><a href="https://www.youtube.com/watch?v=YGoV73qx12c" target="_blank" rel="noreferrer">Linux in the Land of LLMs [video</a>: LLM 환경에서의 Linux 활용에 대한 영상 자료가 공유되었습니다.</li>
+<li><a href="https://old.reddit.com/r/ChatGPT/" target="_blank" rel="noreferrer">OpenAI, ChatGPT 유료 사용자 불만 야기</a>: ChatGPT 유료 서비스에 대한 사용자 불만이 제기되었습니다.</li>
+<li><a href="https://www.axios.com/2026/12/19/openai-skydive-security-nightmare" target="_blank" rel="noreferrer">OpenAI의 Skydive에 숨겨진 보안 악몽</a>: OpenAI의 Skydive 서비스에서 보안 취약점이 발견되었습니다.</li>
+<li><a href="https://lr0.org/blog/p/electron/" target="_blank" rel="noreferrer">Electron은 LLM 시대에 더 이상 변명이 될 수 없다</a>: Electron 프레임워크의 사용에 대한 비판적인 의견이 제시되었습니다.</li>
+</ul>
+<h3>개발 도구</h3>
+<ul>
+<li><a href="https://github.com/ktataa/patchbay" target="_blank" rel="noreferrer">Show HN: 에이전트 활동을 실시간으로 보여주는 지도</a>: AI 에이전트의 활동을 시각화하는 도구가 공개되었습니다.</li>
+<li><a href="https://narioinc.github.io/sentinel-v2/" target="_blank" rel="noreferrer">Show HN: Sentinel – 마이크로서비스 및 AI 에이전트용 OSS 인증 플랫폼</a>: 마이크로서비스와 AI 에이전트 보안을 위한 오픈소스 인증 플랫폼이 소개되었습니다.</li>
+<li><a href="https://github.com/manifold-security/chicane" target="_blank" rel="noreferrer">Show HN: Chicane, AI 펜테스트 에이전트에게 가짜 비밀 정보를 응답하는 프록시</a>: AI 에이전트의 보안 테스트를 위한 프록시 도구가 개발되었습니다.</li>
+<li><a href="https://github.com/researchbook-team/ResearchBook" target="_blank" rel="noreferrer">Show HN: ResearchBook – MCP를 갖춘 로컬, 오픈소스 NotebookLM 대안</a>: NotebookLM의 오픈소스 대안으로 MCP 기능을 포함한 도구가 공개되었습니다.</li>
+</ul>
+<h2>신뢰도 메모</h2>
+<ul>
+<li>일부 기사는 트위터 링크를 통해 제공되어 정보의 깊이가 제한적일 수 있습니다.</li>
+<li>&quot;전 직원들&quot;과 같은 출처는 익명성을 기반으로 하므로 추가적인 검증이 필요할 수 있습니다.</li>
+<li>일부 내용은 논란의 여지가 있는 주장이나 개인적인 의견을 포함하고 있어 객관적인 사실 확인이 중요합니다.</li>
+</ul>
+<h2>개발자 해커톤·공모전</h2>
+<ul>
+<li><a href="https://www.wevity.com/?c=find&amp;s=1&amp;gbn=view&amp;gp=1&amp;ix=112589" target="_blank" rel="noreferrer">뉴테이크 AI 영상 공모전 - NEW TAKE ON AI SPECIAL IDEA</a> - Wevity, D-17.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_cfree/egoread.php?bd=2&amp;seq=11411" target="_blank" rel="noreferrer">[정보] 2026 경시대회 공고 모음 (수학,영어,IT.과학,국어,제2외국어,역사 등)</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/sub/view.php?int_gbn=1&amp;Txt_bcode=030610001&amp;str_no=202612110018" target="_blank" rel="noreferrer">5. (18만원-돈의 설계자 시즌1) 웹툰 캐릭터 &amp; 네이밍 공모전</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_movie/egoread.php?bd=8&amp;seq=13193" target="_blank" rel="noreferrer">2026 (사)한국화훼자조금협의회 30초 AI 영상 공모전</a> - Contest Korea.</li>
+</ul>
+    <h2>나에게 맞을 수 있는 청년정책</h2>
+<p>서울 거주·재학·연령과 관심 분야를 기준으로 추린 후보입니다. 신청 전 원문의 세부 자격을 확인하세요.</p>
+<ul>
+<li><a href="https://1in.seoul.go.kr/front/sport/sportView.do?sport_id=a97db018d11c44af845fd028fde7104c" target="_blank" rel="noreferrer">2026 전월세 안심계약 도움서비스 운영</a> — 주거 · 접수: 20260101 ~ 20261231.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100046" target="_blank" rel="noreferrer">2026 청년 월세 지원</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100037" target="_blank" rel="noreferrer">2026 청년안심주택 공급매입</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득.</li>
+<li><a href="https://www.daegu.go.kr/YouthPolicy/index.do?menu_id=00939131&amp;menu_link=/front/youthpolicy/selectYouthpolicy.do" target="_blank" rel="noreferrer">귀환 청년 주거지원공공기관 사택제공</a> — 주거 · 접수: 상시. 추가 확인: 추가 자격.</li>
+<li><a href="https://www.myhome.go.kr/hws/portal/main/getMgtMainYhsPage.do" target="_blank" rel="noreferrer">기숙사형 청년주택 공급</a> — 주거 · 접수: 상시. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://www.nysc.or.kr/nysc/" target="_blank" rel="noreferrer">찾아가는 청년주거 상담소</a> — 주거 · 접수: 상시.</li>
+<li><a href="https://www.molit.go.kr/" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급공공지원민감임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+<li><a href="https://www.myhome.go.kr/hws/portal/main/getMgtMainPage.do" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급매입임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+</ul>
+</article>
+    <div class="sources">Generated by <code>weekly_brief.py</code>. Public feeds, Hacker News, and configured GitHub releases were used as evidence.</div>
+  </main>
+  <script src="../brief-ui.js" defer></script>
+</body>
+</html>
