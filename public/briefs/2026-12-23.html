@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily AI/Dev Brief - 2026-12-23</title>
+  <script type="application/json" id="brief-visuals">[{"headline": "AI 모델 코드 출처 논란", "kind": "facts", "points": [{"label": "오픈 소스 활용", "detail": "Rattle 모델, 오픈 소스 70% 활용"}, {"label": "신규 코드 비중", "detail": "순수 신규 코드는 6% 미만"}, {"label": "라이선스 준수", "detail": "코드 출처 및 라이선스 준수 질문 제기"}]}, {"headline": "OpenAI SDK, 속도 제한 기능 추가", "kind": "facts", "points": [{"label": "릴리스 버전", "detail": "OpenAI Python SDK v3.76.0"}, {"label": "주요 기능", "detail": "조직 기본값 상속 속도 제한 표시"}, {"label": "용도", "detail": "API 사용량 관리 유용"}]}, {"headline": "Claude Code 토큰 사용량 문제", "kind": "facts", "points": [{"label": "예상 초과 사용", "detail": "사용자, 예상보다 많은 토큰 사용 보고"}, {"label": "고려 사항", "detail": "토큰 사용량 예측 및 최적화 필요"}]}, {"headline": "Google, AI 에이전트 광고 금지", "kind": "facts", "points": [{"label": "규제 대상", "detail": "AI 에이전트 및 자율 브라우저"}, {"label": "규제 내용", "detail": "광고 플랫폼 사용 금지 결정"}, {"label": "시사점", "detail": "AI 상업 활용 규제 움직임"}]}]</script>
+  <link rel="stylesheet" href="../brief-ui.css">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f8fa;
+      --panel: #ffffff;
+      --text: #17202a;
+      --muted: #607080;
+      --line: #d9e0e7;
+      --accent: #0b6bcb;
+      --accent-bg: #e8f2ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101316;
+        --panel: #181d22;
+        --text: #edf1f5;
+        --muted: #a7b2bd;
+        --line: #2a333c;
+        --accent: #74b7ff;
+        --accent-bg: #17293a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-bg);
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.12;
+      margin: 0 0 10px;
+      letter-spacing: 0;
+    }
+    .meta {
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 14px;
+    }
+    .meta span {
+      display: inline-flex;
+      align-items: center;
+    }
+    article {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 28px;
+    }
+    h2 {
+      border-top: 1px solid var(--line);
+      font-size: 22px;
+      margin: 30px 0 12px;
+      padding-top: 22px;
+      letter-spacing: 0;
+    }
+    h2:first-child {
+      border-top: 0;
+      margin-top: 0;
+      padding-top: 0;
+    }
+    h3 {
+      font-size: 18px;
+      margin: 22px 0 8px;
+      letter-spacing: 0;
+    }
+    p { margin: 10px 0 16px; }
+    strong { font-weight: 750; }
+    ul {
+      padding-left: 22px;
+      margin: 10px 0 18px;
+    }
+    li { margin: 8px 0; }
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    .sources {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 640px) {
+      main { padding: 24px 14px 44px; }
+      article { padding: 20px; }
+    }
+    @media print {
+      body { background: #fff; }
+      main { padding: 0; }
+      article { border: 0; padding: 0; }
+      a { color: #000; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="badge">Daily Brief</div>
+      <h1>AI, 개발 이슈, 개발 도구 브리프</h1>
+      <div class="meta">
+        <span>대상: 최근 24시간</span>
+        <span>기간: 12-22 12:06 - 12-23 12:06 (Asia/Seoul)</span>
+        <span>생성: 2026-12-23 12:06</span>
+        <span>수집 항목: 129개</span>
+      </div>
+    </header>
+    <article>
+      <h2>오늘의 핵심</h2>
+<ul>
+<li><a href="https://www.garygitton.com/notes/rattle-lineage-audit" target="_blank" rel="noreferrer">Anthropic의 Rattle 언어 모델</a>이 오픈 소스에서 70%를 가져오고 순수 신규 코드는 6% 미만이라는 분석이 나왔습니다. 이는 AI 모델의 코드 출처와 라이선스 준수에 대한 중요한 질문을 제기합니다.</li>
+<li><a href="https://github.com/openai/openai-python/releases/tag/v3.76.0" target="_blank" rel="noreferrer">OpenAI Python SDK v3.76.0</a>이 릴리스되어 조직 기본값에서 상속되는 프로젝트 속도 제한을 표시하는 기능이 추가되었습니다. 이는 API 사용량 관리에 유용합니다.</li>
+<li><a href="https://news.ycombinator.com/item?id=51002896" target="_blank" rel="noreferrer">Anthropic의 Claude Code</a>에서 사용자가 예상보다 많은 토큰을 사용했다고 보고하는 사례가 있습니다. 이는 코드 생성 모델의 토큰 사용량 예측 및 최적화에 대한 고려가 필요함을 시사합니다.</li>
+<li><a href="https://pbs.twimg.com/media/HaKehUyXYAE3k36?format=png&amp;name=medium" target="_blank" rel="noreferrer">Google이 AI 에이전트 및 자율 브라우저의 광고 플랫폼 사용을 금지</a>하기로 결정했습니다. 이는 AI 에이전트의 상업적 활용에 대한 규제 움직임을 보여줍니다.</li>
+</ul>
+<h2>자세히 보기</h2>
+<h3>AI</h3>
+<ul>
+<li><a href="https://www.garygitton.com/notes/rattle-lineage-audit" target="_blank" rel="noreferrer">Anthropic의 Rattle 언어 모델</a>은 오픈 소스에서 상당 부분을 가져왔으며, 이는 AI 모델의 코드 출처 및 라이선스 준수에 대한 논의를 촉발합니다.</li>
+<li><a href="https://openai.com/index/openai-safety-cases-update/" target="_blank" rel="noreferrer">OpenAI는 안전 사례에 대한 접근 방식을 업데이트</a>했습니다. 이는 AI 안전에 대한 회사의 지속적인 노력을 보여줍니다.</li>
+<li><a href="https://twitter.com/alexmichael/status/2135050860703129608" target="_blank" rel="noreferrer">Andrej Karpathy가 Anthropic 합류 발표 게시물을 삭제</a>했다는 소식이 있습니다. 이는 AI 연구 커뮤니티 내의 움직임을 시사합니다.</li>
+<li><a href="https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models" target="_blank" rel="noreferrer">Anthropic은 모든 Claude 요금제에서 데이터 보존을 의무화</a>했습니다. 이는 사용자 데이터 관리 정책의 변화를 나타냅니다.</li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-12-22/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china" target="_blank" rel="noreferrer">US 스파이 기관들이 중국과의 경쟁에서 Anthropic 및 OpenAI와 정보를 공유</a>하고 있습니다. 이는 국가 안보와 AI 개발의 연관성을 보여줍니다.</li>
+</ul>
+<h3>개발 이슈</h3>
+<ul>
+<li><a href="https://github.com/openai/openai-python/releases/tag/v3.76.0" target="_blank" rel="noreferrer">OpenAI Python SDK v3.76.0</a>이 릴리스되어 조직 기본값에서 상속되는 프로젝트 속도 제한을 표시하는 기능이 추가되었습니다.</li>
+<li><a href="https://github.com/openai/openai-python/releases/tag/v3.75.0" target="_blank" rel="noreferrer">OpenAI Python SDK v3.75.0</a>이 릴리스되어 모델 패밀리 및 API 소스 비용 필터가 추가되었습니다.</li>
+<li><a href="https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0" target="_blank" rel="noreferrer">Anthropic Python SDK v2.25.0</a>이 릴리스되어 Claude Tag Bundle 자격 증명 및 도메인 지원, 재개 및 서버 시간 초과 지원 등이 추가되었습니다.</li>
+<li><a href="https://github.com/langchain-ai/langchain/releases/tag/langchain-anthropic%3D%3D1.9.3" target="_blank" rel="noreferrer">Langchain-anthropic v1.9.3</a>이 릴리스되어 구조화된 출력 파싱 및 Claude Opus 5.6, Sonnet 5.6 지원이 추가되었습니다.</li>
+<li><a href="https://github.com/vercel/ai/releases/tag/ai%407.1.18" target="_blank" rel="noreferrer">Vercel의 AI SDK</a>가 업데이트되어 AI Gateway 완료 웹훅 검증 및 구문 분석을 위한 헬퍼 함수가 추가되었습니다.</li>
+</ul>
+<h3>개발 도구</h3>
+<ul>
+<li><a href="https://github.com/day50-dev/unrefuse" target="_blank" rel="noreferrer">Show HN: Pi, Claude Code 및 OpenCode 플러그인</a>은 거부 시 전환되는 기능을 제공합니다.</li>
+<li><a href="https://bento.threedots.tech/" target="_blank" rel="noreferrer">Show HN: Bento, 에이전트 코딩 시대의 백엔드 개발자를 위한 IDE</a>가 Go로 구축되었습니다.</li>
+<li><a href="https://tools.imuxuan.com/agent-leak-scan/" target="_blank" rel="noreferrer">Show HN: 10초 오프라인 스캐너</a>는 Cursor/Claude Code 로그에 유출된 비밀을 탐지합니다.</li>
+<li><a href="https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard" target="_blank" rel="noreferrer">Hugging Face의 로컬 LLM 리더보드</a>는 로컬에서 실행되는 LLM의 성능을 비교합니다.</li>
+</ul>
+<h2>신뢰도 메모</h2>
+<ul>
+<li><a href="https://www.garygitton.com/notes/rattle-lineage-audit" target="_blank" rel="noreferrer">Anthropic의 Rattle 언어 모델</a>에 대한 분석은 코드 출처를 감사한 결과이며, 이는 공개된 정보에 기반합니다.</li>
+<li><a href="https://twitter.com/alexmichael/status/2135050860703129608" target="_blank" rel="noreferrer">Andrej Karpathy의 트윗</a>은 그의 행동에 대한 관찰이며, 그의 의도에 대한 직접적인 증거는 아닙니다.</li>
+<li><a href="https://support.claude.com/en/articles/15425996-data-retention-practices-for-covered-models" target="_blank" rel="noreferrer">Anthropic의 데이터 보존 정책</a>은 공식 지원 문서에 게시되어 신뢰할 수 있습니다.</li>
+</ul>
+<h2>개발자 해커톤·공모전</h2>
+<ul>
+<li><a href="https://www.wevity.com/?c=find&amp;s=1&amp;gbn=view&amp;gp=1&amp;ix=112589" target="_blank" rel="noreferrer">뉴테이크 AI 영상 공모전 - NEW TAKE ON AI SPECIAL IDEA</a> - Wevity, D-13.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_cfree/egoread.php?bd=2&amp;seq=11411" target="_blank" rel="noreferrer">[정보] 2026 경시대회 공고 모음 (수학,영어,IT.과학,국어,제2외국어,역사 등)</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/sub/view.php?int_gbn=1&amp;Txt_bcode=031210001&amp;str_no=202612220026" target="_blank" rel="noreferrer">사진•영상•영화제 VIVID RE:PLAY 2.5 AI 영상 공모전</a> - Contest Korea, 2.5.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_movie/egoread.php?bd=8&amp;seq=13193" target="_blank" rel="noreferrer">2026 (사)한국화훼자조금협의회 30초 AI 영상 공모전</a> - Contest Korea.</li>
+</ul>
+    <h2>나에게 맞을 수 있는 청년정책</h2>
+<p>서울 거주·재학·연령과 관심 분야를 기준으로 추린 후보입니다. 신청 전 원문의 세부 자격을 확인하세요.</p>
+<ul>
+<li><a href="https://1in.seoul.go.kr/front/sport/sportView.do?sport_id=a97db018d11c44af845fd028fde7104c" target="_blank" rel="noreferrer">2026 전월세 안심계약 도움서비스 운영</a> — 주거 · 접수: 20260101 ~ 20261231.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100046" target="_blank" rel="noreferrer">2026 청년 월세 지원</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100037" target="_blank" rel="noreferrer">2026 청년안심주택 공급매입</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득.</li>
+<li><a href="https://www.daegu.go.kr/YouthPolicy/index.do?menu_id=00939131&amp;menu_link=/front/youthpolicy/selectYouthpolicy.do" target="_blank" rel="noreferrer">귀환 청년 주거지원공공기관 사택제공</a> — 주거 · 접수: 상시. 추가 확인: 추가 자격.</li>
+<li><a href="https://www.myhome.go.kr/hws/portal/main/getMgtMainYhsPage.do" target="_blank" rel="noreferrer">기숙사형 청년주택 공급</a> — 주거 · 접수: 상시. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://www.nysc.or.kr/nysc/" target="_blank" rel="noreferrer">찾아가는 청년주거 상담소</a> — 주거 · 접수: 상시.</li>
+<li><a href="https://www.molit.go.kr/" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급공공지원민감임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+<li><a href="https://www.myhome.go.kr/hws/portal/main/getMgtMainPage.do" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급매입임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+</ul>
+</article>
+    <div class="sources">Generated by <code>weekly_brief.py</code>. Public feeds, Hacker News, and configured GitHub releases were used as evidence.</div>
+  </main>
+  <script src="../brief-ui.js" defer></script>
+</body>
+</html>
