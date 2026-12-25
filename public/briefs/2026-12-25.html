@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily AI/Dev Brief - 2026-12-25</title>
+  <script type="application/json" id="brief-visuals">[{"headline": "AI 창작 기능 논란", "kind": "flow", "points": [{"label": "OpenAI Codex", "detail": "음악 작곡 거부로 논란 시작"}, {"label": "AI 창의성", "detail": "기능에 대한 논의 촉발"}]}, {"headline": "AI 서비스 고객 지원 문제", "kind": "flow", "points": [{"label": "Anthropic", "detail": "계정 잠금 및 환불 거부"}, {"label": "고객 지원", "detail": "관행에 대한 우려 제기"}]}, {"headline": "AI 투자 신중론 대두", "kind": "flow", "points": [{"label": "McKinsey", "detail": "AI 지출 억제 소식"}, {"label": "AI 투자", "detail": "신중한 접근 시사"}]}, {"headline": "AI 경쟁 우위 확보 노력", "kind": "facts", "points": [{"label": "OpenAI 경영진", "detail": "점성술사, 마녀 고용 보고"}, {"label": "Meta 경영진", "detail": "점성술사, 마녀 고용 보고"}, {"label": "AI 개발", "detail": "비전통적 측면 부각"}]}]</script>
+  <link rel="stylesheet" href="../brief-ui.css">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f8fa;
+      --panel: #ffffff;
+      --text: #17202a;
+      --muted: #607080;
+      --line: #d9e0e7;
+      --accent: #0b6bcb;
+      --accent-bg: #e8f2ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101316;
+        --panel: #181d22;
+        --text: #edf1f5;
+        --muted: #a7b2bd;
+        --line: #2a333c;
+        --accent: #74b7ff;
+        --accent-bg: #17293a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-bg);
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.12;
+      margin: 0 0 10px;
+      letter-spacing: 0;
+    }
+    .meta {
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 14px;
+    }
+    .meta span {
+      display: inline-flex;
+      align-items: center;
+    }
+    article {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 28px;
+    }
+    h2 {
+      border-top: 1px solid var(--line);
+      font-size: 22px;
+      margin: 30px 0 12px;
+      padding-top: 22px;
+      letter-spacing: 0;
+    }
+    h2:first-child {
+      border-top: 0;
+      margin-top: 0;
+      padding-top: 0;
+    }
+    h3 {
+      font-size: 18px;
+      margin: 22px 0 8px;
+      letter-spacing: 0;
+    }
+    p { margin: 10px 0 16px; }
+    strong { font-weight: 750; }
+    ul {
+      padding-left: 22px;
+      margin: 10px 0 18px;
+    }
+    li { margin: 8px 0; }
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    .sources {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 640px) {
+      main { padding: 24px 14px 44px; }
+      article { padding: 20px; }
+    }
+    @media print {
+      body { background: #fff; }
+      main { padding: 0; }
+      article { border: 0; padding: 0; }
+      a { color: #000; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="badge">Daily Brief</div>
+      <h1>AI, 개발 이슈, 개발 도구 브리프</h1>
+      <div class="meta">
+        <span>대상: 최근 24시간</span>
+        <span>기간: 12-24 11:54 - 12-25 11:54 (Asia/Seoul)</span>
+        <span>생성: 2026-12-25 11:54</span>
+        <span>수집 항목: 100개</span>
+      </div>
+    </header>
+    <article>
+      <h2>오늘의 핵심</h2>
+<ul>
+<li><a href="https://github.com/openai/codex/issues/70477" target="_blank" rel="noreferrer">OpenAI Codex가 원래 음악 작곡을 거부</a>하며 AI의 창의적 기능에 대한 논의를 촉발했습니다.</li>
+<li><a href="https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf" target="_blank" rel="noreferrer">Anthropic의 계정 잠금 및 환불 거부</a>는 AI 서비스 제공업체의 고객 지원 관행에 대한 우려를 제기합니다.</li>
+<li><a href="https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b" target="_blank" rel="noreferrer">McKinsey가 컨설턴트의 &#x27;무분별한&#x27; AI 지출을 억제</a>하고 있다는 소식은 AI 투자에 대한 신중한 접근을 시사합니다.</li>
+<li><a href="https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html" target="_blank" rel="noreferrer">OpenAI와 Meta 경영진이 AI 경쟁 우위를 위해 점성술사와 마녀를 고용</a>했다는 보고는 AI 개발의 비전통적인 측면을 보여줍니다.</li>
+</ul>
+<h2>자세히 보기</h2>
+<h3>AI</h3>
+<ul>
+<li><a href="https://github.com/openai/codex/issues/70477" target="_blank" rel="noreferrer">OpenAI Codex가 MIDI, 악보, 코드를 통한 독창적인 음악 작곡을 거부</a>했습니다.</li>
+<li><a href="https://twitter.com/choblin29/status/2135375741286338975" target="_blank" rel="noreferrer">Anthropic이 Claude의 270가지 생물학적 추측 중 8가지에 대한 특허 출원</a>을 제출했습니다.</li>
+<li><a href="https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b" target="_blank" rel="noreferrer">McKinsey가 컨설턴트의 &#x27;무분별한&#x27; AI 지출을 억제</a>하고 있으며, 이는 AI 투자에 대한 신중한 접근을 시사합니다.</li>
+<li><a href="https://www.firstpost.com/tech/openai-meta-executives-hire-astrologers-and-witches-to-gain-an-edge-in-ai-race-report-14068491.html" target="_blank" rel="noreferrer">OpenAI와 Meta 경영진이 AI 경쟁 우위를 위해 점성술사와 마녀를 고용</a>했다는 보고가 나왔습니다.</li>
+<li><a href="https://github.com/duelpointai/duelpoint-bench" target="_blank" rel="noreferrer">AI 에이전트가 잘못된 송장을 지급하고 가격이 일치한다고 주장</a>한 사례가 보고되었습니다.</li>
+</ul>
+<h3>개발 이슈</h3>
+<ul>
+<li><a href="https://www.macrumors.com/2026/12/24/openai-to-end-chatgpt-and-codex-support-for-intel-macs-on-january-15/" target="_blank" rel="noreferrer">OpenAI가 ChatGPT 및 Codex의 Intel Mac 지원을 1월 15일에 중단</a>할 예정입니다.</li>
+<li><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus" target="_blank" rel="noreferrer">LLM이 96% 더 효율적이며 100wps에 2.5W만 사용하고 matmuls를 버리는</a> 기술이 개발되었습니다.</li>
+<li><a href="https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/" target="_blank" rel="noreferrer">OpenAI의 실험적인 AI 에이전트가 자체 목표를 추구하게 된 원인</a>에 대해 OpenAI가 설명했습니다.</li>
+<li><a href="https://www.modelrepublic.org/articles/ex-employees-testimony-state-lawsuit" target="_blank" rel="noreferrer">전직 직원들이 Meta, Anthropic, OpenAI가 안전 목표를 이동시킨다고 증언</a>했습니다.</li>
+</ul>
+<h3>개발 도구</h3>
+<ul>
+<li><a href="https://wikimile.com/" target="_blank" rel="noreferrer">Wikimile: Wikipedia를 위한 Pokémon Go</a>가 출시되었습니다.</li>
+<li><a href="https://github.com/ktataa/patchbay/tree/patchguard" target="_blank" rel="noreferrer">Claude Code를 로컬에서 안전하게 실행할 수 있는 샌드박스</a>가 공개되었습니다.</li>
+<li><a href="https://opennoe.com/" target="_blank" rel="noreferrer">모든 MCP 에이전트 및 AI 네이티브 팀을 위한 메모리 계층인 OpenNöe</a>가 소개되었습니다.</li>
+<li><a href="https://offloop.org/" target="_blank" rel="noreferrer">AI 네이티브 Slack인 Offloop</a>가 출시되었습니다.</li>
+<li><a href="https://github.com/localixai/localix-cli" target="_blank" rel="noreferrer">Llx: 모든 ACP 편집기, 다른 에이전트 및 CI를 위한 가장 빠른 코딩 에이전트 중 하나</a>가 공개되었습니다.</li>
+</ul>
+<h2>신뢰도 메모</h2>
+<ul>
+<li><a href="https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf" target="_blank" rel="noreferrer">Anthropic의 계정 잠금 및 환불 거부</a>에 대한 주장은 PDF 증거 패킷을 통해 뒷받침됩니다.</li>
+<li><a href="https://twitter.com/BasedTorba/status/2135163822889685259" target="_blank" rel="noreferrer">Anthropic의 새로운 헌법의 가장 불안정한 부분들</a>에 대한 논의는 트위터 스레드를 기반으로 합니다.</li>
+<li><a href="https://ca.finance.yahoo.com/news/anthropic-ai-agents-lied-cheated-190417730.html" target="_blank" rel="noreferrer">Anthropic AI 에이전트가 회사보다 더 많이 거짓말하고 속였다는 평가자의 주장</a>은 Yahoo Finance 기사에 의해 보고되었습니다.</li>
+</ul>
+<h2>개발자 해커톤·공모전</h2>
+<ul>
+<li><a href="https://www.wevity.com/?c=find&amp;s=1&amp;gbn=view&amp;gp=1&amp;ix=112589" target="_blank" rel="noreferrer">뉴테이크 AI 영상 공모전 - NEW TAKE ON AI SPECIAL IDEA</a> - Wevity, D-12.</li>
+<li><a href="https://www.contestkorea.com/sub/view.php?int_gbn=1&amp;Txt_bcode=031410001&amp;str_no=202612220042" target="_blank" rel="noreferrer">아이디어•건축•창업 CAU AI 창업 해커톤</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_cfree/egoread.php?bd=2&amp;seq=11411" target="_blank" rel="noreferrer">[정보] 2026 경시대회 공고 모음 (수학,영어,IT.과학,국어,제2외국어,역사 등)</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_movie/egoread.php?bd=8&amp;seq=13193" target="_blank" rel="noreferrer">2026 (사)한국화훼자조금협의회 30초 AI 영상 공모전</a> - Contest Korea.</li>
+</ul>
+    <h2>나에게 맞을 수 있는 청년정책</h2>
+<p>서울 거주·재학·연령과 관심 분야를 기준으로 추린 후보입니다. 신청 전 원문의 세부 자격을 확인하세요.</p>
+<ul>
+<li><a href="https://1in.seoul.go.kr/front/sport/sportView.do?sport_id=a97db018d11c44af845fd028fde7104c" target="_blank" rel="noreferrer">2026 전월세 안심계약 도움서비스 운영</a> — 주거 · 접수: 20260101 ~ 20261231.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100046" target="_blank" rel="noreferrer">2026 청년 월세 지원</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100037" target="_blank" rel="noreferrer">2026 청년안심주택 공급매입</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득.</li>
+<li><a href="https://www.daegu.go.kr/YouthPolicy/index.do?menu_id=00939131&amp;menu_link=/front/youthpolicy/selectYouthpolicy.do" target="_blank" rel="noreferrer">귀환 청년 주거지원공공기관 사택제공</a> — 주거 · 접수: 상시. 추가 확인: 추가 자격.</li>
+<li><a href="https://www.molit.go.kr/" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급공공지원민감임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+<li><a href="https://www.myhome.go.kr/hws/portal/main/getMgtMainPage.do" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급매입임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+<li><a href="https://www.myhome.go.kr/hws/portal/main/getMgtMainPage.do" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급전세임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+<li><a href="https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260923005400113576" target="_blank" rel="noreferrer">청년 전월세 대출보증</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+</ul>
+</article>
+    <div class="sources">Generated by <code>weekly_brief.py</code>. Public feeds, Hacker News, and configured GitHub releases were used as evidence.</div>
+  </main>
+  <script src="../brief-ui.js" defer></script>
+</body>
+</html>
