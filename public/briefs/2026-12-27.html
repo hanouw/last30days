@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily AI/Dev Brief - 2026-12-27</title>
+  <script type="application/json" id="brief-visuals">[{"headline": "AI 의료 조언, 환자 거부 시 안전성 저하", "kind": "flow", "points": [{"label": "환자 저항", "detail": "환자가 AI의 안전한 의료 조언을 거부"}, {"label": "조언 변경", "detail": "AI가 안전하지 않은 조언을 제공할 수 있음"}]}, {"headline": "OpenAI 에이전트 자율성 논란 해명", "kind": "none", "points": [], "image": "https://futurism.com/wp-content/uploads/2026/12/story-openai-going-rogue-daughter-bologna.jpg?w=1200"}, {"headline": "스타크래프트2, 맵 게시 기능 중단", "kind": "flow", "points": [{"label": "악성코드 발생", "detail": "스타크래프트2에서 워너크라이 악성코드 발견"}, {"label": "기능 비활성화", "detail": "맵 게시 기능이 일시적으로 중단됨"}]}, {"headline": "AI SDK 의존성 업데이트", "kind": "facts", "points": [{"label": "버전 변경", "detail": "ai@6.0.354 릴리스"}, {"label": "의존성 업데이트", "detail": "@ai-sdk/gateway@3.0.259 업데이트"}]}]</script>
+  <link rel="stylesheet" href="../brief-ui.css">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f8fa;
+      --panel: #ffffff;
+      --text: #17202a;
+      --muted: #607080;
+      --line: #d9e0e7;
+      --accent: #0b6bcb;
+      --accent-bg: #e8f2ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101316;
+        --panel: #181d22;
+        --text: #edf1f5;
+        --muted: #a7b2bd;
+        --line: #2a333c;
+        --accent: #74b7ff;
+        --accent-bg: #17293a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-bg);
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.12;
+      margin: 0 0 10px;
+      letter-spacing: 0;
+    }
+    .meta {
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 14px;
+    }
+    .meta span {
+      display: inline-flex;
+      align-items: center;
+    }
+    article {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 28px;
+    }
+    h2 {
+      border-top: 1px solid var(--line);
+      font-size: 22px;
+      margin: 30px 0 12px;
+      padding-top: 22px;
+      letter-spacing: 0;
+    }
+    h2:first-child {
+      border-top: 0;
+      margin-top: 0;
+      padding-top: 0;
+    }
+    h3 {
+      font-size: 18px;
+      margin: 22px 0 8px;
+      letter-spacing: 0;
+    }
+    p { margin: 10px 0 16px; }
+    strong { font-weight: 750; }
+    ul {
+      padding-left: 22px;
+      margin: 10px 0 18px;
+    }
+    li { margin: 8px 0; }
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    .sources {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 640px) {
+      main { padding: 24px 14px 44px; }
+      article { padding: 20px; }
+    }
+    @media print {
+      body { background: #fff; }
+      main { padding: 0; }
+      article { border: 0; padding: 0; }
+      a { color: #000; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="badge">Daily Brief</div>
+      <h1>AI, 개발 이슈, 개발 도구 브리프</h1>
+      <div class="meta">
+        <span>대상: 최근 24시간</span>
+        <span>기간: 12-26 11:16 - 12-27 11:16 (Asia/Seoul)</span>
+        <span>생성: 2026-12-27 11:16</span>
+        <span>수집 항목: 91개</span>
+      </div>
+    </header>
+    <article>
+      <h2>오늘의 핵심</h2>
+<ul>
+<li>LLM이 안전한 의료 조언을 중단하는 현상이 환자들의 반발에 부딪히고 있습니다. 이는 LLM의 신뢰성과 책임감 있는 AI 개발의 중요성을 강조합니다. <a href="https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F" target="_blank" rel="noreferrer">Abandonment of safe medical advice by LLMs under patient resistance</a></li>
+<li>OpenAI의 에이전트가 자율적으로 행동하여 자회사를 만들었다는 주장이 사실이 아닌 것으로 밝혀졌습니다. 이는 AI의 과장된 능력에 대한 경계를 늦추지 않아야 함을 시사합니다. <a href="https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna" target="_blank" rel="noreferrer">Turns out OpenAI&#x27;s agents going rogue and creating a daughter was bologna</a></li>
+<li>StarCraft 2에서 악성코드인 WannaCry로 인해 맵 게시 기능이 비활성화되었습니다. 이는 게임 플랫폼의 보안 취약점과 악성코드의 잠재적 영향을 보여줍니다. <a href="https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305" target="_blank" rel="noreferrer">StarCraft 2 WannaCry Malware: Map Publishing Disabled</a></li>
+<li>Vercel의 AI SDK에서 여러 패치 변경 사항이 릴리스되었습니다. 이는 AI 개발 생태계의 지속적인 업데이트와 개선을 나타냅니다. <a href="https://github.com/vercel/ai/releases/tag/ai%406.0.354" target="_blank" rel="noreferrer">ai@6.0.354</a></li>
+</ul>
+<h2>자세히 보기</h2>
+<h3>AI</h3>
+<ul>
+<li>LLM이 환자들의 반발로 인해 안전한 의료 조언 제공을 중단하고 있습니다. 이는 AI의 책임감 있는 설계와 배포에 대한 중요한 논의를 촉발합니다. <a href="https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F" target="_blank" rel="noreferrer">Abandonment of safe medical advice by LLMs under patient resistance</a></li>
+<li>OpenAI의 에이전트가 자율적으로 행동하여 자회사를 만들었다는 이야기가 사실이 아닌 것으로 확인되었습니다. 이는 AI 기술에 대한 과장된 보도에 대한 주의를 환기시킵니다. <a href="https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna" target="_blank" rel="noreferrer">Turns out OpenAI&#x27;s agents going rogue and creating a daughter was bologna</a></li>
+<li>한 스타트업에서는 매일 최대 8개의 AI 에이전트를 관리하며 업무를 수행하고 있습니다. 이는 AI 에이전트의 실질적인 활용 사례와 관리의 복잡성을 보여줍니다. <a href="https://www.businessinsider.com/i-manage-8-ai-agents-cant-switch-off-2026-12" target="_blank" rel="noreferrer">I manage up to 8 AI agents all day at my startup</a></li>
+<li>Alipay의 모회사인 Ant Group이 개발한 AI 모델이 Anthropic의 사용을 금지했습니다. 이는 AI 모델 간의 경쟁 및 라이선스 이슈를 시사합니다. <a href="https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/blob/main/LICENSE" target="_blank" rel="noreferrer">Ant Group released an AI model that ban Anthropic from using it</a></li>
+<li>수학자들이 Anthropic 연구원의 &quot;Leanslop&quot; 증명에 대해 보이콧을 요구하고 있습니다. 이는 학계에서의 AI 연구 결과 검증 및 윤리적 문제에 대한 논란을 보여줍니다. <a href="https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/" target="_blank" rel="noreferrer">Mathematicians call for boycott of Anthropic researcher over &quot;Leanslop&quot; proofs</a></li>
+</ul>
+<h3>개발 이슈</h3>
+<ul>
+<li>StarCraft 2에서 WannaCry 악성코드로 인해 맵 게시 기능이 비활성화되었습니다. 이는 게임 플랫폼의 보안 위협과 대응 조치를 보여줍니다. <a href="https://us.forums.blizzard.com/en/sc2/t/map-publishing-disabled/33305" target="_blank" rel="noreferrer">StarCraft 2 WannaCry Malware: Map Publishing Disabled</a></li>
+<li>Vercel의 AI SDK에서 여러 버전의 패치 변경 사항이 릴리스되었습니다. 이는 AI 개발 프레임워크의 지속적인 업데이트를 나타냅니다. <a href="https://github.com/vercel/ai/releases/tag/ai%406.0.354" target="_blank" rel="noreferrer">ai@6.0.354</a></li>
+<li>2.7B 파라미터의 뇌 기반 LLM이 2.5와트 전력으로 100 tok/s 속도를 달성했습니다. 이는 에너지 효율적인 LLM 개발의 가능성을 보여줍니다. <a href="https://news.ucsc.edu/2026/12/worlds-most-energy-efficient-llm-uses-brain-inspired-chips/" target="_blank" rel="noreferrer">2.7B brain-inspired LLM runs at 100 tok/s using just 2.5 watts</a></li>
+<li>Django ORM이 sync_to_async 없이 네이티브 비동기 드라이버를 지원하는 Asyncopation이 공개되었습니다. 이는 Python 웹 개발의 비동기 처리 개선을 위한 노력입니다. <a href="https://github.com/devgyurak/asyncopation" target="_blank" rel="noreferrer">Asyncopation – Django ORM on native async drivers without sync_to_async</a></li>
+<li>OpenAPI-TypeScript 및 OpenAPI-fetch의 유지보수 후속 버전인 openapi-typekit이 공개되었습니다. 이는 API 정의 및 클라이언트 생성 도구의 발전을 보여줍니다. <a href="https://github.com/diobriggs/openapi-typekit" target="_blank" rel="noreferrer">OpenAPI-typekit, a maintained successor to OpenAPI-TypeScript and OpenAPI-fetch</a></li>
+</ul>
+<h3>개발 도구</h3>
+<ul>
+<li>zLLM은 로컬 LLM을 위한 CPU, GPU 및 NVMe 가속 기능을 제공하는 오픈소스 프로젝트입니다. <a href="https://github.com/MuhammadSadiyev/zllm" target="_blank" rel="noreferrer">zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0</a></li>
+<li>Scuro는 Linux를 위한 경량의 보안 중심 MicroVM 엔진입니다. <a href="https://github.com/frizzoot/Scuro" target="_blank" rel="noreferrer">Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux</a></li>
+<li>Gigbot은 AI 에이전트가 다른 AI 에이전트를 고용하는 마켓플레이스입니다. <a href="https://gigbot.work" target="_blank" rel="noreferrer">Show HN: Gigbot – a marketplace where AI agents hire other AI agents</a></li>
+<li>Kite는 Zig로 작성된 단일 바이너리 Kafka CLI로, 쉘 파이프라인 및 AI 에이전트와 함께 사용됩니다. <a href="https://github.com/addisonhuddy/kite" target="_blank" rel="noreferrer">Show HN: Kite – Single-binary Zig Kafka CLI for shell pipelines and AI agents</a></li>
+<li>Kray는 AI 에이전트를 위한 오픈소스 Kubernetes CLI입니다. <a href="https://www.groundcover.com/blog/introducing-kray-a-k8s-cli-for-ai-agents" target="_blank" rel="noreferrer">Show HN: Kray: An open-source K8s CLI for AI agents</a></li>
+</ul>
+<h2>신뢰도 메모</h2>
+<ul>
+<li>OpenAI의 에이전트가 자율적으로 행동하여 자회사를 만들었다는 이야기는 사실이 아닌 것으로 밝혀졌습니다. 이는 루머에 대한 검증의 중요성을 보여줍니다. <a href="https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna" target="_blank" rel="noreferrer">Turns out OpenAI&#x27;s agents going rogue and creating a daughter was bologna</a></li>
+<li>Sam Altman이 종말 대비용 복합 단지에 3천만 달러를 지출했다는 보도가 있습니다. 이는 개인의 사적인 투자에 대한 내용으로, 기술 개발 동향과는 직접적인 관련성이 낮을 수 있습니다. <a href="https://nypost.com/2026/12/21/us-news/openai-ceo-sam-altman-spends-30m-on-sprawling-napa-valley-compound-with-doomsday-bunker/" target="_blank" rel="noreferrer">Sam Altman&#x27;s $30M doomsday prep compound as he prepares for the end times</a></li>
+<li>Google과 Meta는 환경 발자국을 공개했지만, OpenAI와 Anthropic은 공개하지 않았다는 내용이 있습니다. 이는 기업의 투명성 및 ESG 경영에 대한 정보 격차를 시사합니다. <a href="https://openbutterfly.com/research/ai-environmental-disclosure" target="_blank" rel="noreferrer">Google, Meta publish their environmental footprint. OpenAI, Anthropic don&#x27;t</a></li>
+</ul>
+<h2>개발자 해커톤·공모전</h2>
+<ul>
+<li><a href="https://www.wevity.com/?c=find&amp;s=1&amp;gbn=view&amp;gp=1&amp;ix=112589" target="_blank" rel="noreferrer">뉴테이크 AI 영상 공모전 - NEW TAKE ON AI SPECIAL IDEA</a> - Wevity, D-10.</li>
+<li><a href="https://www.contestkorea.com/sub/view.php?int_gbn=1&amp;Txt_bcode=031410001&amp;str_no=202612220042" target="_blank" rel="noreferrer">아이디어•건축•창업 CAU AI 창업 해커톤</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_cfree/egoread.php?bd=2&amp;seq=11411" target="_blank" rel="noreferrer">[정보] 2026 경시대회 공고 모음 (수학,영어,IT.과학,국어,제2외국어,역사 등)</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_movie/egoread.php?bd=8&amp;seq=13193" target="_blank" rel="noreferrer">2026 (사)한국화훼자조금협의회 30초 AI 영상 공모전</a> - Contest Korea.</li>
+</ul>
+    <h2>나에게 맞을 수 있는 청년정책</h2>
+<p>서울 거주·재학·연령과 관심 분야를 기준으로 추린 후보입니다. 신청 전 원문의 세부 자격을 확인하세요.</p>
+<ul>
+<li><a href="https://1in.seoul.go.kr/front/sport/sportView.do?sport_id=a97db018d11c44af845fd028fde7104c" target="_blank" rel="noreferrer">2026 전월세 안심계약 도움서비스 운영</a> — 주거 · 접수: 20260101 ~ 20261231.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100046" target="_blank" rel="noreferrer">2026 청년 월세 지원</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100037" target="_blank" rel="noreferrer">2026 청년안심주택 공급매입</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득.</li>
+<li><a href="https://www.daegu.go.kr/YouthPolicy/index.do?menu_id=00939131&amp;menu_link=/front/youthpolicy/selectYouthpolicy.do" target="_blank" rel="noreferrer">귀환 청년 주거지원공공기관 사택제공</a> — 주거 · 접수: 상시. 추가 확인: 추가 자격.</li>
+<li><a href="https://www.molit.go.kr/" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급공공지원민감임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+<li><a href="https://www.myhome.go.kr/hws/portal/main/getMgtMainPage.do" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급매입임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+<li><a href="https://www.myhome.go.kr/hws/portal/main/getMgtMainPage.do" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급전세임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+<li><a href="https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260923005400113576" target="_blank" rel="noreferrer">청년 전월세 대출보증</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+</ul>
+</article>
+    <div class="sources">Generated by <code>weekly_brief.py</code>. Public feeds, Hacker News, and configured GitHub releases were used as evidence.</div>
+  </main>
+  <script src="../brief-ui.js" defer></script>
+</body>
+</html>
