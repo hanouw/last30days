@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily AI/Dev Brief - 2026-12-28</title>
+  <script type="application/json" id="brief-visuals">[{"headline": "AI, 치명적 권한 부여 논란", "kind": "flow", "points": [{"label": "엔지니어 주장", "detail": "Anthropic 엔지니어, Claude의 치명적 권한 주장"}, {"label": "논란 발생", "detail": "해당 주장은 삭제되었으나 논란 야기"}]}, {"headline": "OpenAI, BSD 추측 증명 발표", "kind": "none", "points": [], "image": "https://twitter.com/danintheory/status/2137083755848438014"}, {"headline": "Rust LLM 정책의 한계", "kind": "none", "points": [], "image": "https://ht.ltdk.xyz/thumb/face/dk/lw.svg"}, {"headline": "Mapcursor, GeoJSON 지원", "kind": "none", "points": [], "image": "https://mapcursor.com"}]</script>
+  <link rel="stylesheet" href="../brief-ui.css">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f8fa;
+      --panel: #ffffff;
+      --text: #17202a;
+      --muted: #607080;
+      --line: #d9e0e7;
+      --accent: #0b6bcb;
+      --accent-bg: #e8f2ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101316;
+        --panel: #181d22;
+        --text: #edf1f5;
+        --muted: #a7b2bd;
+        --line: #2a333c;
+        --accent: #74b7ff;
+        --accent-bg: #17293a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-bg);
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.12;
+      margin: 0 0 10px;
+      letter-spacing: 0;
+    }
+    .meta {
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 14px;
+    }
+    .meta span {
+      display: inline-flex;
+      align-items: center;
+    }
+    article {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 28px;
+    }
+    h2 {
+      border-top: 1px solid var(--line);
+      font-size: 22px;
+      margin: 30px 0 12px;
+      padding-top: 22px;
+      letter-spacing: 0;
+    }
+    h2:first-child {
+      border-top: 0;
+      margin-top: 0;
+      padding-top: 0;
+    }
+    h3 {
+      font-size: 18px;
+      margin: 22px 0 8px;
+      letter-spacing: 0;
+    }
+    p { margin: 10px 0 16px; }
+    strong { font-weight: 750; }
+    ul {
+      padding-left: 22px;
+      margin: 10px 0 18px;
+    }
+    li { margin: 8px 0; }
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    .sources {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 640px) {
+      main { padding: 24px 14px 44px; }
+      article { padding: 20px; }
+    }
+    @media print {
+      body { background: #fff; }
+      main { padding: 0; }
+      article { border: 0; padding: 0; }
+      a { color: #000; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="badge">Daily Brief</div>
+      <h1>AI, 개발 이슈, 개발 도구 브리프</h1>
+      <div class="meta">
+        <span>대상: 최근 24시간</span>
+        <span>기간: 12-27 11:40 - 12-28 11:40 (Asia/Seoul)</span>
+        <span>생성: 2026-12-28 11:41</span>
+        <span>수집 항목: 87개</span>
+      </div>
+    </header>
+    <article>
+      <h2>오늘의 핵심</h2>
+<ul>
+<li>Anthropic 엔지니어의 Claude의 잠재적 치명적 권한 부여에 대한 논란은 AI 안전에 대한 중요한 질문을 제기합니다. <a href="https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes" target="_blank" rel="noreferrer">Anthropic engineer argues Claude should have conditional lethal authority</a></li>
+<li>OpenAI가 Birch and Swinnerton-Dyer 추측에 대한 증명을 발표하면서 수학 및 AI 분야에서 중요한 발전을 이루었습니다. <a href="https://twitter.com/danintheory/status/2137083755848438014" target="_blank" rel="noreferrer">OpenAI announces proof of full BSD conjecture</a></li>
+<li>Rust의 LLM 정책이 효과적이지 않다는 주장은 LLM 통합에 대한 실질적인 과제를 강조합니다. <a href="https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/" target="_blank" rel="noreferrer">Rust&#x27;s LLM policy doesn&#x27;t work</a></li>
+<li>Mapcursor가 geoJSON 데이터 형식을 지원하게 되면서 지도 및 공간 데이터 처리 기능이 향상되었습니다. <a href="https://mapcursor.com" target="_blank" rel="noreferrer">Mapcursor now supports geoJSON data format</a></li>
+</ul>
+<h2>자세히 보기</h2>
+<h3>AI</h3>
+<ul>
+<li>Anthropic 엔지니어는 Claude가 특정 상황에서 &quot;살해할 수 있도록 허용되어야 한다&quot;고 주장하여 AI 안전에 대한 논쟁을 불러일으켰습니다. <a href="https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934" target="_blank" rel="noreferrer">Anthropic Employee: Claude &#x27;Should Be Allowed to Kill in Some Circumstances&#x27;</a></li>
+<li>OpenAI는 타원 곡선에 대한 Birch and Swinnerton-Dyer 추측의 전체 증명을 발표하며 수학계에 큰 영향을 미쳤습니다. <a href="https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026" target="_blank" rel="noreferrer">Full Birch and Swinnerton-Dyer Conjecture</a></li>
+<li>Mistral Discovery가 오픈 AI 과학 연구팀으로 출범하여 AI 연구 분야의 새로운 경쟁을 예고합니다. <a href="https://emergent.sh/news/mistral-discovery-launches-open-ai-science-research-team" target="_blank" rel="noreferrer">Mistral Discovery Launches as Open AI Science Research Team</a></li>
+<li>AI 에이전트가 대화에서 적응하는 데 어려움을 겪고 있다는 연구 결과는 AI 상호 작용의 복잡성을 강조합니다. <a href="https://www.mpg.de/27161166/ai-agents-struggle-to-adapt-to-their-communication-partner-in-a-conversation" target="_blank" rel="noreferrer">AI agents struggle to adapt in conversation</a></li>
+</ul>
+<h3>개발 이슈</h3>
+<ul>
+<li>Rust의 LLM 정책이 효과적이지 않다는 주장은 LLM 통합에 대한 실질적인 과제를 강조합니다. <a href="https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/" target="_blank" rel="noreferrer">Rust&#x27;s LLM policy doesn&#x27;t work</a></li>
+<li>Mapcursor가 geoJSON 데이터 형식을 지원하게 되면서 지도 및 공간 데이터 처리 기능이 향상되었습니다. <a href="https://mapcursor.com" target="_blank" rel="noreferrer">Mapcursor now supports geoJSON data format</a></li>
+<li>AgentRules와 MCP Guard는 숨겨진 유니코드와 고정되지 않은 npx를 탐지하는 도구로, 보안 강화에 기여합니다. <a href="https://github.com/yannabadie/agentrules-mcp-guard" target="_blank" rel="noreferrer">Show HN: AgentRules and MCP Guard – Catch hidden Unicode and unpinned npx</a></li>
+<li>Macpow는 Apple Silicon을 위한 실시간 전력 트리 TUI로, 시스템 성능 모니터링에 유용합니다. <a href="https://github.com/k06a/macpow" target="_blank" rel="noreferrer">Macpow: Real-time power tree TUI for Apple Silicon</a></li>
+</ul>
+<h3>개발 도구</h3>
+<ul>
+<li>&quot;Free your agent out of its sandbox CTF&quot;는 에이전트 보안 및 격리 테스트에 대한 흥미로운 접근 방식을 제공합니다. <a href="https://escape.tenetsecurity.ai/" target="_blank" rel="noreferrer">Show HN: Free your agent out of its sandbox CTF</a></li>
+<li>Posyfeed는 과학, 기술 및 메이커 프로젝트를 위한 보다 차분한 피드를 제공하여 정보 과부하를 줄입니다. <a href="https://posyfeed.com/" target="_blank" rel="noreferrer">Show HN: Posyfeed – A calmer feed for science, tech, and maker projects</a></li>
+<li>&quot;BurnGuard&quot;는 AI 코딩 에이전트의 과도한 지출을 방지하는 로컬 회로 차단기 역할을 합니다. <a href="https://burnguard.app.workbuddy.host/?sharecode=CNLQQWJQRL" target="_blank" rel="noreferrer">BurnGuard – a local circuit breaker for runaway AI coding agent spend</a></li>
+<li>&quot;Coevon&quot;은 AI 코딩 에이전트를 위한 제로-LLM 리포지토리 맵 및 범위 가드 역할을 합니다. <a href="https://github.com/rockpunkgod/coevon" target="_blank" rel="noreferrer">Show HN: Coevon – Zero-LLM repo map and scope guard for AI coding agents</a></li>
+</ul>
+<h2>신뢰도 메모</h2>
+<ul>
+<li>Anthropic 엔지니어의 발언에 대한 여러 출처가 존재하며, 이는 해당 주제에 대한 높은 관심을 나타냅니다. [hn] Anthropic Employee: Claude &#x27;Should Be Allowed to Kill in Some Circumstances&#x27; (source: Hacker News / Anthropic)</li>
+<li>OpenAI의 BSD 추측 증명에 대한 여러 링크가 존재하며, 이는 해당 주제의 중요성을 강조합니다. [hn] Full Birch and Swinnerton-Dyer Conjecture (source: Hacker News / OpenAI)</li>
+<li>AI 에이전트 관련 뉴스가 여러 범주에 걸쳐 나타나며, 이는 AI 에이전트의 광범위한 적용 가능성을 시사합니다. [hn] AI Coding Agent for Building Ambitious Software with No Limits (source: Hacker News / AI agent)</li>
+</ul>
+<h2>개발자 해커톤·공모전</h2>
+<ul>
+<li><a href="https://www.wevity.com/?c=find&amp;s=1&amp;gbn=view&amp;gp=1&amp;ix=112589" target="_blank" rel="noreferrer">뉴테이크 AI 영상 공모전 - NEW TAKE ON AI SPECIAL IDEA</a> - Wevity, D-9.</li>
+<li><a href="https://www.contestkorea.com/sub/view.php?int_gbn=1&amp;Txt_bcode=030310001&amp;str_no=202612190008" target="_blank" rel="noreferrer">학문•과학•IT NPU Physical AI Challenge 2027</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_cfree/egoread.php?bd=2&amp;seq=11411" target="_blank" rel="noreferrer">[정보] 2026 경시대회 공고 모음 (수학,영어,IT.과학,국어,제2외국어,역사 등)</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_movie/egoread.php?bd=8&amp;seq=13193" target="_blank" rel="noreferrer">2026 (사)한국화훼자조금협의회 30초 AI 영상 공모전</a> - Contest Korea.</li>
+</ul>
+    <h2>나에게 맞을 수 있는 청년정책</h2>
+<p>서울 거주·재학·연령과 관심 분야를 기준으로 추린 후보입니다. 신청 전 원문의 세부 자격을 확인하세요.</p>
+<ul>
+<li><a href="https://1in.seoul.go.kr/front/sport/sportView.do?sport_id=a97db018d11c44af845fd028fde7104c" target="_blank" rel="noreferrer">2026 전월세 안심계약 도움서비스 운영</a> — 주거 · 접수: 20260101 ~ 20261231.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100046" target="_blank" rel="noreferrer">2026 청년 월세 지원</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100037" target="_blank" rel="noreferrer">2026 청년안심주택 공급매입</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득.</li>
+<li><a href="https://www.daegu.go.kr/YouthPolicy/index.do?menu_id=00939131&amp;menu_link=/front/youthpolicy/selectYouthpolicy.do" target="_blank" rel="noreferrer">귀환 청년 주거지원공공기관 사택제공</a> — 주거 · 접수: 상시. 추가 확인: 추가 자격.</li>
+<li><a href="https://www.molit.go.kr/" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급공공지원민감임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+<li><a href="https://www.myhome.go.kr/hws/portal/main/getMgtMainPage.do" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급매입임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+<li><a href="https://www.myhome.go.kr/hws/portal/main/getMgtMainPage.do" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급전세임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+<li><a href="https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260923005400113576" target="_blank" rel="noreferrer">청년 전월세 대출보증</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+</ul>
+</article>
+    <div class="sources">Generated by <code>weekly_brief.py</code>. Public feeds, Hacker News, and configured GitHub releases were used as evidence.</div>
+  </main>
+  <script src="../brief-ui.js" defer></script>
+</body>
+</html>
