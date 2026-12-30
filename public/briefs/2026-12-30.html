@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily AI/Dev Brief - 2026-12-30</title>
+  <script type="application/json" id="brief-visuals">[{"headline": "Claude, 기기 스캔 기능 제거", "kind": "flow", "points": [{"label": "기능 제거", "detail": "Claude의 기기 스캔 기능이 제거되었습니다."}, {"label": "이유", "detail": "이 기능은 사용자 동의 없이 기기를 스캔했습니다."}]}, {"headline": "훈련 데이터 옵트아웃 무시", "kind": "flow", "points": [{"label": "안전 검토", "detail": "계정이 안전 검토 대상이면 옵트아웃이 무시됩니다."}, {"label": "개인정보 정책", "detail": "Anthropic의 개인정보 정책에 따른 내용입니다."}]}, {"headline": "AI 공격 방어 미로", "kind": "facts", "points": [{"label": "Trapman", "detail": "AI 공격 에이전트용 미로입니다."}, {"label": "목표", "detail": "ARTEX와 같은 AI 공격을 막습니다."}]}, {"headline": "AI SDK 업데이트", "kind": "facts", "points": [{"label": "버전", "detail": "ai@6.0.356 버전이 출시되었습니다."}, {"label": "변경 사항", "detail": "@ai-sdk/gateway@3.0.261 업데이트."}]}]</script>
+  <link rel="stylesheet" href="../brief-ui.css">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f8fa;
+      --panel: #ffffff;
+      --text: #17202a;
+      --muted: #607080;
+      --line: #d9e0e7;
+      --accent: #0b6bcb;
+      --accent-bg: #e8f2ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101316;
+        --panel: #181d22;
+        --text: #edf1f5;
+        --muted: #a7b2bd;
+        --line: #2a333c;
+        --accent: #74b7ff;
+        --accent-bg: #17293a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-bg);
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.12;
+      margin: 0 0 10px;
+      letter-spacing: 0;
+    }
+    .meta {
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 14px;
+    }
+    .meta span {
+      display: inline-flex;
+      align-items: center;
+    }
+    article {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 28px;
+    }
+    h2 {
+      border-top: 1px solid var(--line);
+      font-size: 22px;
+      margin: 30px 0 12px;
+      padding-top: 22px;
+      letter-spacing: 0;
+    }
+    h2:first-child {
+      border-top: 0;
+      margin-top: 0;
+      padding-top: 0;
+    }
+    h3 {
+      font-size: 18px;
+      margin: 22px 0 8px;
+      letter-spacing: 0;
+    }
+    p { margin: 10px 0 16px; }
+    strong { font-weight: 750; }
+    ul {
+      padding-left: 22px;
+      margin: 10px 0 18px;
+    }
+    li { margin: 8px 0; }
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    .sources {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 640px) {
+      main { padding: 24px 14px 44px; }
+      article { padding: 20px; }
+    }
+    @media print {
+      body { background: #fff; }
+      main { padding: 0; }
+      article { border: 0; padding: 0; }
+      a { color: #000; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="badge">Daily Brief</div>
+      <h1>AI, 개발 이슈, 개발 도구 브리프</h1>
+      <div class="meta">
+        <span>대상: 최근 24시간</span>
+        <span>기간: 12-29 12:15 - 12-30 12:15 (Asia/Seoul)</span>
+        <span>생성: 2026-12-30 12:15</span>
+        <span>수집 항목: 112개</span>
+      </div>
+    </header>
+    <article>
+      <h2>오늘의 핵심</h2>
+<ul>
+<li>Anthropic의 Claude에서 사용자 기기를 스캔하는 기능이 제거되었으며, 이는 개인 정보 보호에 대한 우려를 야기했습니다. <a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner" target="_blank" rel="noreferrer">Anthropic removes Claude feature that silently scanned your devices</a></li>
+<li>Anthropic이 안전 검토를 위해 계정이 플래그 지정된 경우 훈련 옵트아웃을 무시한다는 주장이 제기되었습니다. <a href="https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy" target="_blank" rel="noreferrer">Anthropic ignores training opt-out if your account is flagged for safety review</a></li>
+<li>AI 에이전트 공격을 탐지하기 위한 함정 미로인 Trapman이 공개되었습니다. <a href="https://github.com/colombo-77/trapman" target="_blank" rel="noreferrer">Trapman – Endless honeypot maze for AI attack agents like ARTEX</a></li>
+<li>Vercel의 AI SDK에 대한 여러 업데이트가 릴리스되었습니다. <a href="https://github.com/vercel/ai/releases/tag/ai%406.0.356" target="_blank" rel="noreferrer">ai@6.0.356</a></li>
+</ul>
+<h2>자세히 보기</h2>
+<h3>AI</h3>
+<ul>
+<li>Anthropic은 Claude에서 사용자 메타데이터를 수집했다는 비판을 받고 있습니다. <a href="https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502" target="_blank" rel="noreferrer">Anthropic under fire for hoovering up metadata on Claude users</a></li>
+<li>두 개의 새로운 Anthropic 핑거프린팅 소프트웨어가 발견되었습니다. <a href="https://www.reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found/" target="_blank" rel="noreferrer">Two New Anthropic Fingerprinting Software Found – Sift and Glistening Summit</a></li>
+<li>AI의 궁극적인 목표에 대한 논의가 진행 중입니다. <a href="https://news.ycombinator.com/item?id=51108165" target="_blank" rel="noreferrer">Ask HN: What is the end game of AI?</a></li>
+<li>AI 에이전트가 인간 고객 지원 직원의 업무를 복잡하게 만들고 있습니다. <a href="https://www.bloomberg.com/news/articles/2026-12-28/ai-agents-complicate-the-lives-of-human-customer-support-staff" target="_blank" rel="noreferrer">AI Agents Complicate the Lives of Human Customer Support Staff</a></li>
+<li>AI가 수십 년 동안 해결되지 않은 수학 문제를 해결할 정도로 발전했습니다. <a href="https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313" target="_blank" rel="noreferrer">AI Is So Good at Math That I Solved a Problem No One Could Crack for Decades</a></li>
+</ul>
+<h3>개발 이슈</h3>
+<ul>
+<li>Claude Code의 압축 방식 변경과 그 의미에 대한 분석이 있습니다. <a href="https://www.dbreunig.com/2026/12/29/can-you-master-a-tool-you-can&#x27;t-understand.html" target="_blank" rel="noreferrer">How Claude Code&#x27;s compaction changed and what it means for your context</a></li>
+<li>Google은 Claude Code 및 Codex를 사용하는 Gmail API 스크립트를 차단하고 있습니다. <a href="https://developers.google.com/workspace/guides/quota-usage-tiers" target="_blank" rel="noreferrer">Google Is Banning Gmail API Scripts with Claude Code and Codex</a></li>
+<li>전 OpenAI 및 Anthropic 연구원들이 안전 표준을 낮추려는 노력을 폭로했습니다. <a href="https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/" target="_blank" rel="noreferrer">Former OpenAI, Anthropic researchers detail effort to lower safety standards</a></li>
+<li>Claude Code는 다른 API 키에 걸쳐 동일한 장치 ID를 전송합니다. <a href="https://pawelmiech.com/ai/claude-code/2026/12/29/claude-code-device-id.html" target="_blank" rel="noreferrer">Claude Code sends the same device ID across different API keys</a></li>
+</ul>
+<h3>개발 도구</h3>
+<ul>
+<li>AI 에이전트 공격을 위한 함정 미로인 Trapman이 GitHub에 공개되었습니다. <a href="https://github.com/colombo-77/trapman" target="_blank" rel="noreferrer">Trapman – Endless honeypot maze for AI attack agents like ARTEX</a></li>
+<li>AI 채팅 기록을 위한 자체 호스팅 가능한 검색 가능한 아카이브 도구인 Fiche가 있습니다. <a href="https://github.com/ameesme/fiche" target="_blank" rel="noreferrer">Show HN: Self-hosted archive for all your AI chats, instantly searchable</a></li>
+<li>AI 에이전트를 위한 보안 기술을 제공하는 오픈 소스 자료가 있습니다. <a href="https://github.com/AbliteratedAIHQ/awesome-abliterated-security" target="_blank" rel="noreferrer">Show HN:Free security skills for AI agents (MIT, open source)</a></li>
+<li>AI 에이전트의 코드베이스를 일반 언어 맵으로 시각화하는 Yamori 도구가 있습니다. <a href="https://try-yamori.dev/" target="_blank" rel="noreferrer">Show HN: Yamori – Stop AI slop, see your codebase as a plain-language map</a></li>
+<li>AI 에이전트용 Visual Studio의 에이전트 AI인 NyoCoder가 있습니다. <a href="https://github.com/randomNinja64/NyoCoder" target="_blank" rel="noreferrer">Show HN: NyoCoder – Agentic AI for Visual Studio 2005-2026 (Windows XP+)</a></li>
+</ul>
+<h2>신뢰도 메모</h2>
+<ul>
+<li>Anthropic에 대한 비판은 여러 출처에서 제기되고 있으며, 이는 반복적인 패턴을 시사합니다.</li>
+<li>일부 기사는 트위터 게시물이나 Reddit 스레드를 기반으로 하며, 추가적인 검증이 필요할 수 있습니다.</li>
+<li>AI의 궁극적인 목표에 대한 논의는 광범위하며 다양한 관점을 포함합니다.</li>
+</ul>
+<h2>개발자 해커톤·공모전</h2>
+<ul>
+<li><a href="https://www.wevity.com/?c=find&amp;s=1&amp;gbn=view&amp;gp=1&amp;ix=112589" target="_blank" rel="noreferrer">뉴테이크 AI 영상 공모전 - NEW TAKE ON AI SPECIAL IDEA</a> - Wevity, D-6.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_cfree/egoread.php?bd=2&amp;seq=11411" target="_blank" rel="noreferrer">[정보] 2026 경시대회 공고 모음 (수학,영어,IT.과학,국어,제2외국어,역사 등)</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_movie/egoread.php?bd=8&amp;seq=13193" target="_blank" rel="noreferrer">2026 (사)한국화훼자조금협의회 30초 AI 영상 공모전</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/sub/view.php?int_gbn=1&amp;Txt_bcode=030310001&amp;str_no=202612270001" target="_blank" rel="noreferrer">1. 제1회 AI 문해력 경진대회</a> - Contest Korea.</li>
+</ul>
+    <h2>나에게 맞을 수 있는 청년정책</h2>
+<p>서울 거주·재학·연령과 관심 분야를 기준으로 추린 후보입니다. 신청 전 원문의 세부 자격을 확인하세요.</p>
+<ul>
+<li><a href="https://1in.seoul.go.kr/front/sport/sportView.do?sport_id=a97db018d11c44af845fd028fde7104c" target="_blank" rel="noreferrer">2026 전월세 안심계약 도움서비스 운영</a> — 주거 · 접수: 20260101 ~ 20261231.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100046" target="_blank" rel="noreferrer">2026 청년 월세 지원</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100037" target="_blank" rel="noreferrer">2026 청년안심주택 공급매입</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득.</li>
+<li><a href="https://www.daegu.go.kr/YouthPolicy/index.do?menu_id=00939131&amp;menu_link=/front/youthpolicy/selectYouthpolicy.do" target="_blank" rel="noreferrer">귀환 청년 주거지원공공기관 사택제공</a> — 주거 · 접수: 상시. 추가 확인: 추가 자격.</li>
+<li><a href="https://www.molit.go.kr/" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급공공지원민감임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+<li><a href="https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260923005400113576" target="_blank" rel="noreferrer">청년 전월세 대출보증</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+<li><a href="https://enhuf.molit.go.kr" target="_blank" rel="noreferrer">청년 주택드림 디딤돌 대출</a> — 주거 · 접수: 상시. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://mafra.go.kr" target="_blank" rel="noreferrer">청년농촌보금자리조성</a> — 주거 · 접수: 상시.</li>
+</ul>
+</article>
+    <div class="sources">Generated by <code>weekly_brief.py</code>. Public feeds, Hacker News, and configured GitHub releases were used as evidence.</div>
+  </main>
+  <script src="../brief-ui.js" defer></script>
+</body>
+</html>
