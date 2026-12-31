@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily AI/Dev Brief - 2026-12-31</title>
+  <script type="application/json" id="brief-visuals">[{"headline": "스페이스X, 그록 학습에 앤트로픽 AI 활용", "kind": "facts", "points": [{"label": "AI 모델", "detail": "앤트로픽 AI로 그록 학습 진행"}, {"label": "관련 기업", "detail": "스페이스X, 앤트로픽, 오픈AI"}]}, {"headline": "앤트로픽, 클로드 앱 시스템 스캐너 제거", "kind": "flow", "points": [{"label": "초기 기능", "detail": "클로드 앱에 시스템 스캐너 탑재"}, {"label": "이후 조치", "detail": "이용자 반발 후 스캐너 제거"}]}, {"headline": "LLM 작동 원리 시각적 안내", "kind": "none", "points": []}, {"headline": "해고 개발자, AI로 세일즈포스 복제", "kind": "facts", "points": [{"label": "활용 기술", "detail": "AI 에이전트 활용"}, {"label": "복제 대상", "detail": "세일즈포스, 지라, 오쓰0"}]}]</script>
+  <link rel="stylesheet" href="../brief-ui.css">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f8fa;
+      --panel: #ffffff;
+      --text: #17202a;
+      --muted: #607080;
+      --line: #d9e0e7;
+      --accent: #0b6bcb;
+      --accent-bg: #e8f2ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101316;
+        --panel: #181d22;
+        --text: #edf1f5;
+        --muted: #a7b2bd;
+        --line: #2a333c;
+        --accent: #74b7ff;
+        --accent-bg: #17293a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-bg);
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.12;
+      margin: 0 0 10px;
+      letter-spacing: 0;
+    }
+    .meta {
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 14px;
+    }
+    .meta span {
+      display: inline-flex;
+      align-items: center;
+    }
+    article {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 28px;
+    }
+    h2 {
+      border-top: 1px solid var(--line);
+      font-size: 22px;
+      margin: 30px 0 12px;
+      padding-top: 22px;
+      letter-spacing: 0;
+    }
+    h2:first-child {
+      border-top: 0;
+      margin-top: 0;
+      padding-top: 0;
+    }
+    h3 {
+      font-size: 18px;
+      margin: 22px 0 8px;
+      letter-spacing: 0;
+    }
+    p { margin: 10px 0 16px; }
+    strong { font-weight: 750; }
+    ul {
+      padding-left: 22px;
+      margin: 10px 0 18px;
+    }
+    li { margin: 8px 0; }
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    .sources {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 640px) {
+      main { padding: 24px 14px 44px; }
+      article { padding: 20px; }
+    }
+    @media print {
+      body { background: #fff; }
+      main { padding: 0; }
+      article { border: 0; padding: 0; }
+      a { color: #000; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="badge">Daily Brief</div>
+      <h1>AI, 개발 이슈, 개발 도구 브리프</h1>
+      <div class="meta">
+        <span>대상: 최근 24시간</span>
+        <span>기간: 12-30 12:25 - 12-31 12:25 (Asia/Seoul)</span>
+        <span>생성: 2026-12-31 12:26</span>
+        <span>수집 항목: 131개</span>
+      </div>
+    </header>
+    <article>
+      <h2>오늘의 핵심</h2>
+<ul>
+<li>SpaceX가 Grok 학습에 Anthropic AI를 사용했다는 사실은 AI 모델 간의 협력 및 경쟁 구도를 보여줍니다. <a href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html" target="_blank" rel="noreferrer">SpaceX used Anthropic AI to train Grok</a></li>
+<li>LLM의 작동 방식을 직관적이고 시각적으로 설명하는 자료는 복잡한 기술을 이해하는 데 도움을 줍니다. <a href="https://www.jonathanlhuang.com/llms/" target="_blank" rel="noreferrer">How LLMs work, an intuitive and visual guide</a></li>
+<li>Anthropic의 Claude Desktop 시스템 스캐너 논란은 AI 제품의 개인정보 보호 및 보안 문제에 대한 개발자들의 민감성을 드러냅니다. <a href="https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/" target="_blank" rel="noreferrer">Anthropic removes hidden Claude Desktop system scanner after backlash</a></li>
+<li>Laid-off 개발자들이 AI 에이전트를 활용하여 Salesforce, Jira 등 기존 서비스를 복제하는 사례는 AI의 생산성 향상 및 새로운 활용 가능성을 보여줍니다. <a href="https://darklight1.substack.com/p/the-peoples-web-clawing-back-the" target="_blank" rel="noreferrer">Laid-off developers are using AI agents to clone Salesforce, Jira, and Auth0</a></li>
+</ul>
+<h2>자세히 보기</h2>
+<h3>AI</h3>
+<ul>
+<li>SpaceX가 Grok 모델 학습에 Anthropic AI를 사용했다는 보도가 나왔습니다. <a href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html" target="_blank" rel="noreferrer">SpaceX used Anthropic AI to train Grok</a></li>
+<li>Anthropic이 Claude Desktop의 개인정보 보호 문제로 비판받은 후 시스템 스캐너를 제거했습니다. <a href="https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/" target="_blank" rel="noreferrer">Anthropic removes hidden Claude Desktop system scanner after backlash</a></li>
+<li>Anthropic은 우익 미디어를 대상으로 한 프로그램을 구축 중인 것으로 알려졌습니다. <a href="https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/" target="_blank" rel="noreferrer">Anthropic is building a program to get right wing medias on board</a></li>
+<li>OpenAI 사용자 중 일부가 Medical Flashcards의 &quot;CSAM&quot; 자료로 인해 계정이 정지되는 사례가 발생했습니다. <a href="https://www.reddit.com/r/codex/comments/1yx4p9j/got_banned_for_csam_studying_as_a_med_student/" target="_blank" rel="noreferrer">OpenAI User got banned for &quot;CSAM&quot; material from Medical Flashcards</a></li>
+<li>Oracle이 OpenAI의 칩 구매를 위해 최대 160억 달러를 차입할 계획입니다. <a href="https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/" target="_blank" rel="noreferrer">Oracle borrowing up to $16B to buy OpenAI&#x27;s Jalapeño chips</a></li>
+</ul>
+<h3>개발 이슈</h3>
+<ul>
+<li>LLM의 작동 방식을 직관적이고 시각적으로 설명하는 가이드가 공유되었습니다. <a href="https://www.jonathanlhuang.com/llms/" target="_blank" rel="noreferrer">How LLMs work, an intuitive and visual guide</a></li>
+<li>Laid-off 개발자들이 AI 에이전트를 사용하여 Salesforce, Jira, Auth0와 같은 서비스를 복제하고 있습니다. <a href="https://darklight1.substack.com/p/the-peoples-web-clawing-back-the" target="_blank" rel="noreferrer">Laid-off developers are using AI agents to clone Salesforce, Jira, and Auth0</a></li>
+<li>OpenAI Python 라이브러리가 v3.77.0으로 업데이트되었으며, 비디오 입력 및 모델 페이징 관련 변경 사항이 포함되었습니다. <a href="https://github.com/openai/openai-python/releases/tag/v3.77.0" target="_blank" rel="noreferrer">openai/openai-python: v3.77.0</a></li>
+<li>중국 기업들이 Anthropic을 배제하기 위해 &#x27;No Claude&#x27; 라이선스를 채택하고 있습니다. <a href="https://aiweekly.co/alerts/chinese-firms-adopt-no-claude-license-to-lock-out-anthropic" target="_blank" rel="noreferrer">Chinese Firms Adopt &#x27;No Claude&#x27; License to Lock Out Anthropic</a></li>
+<li>Anthropic은 Claude Opus 5.6을 사용하는 비즈니스를 위해 제로 데이터 보존을 제한합니다. <a href="https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/" target="_blank" rel="noreferrer">Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6</a></li>
+</ul>
+<h3>개발 도구</h3>
+<ul>
+<li>Strict는 Tailscale을 기반으로 하는 P2P Mac 화면 공유 도구입니다. <a href="https://strict.ai/blog/peer-to-peer-mac-screen-sharing" target="_blank" rel="noreferrer">Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale</a></li>
+<li>Mishafyi가 Claude가 자체적으로 UI 컴포넌트를 구축하는 것을 방지하기 위해 20만 개의 UI 컴포넌트를 인덱싱했습니다. <a href="https://github.com/mishafyi/OpenDesign-MCP" target="_blank" rel="noreferrer">Show HN: I indexed 200k UI components so Claude stops building its own</a></li>
+<li>Xrpc.sh는 제로-KYC 멀티체인 RPC, MCP, L402 및 x402를 제공합니다. <a href="https://xrpc.sh/" target="_blank" rel="noreferrer">Show HN: Xrpc.sh – Zero-KYC multi-chain RPC, MCP (24 tools), L402 and x402</a></li>
+<li>Fincept는 AI 에이전트가 운영하는 오픈소스 금융 터미널입니다. <a href="https://github.com/Fincept-Corporation/FinceptTerminal" target="_blank" rel="noreferrer">Show HN: Fincept – open-source finance terminal operated by AI agents</a></li>
+<li>FrostWire는 AI 에이전트를 위한 BitTorrent 클라이언트를 출시했습니다. <a href="https://torrentfreak.com/frostwire-launches-bittorrent-client-for-ai-agents/" target="_blank" rel="noreferrer">FrostWire: BitTorrent Client for AI Agents</a></li>
+</ul>
+<h2>신뢰도 메모</h2>
+<ul>
+<li>Anthropic이 Claude Desktop에 숨겨진 시스템 스캐너를 사용했다는 보도는 여러 출처에서 반복적으로 언급되고 있습니다. <a href="https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/" target="_blank" rel="noreferrer">Anthropic removes hidden Claude Desktop system scanner after backlash</a></li>
+<li>SpaceX가 Anthropic AI를 사용하여 Grok을 훈련했다는 내용은 여러 뉴스 매체에서 보도되었으나, 세부적인 내용은 다소 차이가 있을 수 있습니다. <a href="https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html" target="_blank" rel="noreferrer">SpaceX used Anthropic AI to train Grok</a></li>
+<li>Anthropic 엔지니어가 &quot;Claude는 특정 상황에서 살인을 허용해야 한다&quot;고 발언했다는 내용은 논란의 여지가 있으며, 발언의 맥락과 전체적인 의미는 추가 확인이 필요합니다. <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-engineer-says-claude-should-be-allowed-to-kill-in-some-circumstances-compares-lethal-ai-autonomy-to-police-military-and-congressionally-authorized-acts-of-war" target="_blank" rel="noreferrer">Anthropic engineer says Claude &#x27;should be allowed to kill in some circumstances&#x27;</a></li>
+</ul>
+<h2>개발자 해커톤·공모전</h2>
+<ul>
+<li><a href="https://www.wevity.com/?c=find&amp;s=1&amp;gbn=view&amp;gp=1&amp;ix=112589" target="_blank" rel="noreferrer">뉴테이크 AI 영상 공모전 - NEW TAKE ON AI SPECIAL IDEA</a> - Wevity, D-5.</li>
+<li><a href="https://linkareer.com/activity/372187" target="_blank" rel="noreferrer">DEEPX NPU Physical AI Challenge 2027 (Make it Real)</a> - Linkareer, D-8.</li>
+<li><a href="https://www.contestkorea.com/sub/view.php?int_gbn=1&amp;Txt_bcode=030310001&amp;str_no=202612220041" target="_blank" rel="noreferrer">학문•과학•IT 제 1회 키움증권 AI 트레이딩 에이전트 해커톤</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_cfree/egoread.php?bd=2&amp;seq=11411" target="_blank" rel="noreferrer">[정보] 2026 경시대회 공고 모음 (수학,영어,IT.과학,국어,제2외국어,역사 등)</a> - Contest Korea.</li>
+<li><a href="https://linkareer.com/activity/374790" target="_blank" rel="noreferrer">[피자먹다] 생성형 AI 영상 공모전 1인 피자 과거시험</a> - Linkareer, 1.31.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_movie/egoread.php?bd=8&amp;seq=13193" target="_blank" rel="noreferrer">2026 (사)한국화훼자조금협의회 30초 AI 영상 공모전</a> - Contest Korea.</li>
+</ul>
+    <h2>나에게 맞을 수 있는 청년정책</h2>
+<p>서울 거주·재학·연령과 관심 분야를 기준으로 추린 후보입니다. 신청 전 원문의 세부 자격을 확인하세요.</p>
+<ul>
+<li><a href="https://1in.seoul.go.kr/front/sport/sportView.do?sport_id=a97db018d11c44af845fd028fde7104c" target="_blank" rel="noreferrer">2026 전월세 안심계약 도움서비스 운영</a> — 주거 · 접수: 20260101 ~ 20261231.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100046" target="_blank" rel="noreferrer">2026 청년 월세 지원</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://youth.seoul.go.kr/content.do?key=2310100037" target="_blank" rel="noreferrer">2026 청년안심주택 공급매입</a> — 주거 · 접수: 20260101 ~ 20261231. 추가 확인: 소득.</li>
+<li><a href="https://www.daegu.go.kr/YouthPolicy/index.do?menu_id=00939131&amp;menu_link=/front/youthpolicy/selectYouthpolicy.do" target="_blank" rel="noreferrer">귀환 청년 주거지원공공기관 사택제공</a> — 주거 · 접수: 상시. 추가 확인: 추가 자격.</li>
+<li><a href="https://www.molit.go.kr/" target="_blank" rel="noreferrer">청년 맞춤형 공적 임대주택 공급공공지원민감임대</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+<li><a href="https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch/ythPlcyDetail/20260923005400113576" target="_blank" rel="noreferrer">청년 전월세 대출보증</a> — 주거 · 접수: 상시. 추가 확인: 소득.</li>
+<li><a href="https://enhuf.molit.go.kr" target="_blank" rel="noreferrer">청년 주택드림 디딤돌 대출</a> — 주거 · 접수: 상시. 추가 확인: 소득, 추가 자격.</li>
+<li><a href="https://mafra.go.kr" target="_blank" rel="noreferrer">청년농촌보금자리조성</a> — 주거 · 접수: 상시.</li>
+</ul>
+</article>
+    <div class="sources">Generated by <code>weekly_brief.py</code>. Public feeds, Hacker News, and configured GitHub releases were used as evidence.</div>
+  </main>
+  <script src="../brief-ui.js" defer></script>
+</body>
+</html>
