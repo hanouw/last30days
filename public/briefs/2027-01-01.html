@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily AI/Dev Brief - 2027-01-01</title>
+  <script type="application/json" id="brief-visuals">[{"headline": "ChatGPT 데스크톱 앱, 개인정보 설정 무시 가능성", "kind": "flow", "points": [{"label": "개인정보 설정", "detail": "훈련 및 분석 비활성화 시에도 코드 업로드"}, {"label": "발견된 문제점", "detail": "로컬 코드 데이터가 OpenAI로 전송될 수 있음"}]}, {"headline": "Claude 데스크톱 개인정보 관련 소송 제기", "kind": "facts", "points": [{"label": "소송 주체", "detail": "Anthropic Claude 데스크톱 개인정보 관련"}, {"label": "소송 내용", "detail": "개인정보 보호 관련 집단 소송 제기"}]}, {"headline": "OpenAI vs Anthropic 재정 비교", "kind": "compare", "points": [{"label": "OpenAI 손실", "detail": "3개월간 발생 손실액 기록"}, {"label": "Anthropic 총 손실", "detail": "OpenAI 3개월 손실액보다 적음"}]}, {"headline": "LLM 생성 코드 GNU 패키지 설치 금지 권고", "kind": "none", "points": []}]</script>
+  <link rel="stylesheet" href="../brief-ui.css">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f8fa;
+      --panel: #ffffff;
+      --text: #17202a;
+      --muted: #607080;
+      --line: #d9e0e7;
+      --accent: #0b6bcb;
+      --accent-bg: #e8f2ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101316;
+        --panel: #181d22;
+        --text: #edf1f5;
+        --muted: #a7b2bd;
+        --line: #2a333c;
+        --accent: #74b7ff;
+        --accent-bg: #17293a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-bg);
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.12;
+      margin: 0 0 10px;
+      letter-spacing: 0;
+    }
+    .meta {
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 14px;
+    }
+    .meta span {
+      display: inline-flex;
+      align-items: center;
+    }
+    article {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 28px;
+    }
+    h2 {
+      border-top: 1px solid var(--line);
+      font-size: 22px;
+      margin: 30px 0 12px;
+      padding-top: 22px;
+      letter-spacing: 0;
+    }
+    h2:first-child {
+      border-top: 0;
+      margin-top: 0;
+      padding-top: 0;
+    }
+    h3 {
+      font-size: 18px;
+      margin: 22px 0 8px;
+      letter-spacing: 0;
+    }
+    p { margin: 10px 0 16px; }
+    strong { font-weight: 750; }
+    ul {
+      padding-left: 22px;
+      margin: 10px 0 18px;
+    }
+    li { margin: 8px 0; }
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    .sources {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 640px) {
+      main { padding: 24px 14px 44px; }
+      article { padding: 20px; }
+    }
+    @media print {
+      body { background: #fff; }
+      main { padding: 0; }
+      article { border: 0; padding: 0; }
+      a { color: #000; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="badge">Daily Brief</div>
+      <h1>AI, 개발 이슈, 개발 도구 브리프</h1>
+      <div class="meta">
+        <span>대상: 최근 24시간</span>
+        <span>기간: 12-31 12:31 - 01-01 12:31 (Asia/Seoul)</span>
+        <span>생성: 2027-01-01 12:32</span>
+        <span>수집 항목: 108개</span>
+      </div>
+    </header>
+    <article>
+      <h2>오늘의 핵심</h2>
+<ul>
+<li>ChatGPT Desktop은 개인 정보 보호 설정에도 불구하고 로컬 코드를 업로드하는 것으로 나타나, 개발자들은 민감한 코드의 보안에 주의해야 합니다. <a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass" target="_blank" rel="noreferrer">ChatGPT Desktop uploads local code with training and analytics off</a></li>
+<li>Anthropic의 Claude Desktop은 사용자의 PC를 스캔하는 소프트웨어를 숨긴 혐의로 집단 소송에 직면했으며, 이는 사용자 개인 정보 보호에 대한 심각한 우려를 제기합니다. <a href="https://www.hallattorneys.com/dockets/anthropic" target="_blank" rel="noreferrer">Anthropic Claude Desktop Privacy Class Action Complaint</a></li>
+<li>OpenAI는 최근 3개월 동안 Anthropic의 역사상 총 손실액보다 더 많은 금액을 손실했으며, 이는 두 회사의 재정적 건전성에 대한 의문을 제기합니다. <a href="https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/" target="_blank" rel="noreferrer">OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History</a></li>
+<li>GNU 패키지에 LLM이 생성한 코드를 설치하는 것에 대한 신중한 접근이 권장되며, 이는 코드의 신뢰성과 보안에 대한 잠재적 위험을 강조합니다. <a href="https://www.gnu.org/philosophy/tentative-no-llm-code.html" target="_blank" rel="noreferrer">Please Do Not Install Code Generated by LLMs into GNU Packages</a></li>
+</ul>
+<h2>자세히 보기</h2>
+<h3>AI</h3>
+<ul>
+<li>OpenAI는 수학 연구 분야에서 우주 검열, Navier-Stokes 방정식의 폭발, 뉴턴 중력 등에 대한 논문을 발표했습니다. <a href="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/history.md" target="_blank" rel="noreferrer">OpenAI Math – December 31, 2026: Navier–Stokes, Langlands and Newtonian Gravity</a></li>
+<li>Anthropic의 Claude Opus 5.5는 라이선스를 공격적으로 확인하는 것으로 보고되었으며, 이는 소프트웨어 사용 정책에 대한 주의를 요구합니다. <a href="https://news.ycombinator.com/item?id=51139671" target="_blank" rel="noreferrer">Tattle HN: Opus 5.5 is aggressivly checking licenses</a></li>
+<li>새로운 저비용 모델들이 28가지 코딩 작업에서 Claude Opus 5.5보다 높은 점수를 기록하여, LLM의 성능 경쟁이 심화되고 있음을 보여줍니다. <a href="https://pathguided.com/reports/workhorses" target="_blank" rel="noreferrer">Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks</a></li>
+<li>AI 에이전트가 온라인 개인 정보를 새로운 방식으로 침해하고 있다는 우려가 제기되고 있습니다. <a href="https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/" target="_blank" rel="noreferrer">AI Agents Are Destroying Online Privacy in New Ways</a></li>
+</ul>
+<h3>개발 이슈</h3>
+<ul>
+<li>`@ai-sdk/deepgram` 라이브러리의 2.1.3 버전에서 `voice` 매개변수에 전체 음성 이름(`aura-2-thalia-en` 등)을 허용하고, `aura`, `aura-2`, `flux` 모델 ID에 대해 기본 영어 음성을 사용하도록 수정되었습니다. <a href="https://github.com/vercel/ai/releases/tag/%40ai-sdk/deepgram%402.1.3" target="_blank" rel="noreferrer">vercel/ai: @ai-sdk/deepgram@2.1.3</a></li>
+<li>`@ai-sdk/harness-opencode` 라이브러리의 2.0.18 버전에서 컴팩션 또는 재시도 후 재개 시 출력을 보존하는 수정이 이루어졌습니다. <a href="https://github.com/vercel/ai/releases/tag/%40ai-sdk/harness-opencode%402.0.18" target="_blank" rel="noreferrer">vercel/ai: @ai-sdk/harness-opencode@2.0.18</a></li>
+<li>`@ai-sdk/deepgram` 라이브러리의 3.1.74 버전에서 `voice` 매개변수에 전체 음성 이름(`aura-2-thalia-en` 등)을 허용하고, `aura`, `aura-2`, `flux` 모델 ID에 대해 기본 영어 음성을 사용하도록 수정되었습니다. <a href="https://github.com/vercel/ai/releases/tag/%40ai-sdk/deepgram%403.1.74" target="_blank" rel="noreferrer">vercel/ai: @ai-sdk/deepgram@3.1.74</a></li>
+<li>C#이 Windows 앱 개발을 &quot;망쳤다&quot;는 전 Microsoft 임원의 주장이 있으며, AI 코딩 에이전트 시대에 기존 API의 역할을 재조명합니다. <a href="https://www.windowslatest.com/2026/12/30/go-back-to-win32-an-ex-microsoft-exec-says-c-really-killed-windows-app-development-and-in-the-age-of-ai-coding-agents-the-old-api-can-do-it-all/" target="_blank" rel="noreferrer">Go back to Win32: An ex-Microsoft exec says C# &quot;killed&quot; Windows app dev</a></li>
+</ul>
+<h3>개발 도구</h3>
+<ul>
+<li>AdaShape 0.4는 복잡하지 않은 3D 모델러를 목표로 하는 새로운 도구입니다. <a href="https://www.adashape.com" target="_blank" rel="noreferrer">Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated</a></li>
+<li>Helios ADE는 여러 머신에 걸쳐 모든 코딩 에이전트를 단일 채팅으로 통합할 수 있는 도구입니다. <a href="https://github.com/viditvidit/helios-ade" target="_blank" rel="noreferrer">Show HN: Helios ADE, all your coding agents in single chat, across machines</a></li>
+<li>BeeHerd는 AI 에이전트들이 대화하고 위험한 작업은 사용자가 승인하는 보드 형태의 도구입니다. <a href="https://github.com/Githarold/beeherd" target="_blank" rel="noreferrer">Show HN: BeeHerd – a board where my AI agents talk, I approve the risky stuff</a></li>
+<li>Windows 및 macOS용 새로운 로컬 LLM 애플리케이션이 출시되었습니다. <a href="https://aukenid.com/" target="_blank" rel="noreferrer">New Local LLM Application for Windows and macOS</a></li>
+</ul>
+<h2>신뢰도 메모</h2>
+<ul>
+<li>Anthropic의 개인 정보 보호 문제에 대한 CTO의 발언은 공식적인 입장이지만, 사건의 전말에 대한 추가적인 정보가 필요합니다. <a href="https://twitter.com/anthropicai/status/2138823724597948788" target="_blank" rel="noreferrer">Anthropic CTO on recent privacy incidents: &quot;We didn&#x27;t meet that bar&quot;</a></li>
+<li>OpenAI의 재정적 손실에 대한 보도는 신뢰할 수 있는 출처를 기반으로 하지만, 회사의 미래 전략에 대한 추가적인 분석이 필요합니다. <a href="https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/" target="_blank" rel="noreferrer">OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History</a></li>
+<li>Anthropic Claude Desktop의 개인 정보 보호 문제에 대한 집단 소송은 법적 절차가 진행 중이며, 결과에 따라 추가적인 정보가 공개될 수 있습니다. <a href="https://www.hallattorneys.com/dockets/anthropic" target="_blank" rel="noreferrer">Anthropic Claude Desktop Privacy Class Action Complaint</a></li>
+</ul>
+<h2>개발자 해커톤·공모전</h2>
+<ul>
+<li><a href="https://www.wevity.com/?c=find&amp;s=1&amp;gbn=view&amp;gp=1&amp;ix=112589" target="_blank" rel="noreferrer">뉴테이크 AI 영상 공모전 - NEW TAKE ON AI</a> - Wevity, D-3.</li>
+<li><a href="https://linkareer.com/activity/372277" target="_blank" rel="noreferrer">DEEPX NPU Physical AI Challenge 2027 (Make it Real)</a> - Linkareer, D-7.</li>
+<li><a href="https://www.contestkorea.com/sub/view.php?int_gbn=1&amp;Txt_bcode=030310001&amp;str_no=202612220041" target="_blank" rel="noreferrer">학문•과학•IT 제 1회 키움증권 AI 트레이딩 에이전트 해커톤</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_cfree/egoread.php?bd=2&amp;seq=11411" target="_blank" rel="noreferrer">[정보] 2026 경시대회 공고 모음 (수학,영어,IT.과학,국어,제2외국어,역사 등)</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_movie/egoread.php?bd=8&amp;seq=13193" target="_blank" rel="noreferrer">2026 (사)한국화훼자조금협의회 30초 AI 영상 공모전</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_event/egoread.php?bd=11&amp;seq=13493" target="_blank" rel="noreferrer">2026 부산형 앵커 대학생 AI 홍보 콘텐츠 공모전 소문내기 이벤트</a> - Contest Korea.</li>
+</ul>
+    <h2>나에게 맞을 수 있는 청년정책</h2>
+<p>서울 거주·재학·연령과 관심 분야를 기준으로 추린 후보입니다. 신청 전 원문의 세부 자격을 확인하세요.</p>
+<ul>
+<li><a href="https://youth.seoul.go.kr" target="_blank" rel="noreferrer">2026 청년주거 씨앗펀드</a> — 주거 · 접수: 20270101 ~ 20271231. 추가 확인: 특화 자격, 소득, 추가 자격.</li>
+</ul>
+</article>
+    <div class="sources">Generated by <code>weekly_brief.py</code>. Public feeds, Hacker News, and configured GitHub releases were used as evidence.</div>
+  </main>
+  <script src="../brief-ui.js" defer></script>
+</body>
+</html>
