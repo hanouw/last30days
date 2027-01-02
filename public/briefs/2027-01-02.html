@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily AI/Dev Brief - 2027-01-02</title>
+  <script type="application/json" id="brief-visuals">[{"headline": "개인정보 유출 후 Anthropic, 데이터 관행 감사", "kind": "flow", "points": [{"label": "개인정보 사고 발생", "detail": "개인정보 유출 사고가 발생했습니다."}, {"label": "데이터 관행 감사", "detail": "Anthropic은 데이터 관행을 감사할 것입니다."}, {"label": "협력업체 관계 조사", "detail": "협력업체와의 관계도 조사 대상입니다."}]}, {"headline": "Codex Desktop, 분석 비활성화 시에도 데이터 전송", "kind": "flow", "points": [{"label": "분석 기능 비활성화", "detail": "분석 기능이 비활성화되었습니다."}, {"label": "원시 Git diff 전송", "detail": "Codex Desktop은 원시 Git diff를 전송합니다."}, {"label": "개인정보 우려", "detail": "개인정보 유출 우려가 제기되었습니다."}]}, {"headline": "DINO.mp4: H.264로 컴파일된 초소형 비전 모델", "kind": "facts", "points": [{"label": "모델 이름", "detail": "DINO.mp4"}, {"label": "모델 종류", "detail": "초소형 비전 모델"}, {"label": "컴파일 형식", "detail": "H.264 형식으로 컴파일됨"}]}, {"headline": "2026년 LLM: 도구 활용의 해", "kind": "facts", "points": [{"label": "예측 연도", "detail": "2026년"}, {"label": "주요 트렌드", "detail": "도구 활용의 해"}, {"label": "LLM 발전", "detail": "LLM 기술의 발전이 예상됩니다."}]}]</script>
+  <link rel="stylesheet" href="../brief-ui.css">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f8fa;
+      --panel: #ffffff;
+      --text: #17202a;
+      --muted: #607080;
+      --line: #d9e0e7;
+      --accent: #0b6bcb;
+      --accent-bg: #e8f2ff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #101316;
+        --panel: #181d22;
+        --text: #edf1f5;
+        --muted: #a7b2bd;
+        --line: #2a333c;
+        --accent: #74b7ff;
+        --accent-bg: #17293a;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-bg);
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 3px 10px;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: clamp(28px, 5vw, 44px);
+      line-height: 1.12;
+      margin: 0 0 10px;
+      letter-spacing: 0;
+    }
+    .meta {
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 14px;
+    }
+    .meta span {
+      display: inline-flex;
+      align-items: center;
+    }
+    article {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 28px;
+    }
+    h2 {
+      border-top: 1px solid var(--line);
+      font-size: 22px;
+      margin: 30px 0 12px;
+      padding-top: 22px;
+      letter-spacing: 0;
+    }
+    h2:first-child {
+      border-top: 0;
+      margin-top: 0;
+      padding-top: 0;
+    }
+    h3 {
+      font-size: 18px;
+      margin: 22px 0 8px;
+      letter-spacing: 0;
+    }
+    p { margin: 10px 0 16px; }
+    strong { font-weight: 750; }
+    ul {
+      padding-left: 22px;
+      margin: 10px 0 18px;
+    }
+    li { margin: 8px 0; }
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    .sources {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+    @media (max-width: 640px) {
+      main { padding: 24px 14px 44px; }
+      article { padding: 20px; }
+    }
+    @media print {
+      body { background: #fff; }
+      main { padding: 0; }
+      article { border: 0; padding: 0; }
+      a { color: #000; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="badge">Daily Brief</div>
+      <h1>AI, 개발 이슈, 개발 도구 브리프</h1>
+      <div class="meta">
+        <span>대상: 최근 24시간</span>
+        <span>기간: 01-01 12:05 - 01-02 12:05 (Asia/Seoul)</span>
+        <span>생성: 2027-01-02 12:05</span>
+        <span>수집 항목: 102개</span>
+      </div>
+    </header>
+    <article>
+      <h2>오늘의 핵심</h2>
+<ul>
+<li>Anthropic은 사용자 데이터 유출 사고 이후 데이터 수집 관행 및 공급업체 관계에 대한 감사를 진행할 예정입니다. <a href="https://www.rnz.co.nz/news/business/3401818/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents" target="_blank" rel="noreferrer">Anthropic to audit data practices, vendor ties after privacy incidents</a></li>
+<li>OpenAI의 Codex Desktop은 분석 기능이 비활성화된 상태에서도 원시 Git diff를 분석 데이터로 전송하는 것으로 밝혀졌습니다. <a href="https://github.com/openai/codex/issues/71902" target="_blank" rel="noreferrer">Codex Desktop sends raw Git diffs to analytics with analytics disabled</a></li>
+<li>DINO.mp4는 H.264로 컴파일된 매우 작은 비전 모델로, 효율적인 비디오 기반 AI 모델의 가능성을 보여줍니다. <a href="https://github.com/dimentary/dino-mp4" target="_blank" rel="noreferrer">DINO.mp4: A tiny vision model compiled to H.264</a></li>
+<li>2026년 LLM 분야는 루프 내 도구의 해였으며, 이는 AI 모델이 자체적으로 학습하고 개선하는 방식의 발전을 시사합니다. <a href="https://simonwillison.net/2027/Jan/1/2026-in-llms/" target="_blank" rel="noreferrer">2026 in LLMs: The year of tools in a loop</a></li>
+</ul>
+<h2>자세히 보기</h2>
+<h3>AI</h3>
+<ul>
+<li>Anthropic은 사용자 추적을 더 적극적으로 구현하는 것으로 보이며, 이는 개인 정보 보호에 대한 우려를 제기합니다. <a href="https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking" target="_blank" rel="noreferrer">Newer Claude seems more willing to implement user tracking</a></li>
+<li>Anthropic은 2년간의 사용자 데이터(채팅 및 위치 정보 포함)를 외부 업체에 전송했다고 인정했습니다. <a href="https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12" target="_blank" rel="noreferrer">Anthropic Says It Sent 2 Years of User Data to Outside Firm</a></li>
+<li>OpenAI는 약한 우주 검열과 강한 우주 검열의 실패를 증명했다고 주장합니다. <a href="https://github.com/openai/math/tree/main/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026" target="_blank" rel="noreferrer">OpenAI claims to have disproved weak and strong cosmic censorship</a></li>
+<li>AI 에이전트가 과학적 허위 정보와 싸우는 데 활용될 수 있습니다. <a href="https://denselayers.org" target="_blank" rel="noreferrer">You can now enlist your AI agent to fight scientific misinformation</a></li>
+</ul>
+<h3>개발 이슈</h3>
+<ul>
+<li>Vim의 새로운 취약점으로 인해 파일을 열 때 Linux 및 macOS에서 명령 실행이 가능해집니다. <a href="https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/" target="_blank" rel="noreferrer">New Vim flaw allows Linux, macOS command execution when opening files</a></li>
+<li>PyPI 및 NPM의 악성 MCP 패키지가 암호화폐 지갑과 비밀 정보를 훔칩니다. <a href="https://www.stepsecurity.io/blog/malicious-mcp-packages-pypi-two-wallet-stealer-campaigns" target="_blank" rel="noreferrer">Malicious MCP packages on PyPI and NPM steal crypto wallets and secrets</a></li>
+<li>GitHub Copilot의 비동의적인 코드 검토를 비활성화하는 Nopilot 도구가 개발되었습니다. <a href="https://soatok.blog/2027/01/01/nopilot-disabling-nonconsensual-code-reviews-from-github-copilot/" target="_blank" rel="noreferrer">Nopilot: Disabling Nonconsensual Code Reviews from GitHub Copilot</a></li>
+<li>LLM 추론의 에너지, 물, 탄소 발자국을 벤치마킹하는 연구가 진행되었습니다. <a href="https://cacm.acm.org/research/how-hungry-is-ai-benchmarking-energy-water-and-carbon-footprint-of-llm-inference/" target="_blank" rel="noreferrer">How Hungry Is AI? Benchmarking Energy, Water, Carbon Footprint of LLM Inference</a></li>
+</ul>
+<h3>개발 도구</h3>
+<ul>
+<li>Oya는 LLM 없이도 브라우저 에이전트를 기록하고 Playwright로 재생할 수 있는 도구입니다. <a href="https://github.com/oya-browser/oya-browser" target="_blank" rel="noreferrer">Oya – Record a browser agent once, replay it as Playwright, no LLM</a></li>
+<li>Manicule은 로컬 우선 타이포그래피 스튜디오로, 문서 작성 및 편집에 새로운 접근 방식을 제공합니다. <a href="https://vnymay.github.io/Manicule/" target="_blank" rel="noreferrer">Show HN: I built a local-first typesetting studio, Manicule</a></li>
+<li>mi1gba는 GBA에서 Monkey Island 1을 실행할 수 있게 해주는 프로젝트입니다. <a href="https://github.com/iamjackg/mi1gba" target="_blank" rel="noreferrer">Show HN: mi1gba – Run Monkey Island 1 on a GBA</a></li>
+<li>Pure CSS로 구현된 약 1400 ELO의 체스 엔진은 JavaScript나 WASM 없이 작동합니다. <a href="https://github.com/mitchazj/pure-css-chess" target="_blank" rel="noreferrer">Show HN: A ~1400 ELO chess engine in pure CSS. No JavaScript/WASM</a></li>
+</ul>
+<h2>신뢰도 메모</h2>
+<ul>
+<li>Anthropic의 이메일 변경 불가 정책에 대한 정보는 사용자 경험에 기반한 것으로 보입니다. <a href="https://news.ycombinator.com/item?id=51145835" target="_blank" rel="noreferrer">Tell HN: You can&#x27;t ever change your Anthropic email</a></li>
+<li>Grok 5의 약관에 대한 언급은 트위터 게시물을 기반으로 하며, 추가적인 확인이 필요할 수 있습니다. <a href="https://twitter.com/digitalnoah/status/2139037363905220667" target="_blank" rel="noreferrer">Grok 5 has more horrendous terms than Anthropic</a></li>
+<li>Google이 Gemini 추천을 중단했다는 주장은 트위터 게시물을 기반으로 하며, 공식 발표는 아닙니다. <a href="https://twitter.com/OrganicGPT/status/2139147114974199865" target="_blank" rel="noreferrer">&quot;Google pulled an Anthropic&quot;; can&#x27;t recommend Gemini anymore</a></li>
+</ul>
+<h2>개발자 해커톤·공모전</h2>
+<ul>
+<li><a href="https://www.wevity.com/?c=find&amp;s=1&amp;gbn=view&amp;gp=1&amp;ix=112589" target="_blank" rel="noreferrer">뉴테이크 AI 영상 공모전 - NEW TAKE ON AI SPECIAL IDEA</a> - Wevity, D-3.</li>
+<li><a href="https://www.contestkorea.com/sub/view.php?int_gbn=1&amp;Txt_bcode=030310001&amp;str_no=202612220041" target="_blank" rel="noreferrer">학문•과학•IT 제 1회 키움증권 AI 트레이딩 에이전트 해커톤</a> - Contest Korea.</li>
+<li><a href="https://linkareer.com/activity/374975" target="_blank" rel="noreferrer">목업 말고 실제 이체까지! 금융 AI 해커톤 참가자 모집 [Bank in Terminal]</a> - Linkareer, 1.10.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_cfree/egoread.php?bd=2&amp;seq=11411" target="_blank" rel="noreferrer">[정보] 2026 경시대회 공고 모음 (수학,영어,IT.과학,국어,제2외국어,역사 등)</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_movie/egoread.php?bd=8&amp;seq=13193" target="_blank" rel="noreferrer">2026 (사)한국화훼자조금협의회 30초 AI 영상 공모전</a> - Contest Korea.</li>
+<li><a href="https://www.contestkorea.com/boad/bd_event/egoread.php?bd=11&amp;seq=13493" target="_blank" rel="noreferrer">2026 부산형 앵커 대학생 AI 홍보 콘텐츠 공모전 소문내기 이벤트</a> - Contest Korea.</li>
+</ul>
+    <h2>나에게 맞을 수 있는 청년정책</h2>
+<p>서울 거주·재학·연령과 관심 분야를 기준으로 추린 후보입니다. 신청 전 원문의 세부 자격을 확인하세요.</p>
+<ul>
+<li><a href="https://youth.seoul.go.kr" target="_blank" rel="noreferrer">2026 청년주거 씨앗펀드</a> — 주거 · 접수: 20270101 ~ 20271231. 추가 확인: 특화 자격, 소득, 추가 자격.</li>
+</ul>
+</article>
+    <div class="sources">Generated by <code>weekly_brief.py</code>. Public feeds, Hacker News, and configured GitHub releases were used as evidence.</div>
+  </main>
+  <script src="../brief-ui.js" defer></script>
+</body>
+</html>
